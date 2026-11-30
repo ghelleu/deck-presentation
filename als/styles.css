@@ -171,14 +171,14 @@ video.full.rolling { opacity: 1; }
 .rw-year { position: absolute; left: 0; right: 0; top: 540px; z-index: 300; transform: translateY(-50%); text-align: center; font: 400 220px/1 var(--serif); letter-spacing: -0.01em; text-shadow: 0 0 28px var(--paper), 0 0 10px var(--paper); }
 .stage .rw-year { font-variant-numeric: lining-nums tabular-nums; }
 .slide.still .rw { display: none; }
-.gazette { position: absolute; left: 0; top: 69px; width: 1920px; height: auto; }
+.gazette { position: absolute; left: 0; top: 0; width: 1920px; height: auto; }
 .patch { position: absolute; background: var(--paper); }
-.gp { left: 1215px; top: 190px; width: 620px; padding: 44px 48px 48px; font: 400 30px/1.38 var(--serif); }
+.gp { left: 1172px; top: 256px; width: 620px; padding: 44px 0 48px 48px; background: rgba(245,242,235,.8); box-shadow: 0 0 46px 46px rgba(245,242,235,.8); font: 400 30px/1.38 var(--serif); }
 .gp .lbl { font: 500 15px/1.5 var(--sans); letter-spacing: 0.12em; color: var(--muted); margin-bottom: 18px; }
 .gp .gd { font-size: 62px; line-height: 1.1; margin-bottom: 24px; }
 .gp .lbl strong, .gp .gd strong { font-weight: inherit; }
 .mail { position: absolute; left: 0; top: 0; width: 1920px; height: auto; }
-.mp { left: 40px; top: 356px; width: 1000px; height: 560px; padding-left: 24px; padding-right: 60px; }
+.mp { left: 104px; top: 430px; width: 950px; background: none; height: 560px; padding-left: 24px; padding-right: 60px; }
 .doc { }
 
 /* Tasting: the chapters of the film arrive one by one */
