@@ -1,154 +1,274 @@
 {
  "pages": {
-  "couverture": [
+  "cover": [
    0
   ],
-  "acte-1": [
+  "agenda": [
    1
   ],
-  "voyages": [
+  "introduction": [
    2
   ],
-  "deux-sens": [
+  "a-new-chapter": [
    3
   ],
-  "ancrage": [
+  "epicenter": [
    4
   ],
-  "fondations": [
+  "standing-out": [
    5
   ],
-  "acte-2": [
+  "more-meaning": [
    6
   ],
-  "memoire": [
+  "foundations": [
    7
   ],
-  "fosc-1927": [
+  "the-story": [
    8
   ],
-  "avenue-du-mail": [
+  "why-geneva": [
    9
   ],
-  "niton": [
+  "a-shared-story": [
    10
   ],
-  "glashutte-genf": [
+  "in-conversation": [
    11
   ],
-  "livres-expedition": [
+  "no-better-moment": [
    12
   ],
-  "radiation-1936": [
+  "2027": [
    13
   ],
-  "memoire-retrouvee": [
+  "1927": [
    14
   ],
-  "acte-3": [
+  "gazette": [
    15
   ],
-  "lechange": [
+  "avenue-du-mail": [
    16
   ],
-  "robert-ceard": [
+  "the-evidence": [
    17
   ],
-  "rencontre": [
+  "a-century-later": [
    18
   ],
-  "cinq-publics": [
+  "this-time": [
    19
   ],
-  "boutique": [
+  "the-concept": [
    20
   ],
-  "acte-4": [
+  "capitals-of-time": [
    21
   ],
-  "calendrier": [
+  "narrative": [
    22
   ],
-  "presse": [
+  "art-direction": [
    23
   ],
-  "presse-scene": [
+  "visual-language": [
    24
   ],
-  "calibres": [
+  "born-in-glashutte": [
    25
   ],
-  "calibres-scene": [
+  "two-capitals": [
    26
   ],
-  "decouverte": [
+  "countdown": [
    27
   ],
-  "decouverte-scene": [
+  "two-views": [
    28
   ],
-  "visites": [
+  "invitation": [
    29
   ],
-  "visites-scene": [
+  "invitation-set": [
    30
   ],
-  "diner": [
+  "books": [
    31
   ],
-  "diner-scene": [
+  "disclaimer": [
    32
   ],
-  "attentions": [
+  "the-experience": [
    33
   ],
-  "annexes": [
+  "before-opening": [
    34
   ],
-  "reperes": [
+  "print": [
    35
   ],
-  "famille": [
+  "animated-countdown": [
    36
   ],
-  "deux-inscriptions": [
+  "boutique-opening": [
    37
   ],
-  "niton-dates": [
+  "reveal-and-enhance": [
    38
   ],
-  "poincon": [
+  "ground-floor": [
    39
   ],
-  "montres-geneve": [
+  "the-origins": [
    40
   ],
-  "peseux-100118": [
+  "introduction-boutique": [
    41
   ],
-  "pieces": [
+  "sales": [
    42
   ],
-  "questions": [
+  "refreshments": [
    43
   ],
-  "publics-jauges": [
+  "delicacies": [
    44
   ],
-  "etages": [
+  "first-floor": [
    45
   ],
-  "retroplanning": [
+  "archives-room": [
    46
   ],
-  "partenaires": [
+  "archives-details": [
    47
   ],
-  "arbitrages": [
+  "music": [
    48
   ],
-  "sources": [
+  "portal-to-glashutte": [
    49
+  ],
+  "tasting": [
+   50
+  ],
+  "cocktails": [
+   51
+  ],
+  "two-cocktails": [
+   52
+  ],
+  "second-floor": [
+   53
+  ],
+  "eyes-of-experts": [
+   54
+  ],
+  "watchmaking-experiences": [
+   55
+  ],
+  "gifting": [
+   56
+  ],
+  "care-kit": [
+   57
+  ],
+  "travel-case": [
+   58
+  ],
+  "tote": [
+   59
+  ],
+  "gin": [
+   60
+  ],
+  "caquelon": [
+   61
+  ],
+  "the-journey": [
+   62
+  ],
+  "who": [
+   63
+  ],
+  "programme": [
+   64
+  ],
+  "vic": [
+   65
+  ],
+  "before-anyone-else": [
+   66
+  ],
+  "salon-to-boutique": [
+   67
+  ],
+  "intimate-dinner": [
+   68
+  ],
+  "athenee-4": [
+   69
+  ],
+  "athenee-4-dinner": [
+   70
+  ],
+  "cafe-papon": [
+   71
+  ],
+  "cafe-papon-dinner": [
+   72
+  ],
+  "press-and-collectors": [
+   73
+  ],
+  "opening-ceremony": [
+   74
+  ],
+  "ribbon": [
+   75
+  ],
+  "press": [
+   76
+  ],
+  "hotel-metropole": [
+   77
+  ],
+  "geneva-townhouse": [
+   78
+  ],
+  "collectors": [
+   79
+  ],
+  "clients": [
+   80
+  ],
+  "immersive-dinner": [
+   81
+  ],
+  "villa-corsier": [
+   82
+  ],
+  "villa-corsier-dinner": [
+   83
+  ],
+  "domaine-evordes": [
+   84
+  ],
+  "two-chefs": [
+   85
+  ],
+  "evordes-dinner": [
+   86
+  ],
+  "executive-summary": [
+   87
+  ],
+  "summary": [
+   88
+  ],
+  "lets-talk": [
+   89
   ]
  }
 }
