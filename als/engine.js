@@ -95,6 +95,7 @@
       if (reduced) return;
       rw.classList.add("run");
       year.textContent = FROM;
+      year.animate([{ top: "880px" }, { top: "540px" }], { duration: 1100, easing: E });
       start.el.animate([{ transform: pose(start.x, start.y, 0), opacity: 1 }, { opacity: 1, offset: 0.4 }, { transform: pose(start.x, start.y, NEAR), opacity: 0 }], { duration: 1100, delay: 250, easing: "cubic-bezier(.5,0,.9,.6)", fill: "both" });
       pass.forEach((it, i) => it.el.animate([{ transform: pose(it.x, it.y, FAR), opacity: 0 }, { opacity: 1, offset: 0.14 }, { opacity: 1, offset: 0.82 }, { transform: pose(it.x, it.y, NEAR), opacity: 0 }], { duration: 2500, delay: 600 + i * GAP, fill: "both" }));
       const land = 600 + pass.length * GAP + 300, total = land + 1500, t0 = performance.now();
@@ -113,6 +114,7 @@
     s._steps = Math.max(0, ...$$("[data-step]", s).map((e) => +e.dataset.step));
   });
   function applyStep(s, step) {
+    s.classList.toggle("s1", step >= 1);
     $$("[data-step]", s).forEach((e) => {
       const k = +e.dataset.step;
       e.classList.toggle("on", step >= k);
@@ -148,10 +150,10 @@
       // 2027 back to 1927: the rewind itself is played by rewind.play()
       A(to, [{ opacity: 0 }, { opacity: 1 }], 350, E);
     } else if (type === "zoomin") {
-      // into the page of the gazette, down to the entry
-      from.style.transformOrigin = "42% 60%";
-      A(from, [{ transform: "none" }, { transform: "scale(3)" }], 1700, IO);
-      A(to, [{ opacity: 0 }, { opacity: 0, offset: 0.35 }, { opacity: 1 }], 1700, IO);
+      // the newspaper lying on slide 1927 comes forward until its page fills the screen
+      const o = { transformOrigin: "0 0" };
+      A(to, [{ opacity: 0 }, { opacity: 1 }], 450, E);
+      A($(".gz-page", to), [{ ...o, transform: "translate(713px, 145px) scale(0.2575)" }, { ...o, transform: "none" }], 2300, IO);
     } else {
       A(to, [{ opacity: 0 }, { opacity: 1 }], 900, E); // fade, clock (the dial: dial.js)
     }
@@ -185,6 +187,20 @@
       runs ? rewind.play() : rewind.stop();
     }
     if (to.dataset.act && !reduced && !opts.instant && !opts.back) DeckDial.open(to);
+    // Slide 2027 leaves by itself: the year starts running back (never when coming back to it).
+    clearTimeout(state.auto);
+    if (to.classList.contains("auto") && !opts.back && !reduced && !PRINT) {
+      const leave = () => {
+        if (ALL[state.i] !== to || !V) return;
+        const grid = $(".vw-grid");
+        if (root.classList.contains("gated") || document.hidden || (grid && getComputedStyle(grid).display !== "none" && getComputedStyle(grid).visibility !== "hidden")) {
+          state.auto = setTimeout(leave, 800);
+          return;
+        }
+        V.next();
+      };
+      state.auto = setTimeout(leave, 2200);
+    }
     state.i = index;
     state.step = step;
     play(to);
