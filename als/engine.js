@@ -15,6 +15,7 @@
   const E = "cubic-bezier(.22,.61,.36,1)";
   const IO = "cubic-bezier(.65,0,.35,1)";
   const state = { i: 0, step: 0, end: null };
+  DeckDial.mount(ALL);
 
   function loadImages(s) {
     if (!s) return;
@@ -152,7 +153,7 @@
       A(from, [{ transform: "none" }, { transform: "scale(3)" }], 1700, IO);
       A(to, [{ opacity: 0 }, { opacity: 0, offset: 0.35 }, { opacity: 1 }], 1700, IO);
     } else {
-      A(to, [{ opacity: 0 }, { opacity: 1 }], 900, E); // fade, clock (the dial opens by itself, styles.css)
+      A(to, [{ opacity: 0 }, { opacity: 1 }], 900, E); // fade, clock (the dial: dial.js)
     }
     let ended = false;
     state.end = () => {
@@ -183,6 +184,7 @@
       const runs = to.id === "1927" && from && from.id === "2027" && !opts.instant && !opts.back;
       runs ? rewind.play() : rewind.stop();
     }
+    if (to.dataset.act && !reduced && !opts.instant && !opts.back) DeckDial.open(to);
     state.i = index;
     state.step = step;
     play(to);
@@ -218,6 +220,9 @@
       s.classList.remove("snap");
     }),
   );
+
+  // The small seconds beat once a second on the chapter page on screen.
+  if (!reduced && !PRINT) setInterval(() => ALL[state.i].dataset.act && DeckDial.beat(ALL[state.i]), 1000);
 
   const fit = () => root.style.setProperty("--scale", Math.min(innerWidth / 1920, innerHeight / 1080));
   addEventListener("resize", fit);

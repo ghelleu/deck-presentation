@@ -106,9 +106,17 @@ video.full.rolling { opacity: 1; }
 @keyframes cvin { from { opacity: 0; transform: scale(1.04); } to { opacity: 1; transform: none; } }
 .act-text { position: absolute; left: 128px; top: 352px; width: 820px; }
 .act-text .label { margin-bottom: 18px; color: #a08a63; }
-@property --sweep { syntax: "<angle>"; inherits: false; initial-value: 360deg; }
-.slide.is-active .dialsweep { -webkit-mask: conic-gradient(from 0deg at 1380px 540px, #000 var(--sweep), transparent calc(var(--sweep) + 24deg)); mask: conic-gradient(from 0deg at 1380px 540px, #000 var(--sweep), transparent calc(var(--sweep) + 24deg)); animation: sweep 2000ms cubic-bezier(.5,0,.2,1) 350ms both; }
-@keyframes sweep { from { --sweep: -24deg; } to { --sweep: 360deg; } }
+.dial { position: absolute; left: 1000px; top: 160px; width: 760px; height: 760px; --ink: #f5f2eb; --paper: #0b0b0a; }
+.dial svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.dial .s { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.dial .f, .dial .cv-glyph { fill: var(--ink); stroke: none; }
+.dial .s.hf { fill: var(--paper); }
+.dial .paperfill { fill: var(--paper); }
+.dial .rot { transform-box: view-box; }
+.slide.is-active .dial .d { animation: draw 1800ms var(--ease) both; animation-delay: calc(var(--dd, 0) * 1ms + 300ms); }
+.slide.is-active .dial .late { animation: dialin 900ms var(--ease) both; animation-delay: calc(var(--cd, 1000) * 1ms); }
+@keyframes draw { from { stroke-dasharray: 0 1; } to { stroke-dasharray: 1 0; } }
+@keyframes dialin { from { opacity: 0; } to { opacity: 1; } }
 .divider { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; font: 400 60px/1.1 var(--serif); letter-spacing: 0.06em; color: #fff; }
 .slide.is-active .divider.in { animation-name: fadein; }
 .divider sup { font-size: 0.5em; }
@@ -233,7 +241,7 @@ video.full.rolling { opacity: 1; }
 
 /* Thumbnails: at rest */
 .slide.still .in, .slide.still .open, .slide.still .th, .slide.still .kb, .slide.still .full, .slide.still .tl { animation: none !important; opacity: 1; clip-path: none; }
-.slide.still .dialsweep { -webkit-mask: none !important; mask: none !important; }
+.slide.still .dial * { animation: none !important; }
 
 /* Access screen (structure in ../shared/gate.css): ALS look */
 .gate {
@@ -259,7 +267,6 @@ html.gated .progress {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .slide .in, .slide [data-step] { opacity: 1 !important; }
   .slide .recede.past { opacity: 1 !important; }
-  .slide .dialsweep { -webkit-mask: none !important; mask: none !important; }
   .rw, video, .hud, .progress, .gate, .vw-grid, .vw-picks, #live { display: none !important; }
   @page { size: 1920px 1080px; margin: 0; }
 }
