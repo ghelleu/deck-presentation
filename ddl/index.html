@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../shared/gate.css">
+<link rel="stylesheet" href="../shared/controls.css">
+<link rel="stylesheet" href="../shared/viewer.css">
+<title>Dadaland, formation MCI</title>
+<meta name="claude:search" content="Présentation en slides HTML qui sert de manuel d'utilisation d'une plateforme de génération d'images et de vidéos par workflows nodaux. On la parcourt au clavier, avec un sommaire et des onglets de chapitres. Chaque cas d'étude est montré d'abord en schéma simple, puis sur un canvas sombre avec ses vraies images, ses prompts et ses résultats. Esthétique éditoriale : serif fine, mono, aplats orange et dégradés flous.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: manuel pour des directeurs créatifs ; éditorial, sec, sans décor inutile.
+   IDEA: une revue imprimée qui ouvre sur le canvas ; chaque cas passe du croquis nodal au vrai graphe.
+   PICTURE: les vrais workflows Dadaland, nœuds sombres, images d'entrée et résultats réels.
+   COLOUR and TYPE: encre #0E0E0F, os #EEEBE4, orange #FF5B1A, lilas #B9A8FF ; Instrument Serif, Geist, Geist Mono.
+   LAYOUT: scène 1600 x 900, bandeau mono en haut, onglets de chapitres en bas, aplats et dégradés flous. */
+:root{--hud-ink:#EEEBE4;--hud-accent:#FF5B1A;--hud-shade:rgba(5,5,5,.86);--vw-ground:#050505;--vw-page:#0E0E0F;color-scheme:dark;--ink:#0E0E0F;--ink2:#161618;--bone:#EEEBE4;--bone2:#E2DED5;--sig:#FF5B1A;--lil:#B9A8FF;--grn:#4BE38A;--mute:#8C8880;--muteD:#6A665F;--line:rgba(238,235,228,.16);--lineD:rgba(14,14,15,.16)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#050505;color:var(--bone);font:16px/1.5 Geist,system-ui,sans-serif;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#view{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden}
+.stage{width:1600px;height:900px;position:relative;}
+#view>.stage{position:absolute;left:50%;top:50%;}
+.stage{transform-origin:center center;overflow:hidden;background:var(--ink);color:var(--bone)}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.gate{--gate-bg:#0E0E0F;--gate-caret:#FF5B1A}
+</style>
+</head>
+<body>
+<div id="view"><div class="stage" id="stage"><div style="position:absolute;left:90px;top:330px" class="serif"><span style="font-size:150px">Dadaland</span></div></div></div>
+
+<div class="hud" role="toolbar">
+  <div class="hud-l"><span class="hud-count" id="hudCount"></span><span class="hud-title" id="hudTitle"></span></div>
+  <div class="hud-r" data-controls data-pdf="export/ddl-{lang}.pdf" data-pdf-name="Dadaland-formation-MCI.pdf"></div>
+</div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<script src="config.js"></script>
+<script src="../shared/gate.js"></script>
+<script src="../shared/controls.js"></script>
+<script src="../shared/i18n.js"></script>
+<script src="../shared/viewer.js"></script>
+
+<style>
+/* chrome */
+.th-bone{background:var(--bone);color:var(--ink)}
+.th-sig{background:var(--sig);color:var(--ink)}
+.th-lil{background:var(--lil);color:var(--ink)}
+.top{position:absolute;left:56px;right:56px;top:28px;display:flex;justify-content:space-between;gap:20px;z-index:5;opacity:.8}
+.tabs{position:absolute;left:56px;right:56px;bottom:22px;display:grid;grid-template-columns:repeat(6,1fr);gap:0 24px;z-index:6;border-top:1px solid var(--line)}
+.th-bone .tabs,.th-sig .tabs,.th-lil .tabs{border-color:var(--lineD)}
+.tabs span{font:500 9.5px "Geist Mono";letter-spacing:.05em;text-transform:uppercase;padding-top:8px;opacity:.38;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs span.on{opacity:1}
+.glow{position:absolute;inset:-20%;filter:blur(90px);opacity:.9;z-index:0}
+.grain{position:absolute;inset:0;z-index:1;opacity:.13;mix-blend-mode:overlay;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.L{position:absolute;z-index:3}
+.h1{font:400 150px/.9 "Instrument Serif";letter-spacing:-.02em;margin:0}
+.h2{font:400 76px/.98 "Instrument Serif";letter-spacing:-.015em;margin:0;text-wrap:balance}
+.h3{font:400 52px/1.02 "Instrument Serif";letter-spacing:-.01em;margin:0;text-wrap:balance}
+.h2 em,.h3 em,.h1 em{font-style:italic}
+.body{font:400 22px/1.45 Geist;margin:0;text-wrap:pretty}
+.small{font:400 16px/1.5 Geist;margin:0;opacity:.72}
+.kick{font:500 12px "Geist Mono";letter-spacing:.06em;text-transform:uppercase;color:var(--sig);margin:0 0 18px}
+.th-sig .kick{color:var(--ink)}
+.rule{border-top:1px solid var(--line)}.th-bone .rule{border-color:var(--lineD)}
+.rows .r{display:grid;grid-template-columns:60px 330px 1fr;gap:20px;padding:16px 0;border-top:1px solid var(--line);font:400 20px/1.45 Geist}
+.th-bone .rows .r{border-color:var(--lineD)}
+.rows .r:last-child{border-bottom:1px solid var(--line)}.th-bone .rows .r:last-child{border-color:var(--lineD)}
+.rows .r i{font:500 12px "Geist Mono";font-style:normal;opacity:.5;padding-top:5px}
+.rows .r b{font:400 27px/1.12 "Instrument Serif"}
+.ph{position:absolute;overflow:hidden;background:#1a1a1c}
+.ph img,.ph video{width:100%;height:100%;object-fit:cover;display:block}
+.cap{font:500 11px "Geist Mono";letter-spacing:.05em;text-transform:uppercase;opacity:.75;margin-top:10px;line-height:1.5}
+.lbl{position:absolute;left:12px;top:12px;font:500 11px "Geist Mono";letter-spacing:.06em;text-transform:uppercase;background:rgba(14,14,15,.82);color:#EEEBE4;padding:5px 9px;border-radius:999px;z-index:2}
+.lbl.s{background:var(--sig);color:var(--ink)}
+.canvasbg{position:absolute;inset:0;background:#111113;background-image:radial-gradient(rgba(238,235,228,.07) 1.2px,transparent 1.3px);background-size:26px 26px}
+.miro{position:absolute;inset:0;background:#F6F4EF;background-image:radial-gradient(rgba(14,14,15,.13) 1.2px,transparent 1.3px);background-size:26px 26px}
+.gsvg{position:absolute}
+.gsvg svg{width:100%;height:100%;display:block}
+.chat{display:flex;flex-direction:column;gap:14px;overflow:auto}.msg{max-width:92%;padding:16px 20px;border-radius:6px;font:400 19px/1.42 Geist;white-space:pre-wrap}.msg b{display:block;font:500 11px 'Geist Mono';letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;opacity:.7}.msg.G{align-self:flex-end;background:#FF5B1A;color:#0E0E0F}.msg.C{align-self:flex-start;background:#1c1c1f;color:#EEEBE4;border:1px solid var(--line)}.chat::-webkit-scrollbar{width:6px}.chat::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+.panel{position:absolute;right:0;top:0;bottom:0;width:470px;background:rgba(14,14,15,.92);border-left:1px solid var(--line);padding:96px 34px 70px 34px;display:flex;flex-direction:column;gap:18px;z-index:4}
+.pbox{flex:1;min-height:0;overflow:auto;font:400 12.5px/1.6 "Geist Mono";color:#d8d3c9;white-space:pre-wrap;border-top:1px solid var(--line);padding-top:14px}
+.pbox::-webkit-scrollbar{width:6px}.pbox::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+.why{font:400 23px/1.32 "Instrument Serif";color:#EEEBE4;border-top:1px solid var(--line);padding-top:14px}
+.why b{display:block;font:500 11px "Geist Mono";letter-spacing:.06em;text-transform:uppercase;color:var(--sig);margin-bottom:8px}
+.chip{display:inline-block;font:500 11px "Geist Mono";letter-spacing:.06em;text-transform:uppercase;padding:5px 11px;border-radius:999px;border:1px solid currentColor;margin-right:6px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:70px 1fr;gap:10px;padding:16px 0;border-top:1px solid var(--line);font:400 21px/1.42 Geist}
+.steps li::before{content:"0" counter(s);font:400 40px/1 "Instrument Serif";color:var(--sig)}
+.code{font:500 110px/1 "Geist Mono";letter-spacing:.06em;border:1px solid var(--ink);border-radius:999px;padding:26px 60px;display:inline-block}
+.shot img{width:100%;height:100%;object-fit:contain;display:block}.stage.wide .panel{display:none}.stage.wide #cv0{right:40px!important}.gsvg{cursor:zoom-in}.stage.wide .gsvg{cursor:zoom-out}
+.flow{stroke-dasharray:6 10;animation:fl 1.4s linear infinite}@keyframes fl{to{stroke-dashoffset:-16}}
+</style>
+
+<script src="engine.js"></script>
+</body>
+</html>
