@@ -1,0 +1,94 @@
+{
+ "pages": {
+  "couverture": [
+   0
+  ],
+  "brief": [
+   1
+  ],
+  "reponse": [
+   2
+  ],
+  "figure": [
+   3
+  ],
+  "code": [
+   4
+  ],
+  "deux-lieux": [
+   5
+  ],
+  "maxime": [
+   6
+  ],
+  "maxime-lieu": [
+   7
+  ],
+  "maxime-plan": [
+   8
+  ],
+  "maxime-descente": [
+   9
+  ],
+  "modeles": [
+   10
+  ],
+  "switch": [
+   11
+  ],
+  "switch-uv": [
+   12
+  ],
+  "revele": [
+   13
+  ],
+  "marbling": [
+   14
+  ],
+  "carton": [
+   15
+  ],
+  "carton-marbre": [
+   16
+  ],
+  "geste": [
+   17
+  ],
+  "photocall": [
+   18
+  ],
+  "calamart": [
+   19
+  ],
+  "calamart-iso": [
+   20
+  ],
+  "vitrine": [
+   21
+  ],
+  "calamart-rez": [
+   22
+  ],
+  "sculpture": [
+   23
+  ],
+  "calamart-ss": [
+   24
+  ],
+  "mains": [
+   25
+  ],
+  "caveau": [
+   26
+  ],
+  "rendez-vous": [
+   27
+  ],
+  "lien": [
+   28
+  ],
+  "fin": [
+   29
+  ]
+ }
+}
