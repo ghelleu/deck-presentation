@@ -450,3 +450,10 @@ p.tr-note { font-size: 18px; line-height: 1.35; color: var(--ivory); margin: 14p
 .photo-top .top-txt h2 { font-size: 72px; margin: 0; }
 .photo-top .top-txt .kicker { margin-bottom: 14px; }
 .cover:not(:has(.cover-img)) .cover-txt { max-width: 1100px; }
+/* pas de dégradé en bas de page : texte dans un cartouche */
+.photo .bleed-shade.low, .photo .bleed-shade.low.rev, .photo .bleed-shade.low.rev.light { display: none; }
+.photo .photo-txt { bottom: 64px; left: 64px; max-width: 760px; padding: 34px 40px 30px; background: rgba(21,17,28,.78); backdrop-filter: blur(6px); }
+.photo.right .photo-txt { left: auto; right: 64px; }
+.photo .photo-txt h2 { font-size: 64px; margin-bottom: 16px; }
+.photo .photo-txt p.lead { font-size: 22px; line-height: 1.45; margin: 0; }
+.photo .photo-txt { top: 64px; bottom: auto; max-width: 640px; }
