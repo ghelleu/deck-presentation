@@ -12,10 +12,10 @@
   "escalier": [
    3
   ],
-  "dispositif": [
+  "totem": [
    4
   ],
-  "totem": [
+  "dispositif": [
    5
   ],
   "soiree": [
@@ -30,26 +30,23 @@
   "marbling": [
    9
   ],
-  "photocall": [
+  "calamart": [
    10
   ],
-  "calamart": [
+  "vitrine": [
    11
   ],
-  "vitrine": [
+  "rez": [
    12
   ],
-  "rez": [
+  "caveau": [
    13
   ],
-  "caveau": [
+  "sous-sol": [
    14
   ],
-  "sous-sol": [
-   15
-  ],
   "fin": [
-   16
+   15
   ]
  }
 }
