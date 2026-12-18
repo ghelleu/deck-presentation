@@ -30,23 +30,26 @@
   "marbling": [
    9
   ],
-  "calamart": [
+  "photocall": [
    10
   ],
-  "vitrine": [
+  "calamart": [
    11
   ],
-  "rez": [
+  "vitrine": [
    12
   ],
-  "caveau": [
+  "rez": [
    13
   ],
-  "sous-sol": [
+  "caveau": [
    14
   ],
-  "fin": [
+  "sous-sol": [
    15
+  ],
+  "fin": [
+   16
   ]
  }
 }
