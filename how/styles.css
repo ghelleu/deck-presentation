@@ -193,10 +193,11 @@ html.gated .hud, html.gated .progress, html.gated .aura-cursor { display: none !
 .r18{font-family:var(--text);font-weight:700;font-size:26.00px;color:#352a3a}
 .r19{font-family:var(--text);font-weight:700;font-size:22.00px;color:#c2a07a;letter-spacing:1.20px}
 .r20{font-family:var(--text);font-weight:400;font-size:25.00px;color:#ece8ef;letter-spacing:2.00px}
-.r21{font-family:var(--text);font-weight:400;font-size:18.00px;color:#b08d66;letter-spacing:2.00px}
-.r22{font-family:var(--text);font-weight:700;font-size:25.00px;color:#352a3a}
-.r23{font-family:var(--display);font-weight:300;font-size:88.00px}
-.r24{font-family:var(--text);font-weight:400;font-size:24.00px;color:#b8936a;letter-spacing:8.00px}
+.r21{font-family:var(--text);font-weight:700;font-size:32.00px;color:#352a3a;letter-spacing:0.00px}
+.r22{font-family:var(--text);font-weight:400;font-size:18.00px;color:#b08d66;letter-spacing:2.00px}
+.r23{font-family:var(--text);font-weight:700;font-size:25.00px;color:#352a3a}
+.r24{font-family:var(--display);font-weight:300;font-size:88.00px}
+.r25{font-family:var(--text);font-weight:400;font-size:24.00px;color:#b8936a;letter-spacing:8.00px}
 
 /* ---- entrances (played each time a slide becomes current) */
 .slide.play .in-rise { animation: inRise 1100ms var(--out) both; }
