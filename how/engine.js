@@ -42,7 +42,8 @@
     escHTML(s)
       .replace(/⟦(r\d+)@([^⟧]+)⟧([\s\S]*?)⟦\/⟧/g, (_, c, u, t) => `<a class="${c}" href="${u}" target="_blank" rel="noopener">${t}</a>`)
       .replace(/⟦(r\d+)⟧([\s\S]*?)⟦\/⟧/g, '<span class="$1">$2</span>')
-      .replace(/\n/g, "<br>");
+      .replace(/\n/g, "<br>")
+      .replace(/×/g, '<span class="mul">×</span>'); // Termina Test has no ×: a sober one from Archivo
   function fill(lang) {
     root.lang = lang;
     if (T.meta && T.meta.title) document.title = T.meta.title;

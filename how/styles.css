@@ -174,50 +174,29 @@ html.gated .hud, html.gated .progress, html.gated .aura-cursor { display: none !
 /* ---- run styles from the PowerPoint ---- */
 .r0{font-family:var(--text);font-weight:400;font-size:19.00px;color:#9e99a8;letter-spacing:6.00px}
 .r1{font-family:var(--display);font-weight:400;font-size:108.00px;color:#000000}
-.r2{font-family:var(--text);font-weight:400;font-size:24.00px;color:#8e929a;letter-spacing:4.00px}
-.r3{font-family:var(--text);font-weight:400;font-size:22.00px;color:#9e7e5e;letter-spacing:8.00px}
-.r4{font-family:var(--text);font-weight:400;font-size:27.00px;color:#002060}
-.r5{font-family:var(--text);font-weight:700;font-size:27.00px;color:#9e7e5e;font-style:italic}
-.r6{font-family:var(--text);font-weight:700;font-size:20.00px;color:#9e7e5e}
-.r7{font-family:var(--text);font-weight:700;font-size:27.00px;color:#002060}
-.r8{font-family:var(--text);font-weight:400;font-size:19.00px;color:#8c8790;letter-spacing:6.00px}
-.r9{font-family:var(--text);font-weight:700;font-size:30.00px;color:#352a3a}
-.r10{font-family:var(--text);font-weight:400;font-size:18.00px;color:#9e7e5e;letter-spacing:6.00px}
-.r11{font-family:var(--text);font-weight:400;font-size:26.00px;color:#46404e}
-.r12{font-family:var(--text);font-weight:400;font-size:25.00px;color:#46404e}
-.r13{font-family:var(--text);font-weight:400;font-size:24.00px;color:#46404e}
-.r14{font-family:var(--text);font-weight:400;font-size:26.00px;color:#ffffff}
-.r15{font-family:var(--text);font-weight:700;font-size:26.00px;color:#ffffff}
-.r16{font-family:var(--text);font-weight:400;font-size:22.00px;color:#c2a07a;letter-spacing:8.00px}
-.r17{font-family:var(--display);font-weight:400;font-size:92.00px;color:#dcd9e0;letter-spacing:6.00px}
-.r18{font-family:var(--text);font-weight:400;font-size:20.00px;color:#9e99a8;letter-spacing:8.00px}
-.r19{font-family:var(--text);font-weight:700;font-size:34.00px;color:#002060}
-.r20{font-family:var(--text);font-weight:700;font-size:30.00px;color:#ffffff}
-.r21{font-family:var(--text);font-weight:400;font-size:22.00px;color:#ffffff;letter-spacing:8.00px}
-.r22{font-family:var(--text);font-weight:400;font-size:24.00px;color:#ece8ef}
-.r23{font-family:var(--text);font-weight:700;font-size:56.00px;color:#352a3a}
-.r24{font-family:var(--text);font-weight:300;font-size:27.00px;color:#002060}
-.r25{font-family:var(--text);font-weight:300;font-size:21.00px;color:#ffffff}
-.r26{font-family:var(--text);font-weight:400;font-size:22.00px;color:#ffffff}
-.r27{font-family:var(--text);font-weight:400;font-size:22.00px;color:#002060;letter-spacing:8.00px}
-.r28{font-family:var(--text);font-weight:700;font-size:22.00px;color:#7030a0;letter-spacing:2.00px}
-.r29{font-family:var(--text);font-weight:700;font-size:40.00px;color:#352a3a}
-.r30{font-family:var(--text);font-weight:400;font-size:21.00px;color:#46404e}
-.r31{font-family:var(--text);font-weight:400;font-size:18.00px;color:#9e7e5e}
-.r32{font-family:var(--text);font-weight:700;font-size:28.00px;color:#352a3a}
-.r33{font-family:var(--text);font-weight:400;font-size:19.00px;color:#46404e}
-.r34{font-family:var(--text);font-weight:400;font-size:20.00px;color:#9e7e5e}
-.r35{font-family:var(--text);font-weight:700;font-size:26.00px;color:#352a3a}
-.r36{font-family:var(--text);font-weight:400;font-size:26.00px;color:#352a3a}
-.r37{font-family:var(--text);font-weight:700;font-size:24.00px;color:#46404e}
-.r38{font-family:var(--text);font-weight:700;font-size:36.00px;color:#ffffff}
-.r39{font-family:var(--text);font-weight:400;font-size:26.00px;color:#ece8ef}
-.r40{font-family:var(--text);font-weight:400;font-size:15.00px;color:#ffffff;letter-spacing:2.00px}
-.r41{font-family:var(--text);font-weight:400;font-size:19.00px;color:#dcd9e0;letter-spacing:6.00px}
-.r42{font-family:var(--text);font-weight:400;font-size:22.00px;color:#9e7e5e}
-.r43{font-family:var(--text);font-weight:700;font-size:26.00px;color:#46404e}
-.r44{font-family:var(--text);font-weight:700;font-size:44.00px;color:#ffffff}
-.r45{font-family:var(--text);font-weight:400;font-size:44.00px;color:#ffffff}
+.r2{font-family:var(--text);font-weight:400;font-size:22.00px;color:#9e7e5e;letter-spacing:8.00px}
+.r3{font-family:var(--text);font-weight:400;font-size:27.00px;color:#46404e}
+.r4{font-family:var(--text);font-weight:700;font-size:27.00px;color:#9e7e5e;font-style:italic}
+.r5{font-family:var(--text);font-weight:700;font-size:20.00px;color:#9e7e5e}
+.r6{font-family:var(--text);font-weight:700;font-size:27.00px;color:#002060}
+.r7{font-family:var(--text);font-weight:700;font-size:32.00px;color:#352a3a}
+.r8{font-family:var(--text);font-weight:400;font-size:18.00px;color:#9e7e5e;letter-spacing:6.00px}
+.r9{font-family:var(--text);font-weight:400;font-size:21.00px;color:#46404e}
+.r10{font-family:var(--text);font-weight:400;font-size:25.00px;color:#46404e}
+.r11{font-family:var(--text);font-weight:400;font-size:25.00px;color:#ece8ef}
+.r12{font-family:var(--text);font-weight:700;font-size:32.00px;color:#f5f4f0}
+.r13{font-family:var(--text);font-weight:400;font-size:22.00px;color:#c2a07a;letter-spacing:8.00px}
+.r14{font-family:var(--display);font-weight:400;font-size:92.00px;color:#dcd9e0;letter-spacing:6.00px}
+.r15{font-family:var(--text);font-weight:400;font-size:20.00px;color:#9e99a8;letter-spacing:8.00px}
+.r16{font-family:var(--text);font-weight:400;font-size:21.00px;color:#ece8ef}
+.r17{font-family:var(--text);font-weight:700;font-size:56.00px;color:#f5f4f0}
+.r18{font-family:var(--text);font-weight:700;font-size:26.00px;color:#352a3a}
+.r19{font-family:var(--text);font-weight:700;font-size:22.00px;color:#352a3a;letter-spacing:1.20px}
+.r20{font-family:var(--text);font-weight:400;font-size:18.00px;color:#b08d66;letter-spacing:2.00px}
+.r21{font-family:var(--text);font-weight:700;font-size:25.00px;color:#352a3a}
+.r22{font-family:var(--text);font-weight:400;font-size:15.00px;color:#ffffff;letter-spacing:2.00px}
+.r23{font-family:var(--text);font-weight:700;font-size:44.00px;color:#f5f4f0}
+.r24{font-family:var(--text);font-weight:400;font-size:44.00px;color:#f5f4f0}
 
 /* ---- entrances (played each time a slide becomes current) */
 .slide.play .in-rise { animation: inRise 1100ms var(--out) both; }
@@ -275,4 +254,101 @@ html[lang="fr"] #s24 .fr-wide { width: 905px !important; }
   .slide [data-step].st-wipe-u, .slide [data-step].st-wipe-r { clip-path: none !important; }
   .slide [data-step] img { transform: none !important; }
 }
+
+/* ==== revision of 22.12.2026 ===================================================== */
+.planfull .planv { z-index: 0; } .planfull .tx { z-index: 2; }
+/* 02: silver lettering, as the PowerPoint's gradient fill (8E929A, F0F1F3, FFFFFF, A7ABB3 at 10 deg) */
+.silver .p, .silver .p span { background: linear-gradient(100deg, #8e929a 0%, #f0f1f3 40%, #ffffff 52%, #a7abb3 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent !important; }
+/* footer: event line, chapter and part, slide number */
+.ftr { position: absolute; left: 128px; right: 128px; bottom: 54px; height: 30px; display: flex; align-items: center; gap: 28px;
+  font: 400 17px/1 var(--text); font-stretch: 125%; letter-spacing: 5px; color: #8c8790; z-index: 6; pointer-events: none; }
+.slide[data-tone="dark"] .ftr { color: rgba(236, 232, 239, 0.62); }
+.ftr-ch { margin-left: auto; display: flex; align-items: center; gap: 16px; }
+.ftr-ch i { width: 22px; height: 1px; background: currentColor; opacity: 0.6; }
+.ftr-n { min-width: 64px; text-align: right; font-weight: 700; color: #9e7e5e; letter-spacing: 3px; }
+.slide[data-tone="dark"] .ftr-n { color: #c2a07a; }
+.slide .im.bleed-foot::after { content: ""; position: absolute; inset: auto 0 0 0; height: 220px; background: linear-gradient(transparent, rgba(10, 8, 16, 0.55)); }
+
+/* 03 concept: the five facets, one after the other */
+.concept .tx .lead { font-size: 32px !important; line-height: 1.5 !important; margin-bottom: 0 !important; }
+.concept .tx .facet { position: absolute; left: 0; right: 0; top: 430px; text-align: center !important; font-family: var(--display) !important;
+  font-size: 72px !important; line-height: 1.15 !important; font-weight: 400 !important; font-style: normal !important; color: #352a3a !important;
+  letter-spacing: 0 !important; text-transform: none; }
+.concept .tx .facet span { font: inherit !important; color: inherit !important; letter-spacing: inherit !important; }
+.concept .tx .f1 { font-style: italic !important; color: #7a5c3d !important; }
+.facet-count { position: absolute; left: 0; right: 0; top: 860px; height: 30px; text-align: center; font: 400 18px/1 var(--text);
+  font-stretch: 125%; letter-spacing: 6px; color: #9e7e5e; }
+.facet-count span { position: absolute; left: 0; right: 0; top: 0; }
+.concept .tx .pe { display: none; }
+
+/* 22 cocktails: a shade under each recipe */
+.shade { background: linear-gradient(to bottom, rgba(12, 9, 20, 0) 0%, rgba(12, 9, 20, 0.62) 42%, rgba(12, 9, 20, 0.9) 100%); z-index: 3; }
+.slide .over { z-index: 4; }
+
+/* 23 food concept: two halves meeting on a slant */
+.diag .half { overflow: hidden; }
+.diag .half img { transform-origin: 0 50%; transform: scale(1.09); }
+.diag .half.left { clip-path: polygon(0 0, 1040px 0, 880px 100%, 0 100%); }
+.diag .half.right { clip-path: polygon(1040px 0, 100% 0, 100% 100%, 880px 100%); }
+.diag .half.right img { transform-origin: 100% 50%; transform: scale(1.09); }
+.vw-page .diag .half.left, .slide.diag .el.half.left { clip-path: polygon(0 0, 1040px 0, 880px 100%, 0 100%) !important; }
+.vw-page .diag .half.right, .slide.diag .el.half.right { clip-path: polygon(1040px 0, 100% 0, 100% 100%, 880px 100%) !important; }
+.vw-page .diag .half img { transform: scale(1.09) !important; }
+@media print { .slide.diag .half img { transform: scale(1.09) !important; } }
+.diag .tx, .diag .ftr { z-index: 5; }
+.diag .tx .p { text-shadow: 0 1px 14px rgba(20, 12, 34, 0.5); }
+.diag-veil { z-index: 2; left: 0; top: 0; width: 1920px; height: 1080px; background: radial-gradient(48% 34% at 50% 50%, rgba(18, 12, 30, 0.62), rgba(18, 12, 30, 0) 100%); }
+.diag .statement .p { text-align: center !important; font-size: 50px !important; line-height: 1.25 !important; letter-spacing: 3px; text-shadow: 0 2px 24px rgba(10, 6, 20, 0.45); }
+
+/* 24 examples: one rhythm for the menu */
+.menu .pe { display: none; }
+.menu .p, .menu .p span { font-size: 22px !important; }
+.menu .p:not(.bu), .menu .p:not(.bu) span { font-size: 25px !important; }
+.menu .p:not(.bu) { margin: 34px 0 14px !important; }
+.menu .p:not(.bu):first-child { margin-top: 0 !important; }
+.menu .bu { margin-bottom: 9px !important; line-height: 1.34 !important; }
+
+/* 34 programme: the evening along a line, numbered moments */
+.programme .moments { counter-reset: moment; flex-direction: row !important; justify-content: space-between !important; align-items: flex-start !important; gap: 28px; }
+.programme .moments::before { content: ""; position: absolute; left: 0; right: 0; top: 23px; height: 1px; background: #c2a07a; opacity: 0.7; }
+.programme .pe { display: none; }
+.programme .moment { counter-increment: moment; position: relative; flex: 1 1 0; margin: 0 !important; line-height: 1.4 !important; text-align: center !important; }
+.programme .moment::before { content: counter(moment, decimal-leading-zero); display: block; margin: 0 auto 30px; width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid #c2a07a; background: #f5f4f0; color: #9e7e5e; font: 400 16px/44px var(--text); font-stretch: 125%; letter-spacing: 1px; text-align: center; position: relative; }
+
+/* 35 / 48 parts: a title worthy of the part */
+.part .tx .p { text-align: center !important; }
+.part .ptitle .p, .part .ptitle .p span { font-family: var(--display) !important; font-weight: 400 !important; font-size: 112px !important; line-height: 1.1 !important;
+  letter-spacing: 4px !important; color: #352a3a !important; }
+.part::after { content: ""; position: absolute; left: 50%; top: 735px; width: 140px; height: 1px; margin-left: -70px; background: #c2a07a; }
+
+/* 40 like the other DJs */
+.dj-like .tx .p { text-align: left !important; }
+.dj-like .djname { padding-top: 74px !important; }
+
+/* 42 objectives */
+.objectifs .kpi span:first-child { display: block; margin-top: 40px; font-size: 18px !important; letter-spacing: 6px; text-transform: uppercase; color: #9e7e5e !important; font-weight: 400 !important; }
+.objectifs .kpi span:last-child { display: block; margin-top: 12px; font-family: var(--display) !important; font-size: 64px !important; line-height: 1.1; color: #352a3a !important; }
+.objectifs .aud { padding: 26px 0 30px !important; margin: 0 !important; border-top: 1px solid rgba(158, 126, 94, 0.55); }
+.objectifs .aud:last-child { border-bottom: 1px solid rgba(158, 126, 94, 0.55); }
+.objectifs .aud span:first-child { display: block; margin-bottom: 8px; }
+
+/* 44 floorplan labels: one height */
+.slide .el.tx.lbl.lbl.lbl { height: 46px !important; justify-content: center !important; padding-top: 0 !important; padding-bottom: 0 !important; }
+
+/* 63 / 64 guest journey: the option on a night panel, the steps along a line */
+.journey::before { content: ""; position: absolute; left: 0; top: 0; width: 880px; height: 1080px; background: linear-gradient(160deg, #241b31, #15111e); z-index: 0; }
+.journey .el { z-index: 1; }
+.journey .jkick .p, .journey .jkick .p span { color: #c2a07a !important; }
+.journey .jopt .p, .journey .jopt .p span { color: #ece8ef !important; }
+.journey .jopt .p:first-child, .journey .jopt .p:first-child span { color: #f5f4f0 !important; }
+.journey .tx { counter-reset: jstep; }
+.journey .jstep { counter-increment: jstep; position: relative; padding-left: 74px; padding-bottom: 22px; margin: 0 !important; }
+.journey .jstep::before { content: counter(jstep, decimal-leading-zero); position: absolute; left: 0; top: -4px; width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid #c2a07a; color: #9e7e5e; font: 400 16px/42px var(--text); font-stretch: 125%; text-align: center; background: #f5f4f0; }
+.journey .jstep:not(:last-child)::after { content: ""; position: absolute; left: 22px; top: 44px; bottom: 0; width: 1px; background: rgba(194, 160, 122, 0.6); }
+
+/* Termina Test keeps to the characters it really draws: everything else comes from Archivo */
+.slide .mul { font-family: "Archivo", sans-serif; font-weight: 400; font-stretch: 100%; font-size: 0.86em; }
 

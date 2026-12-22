@@ -7,12 +7,6 @@
 "p0": "BLACK FLOWER AGENCY"
 }
 },
-"foot": {
-"houseofwunde": "HOUSE OF WUNDER x W&W 2027",
-"02": "02",
-"01": "01",
-"03": "03"
-},
 "s2": {
 "e2": {
 "p0": "ULTRA VIOLET"
@@ -340,12 +334,12 @@
 "e2": {
 "p0": "DOING BUSINESS",
 "p1": "Present the collection, take orders, sign new retailers and develop press relations.",
-"p2": "⟦r35⟧Measure of success: ⟦/⟧⟦r36⟧10 appointments a day.⟦/⟧"
+"p2": "⟦r21⟧Measure of success: ⟦/⟧⟦r10⟧10 appointments a day.⟦/⟧"
 },
 "e3": {
-"p0": "⟦r37⟧Retailers: ⟦/⟧⟦r13⟧make them want to start a new adventure with House of Wunder.⟦/⟧",
-"p1": "⟦r37⟧Journalists: ⟦/⟧⟦r13⟧give them a strong story to tell, generate organic coverage and make the brand stay in their minds.⟦/⟧",
-"p2": "⟦r37⟧Collectors: ⟦/⟧⟦r13⟧let them discover and try on the watches in privileged conditions.⟦/⟧"
+"p0": "⟦r21⟧Retailers: ⟦/⟧⟦r10⟧make them want to start a new adventure with House of Wunder.⟦/⟧",
+"p1": "⟦r21⟧Journalists: ⟦/⟧⟦r10⟧give them a strong story to tell, generate organic coverage and make the brand stay in their minds.⟦/⟧",
+"p2": "⟦r21⟧Collectors: ⟦/⟧⟦r10⟧let them discover and try on the watches in privileged conditions.⟦/⟧"
 }
 },
 "s43": {
@@ -428,15 +422,15 @@
 "s60": {
 "e2": {
 "p0": "FOOD & DRINKS",
-"p1": "⟦r43⟧Drinks: ⟦/⟧⟦r11⟧champagne, wine, tequila, organic sodas and coffee⟦/⟧",
-"p2": "⟦r43⟧Savoury: ⟦/⟧⟦r11⟧Spanish olives, mini Parmesan cannelés and savoury madeleines⟦/⟧",
-"p3": "⟦r43⟧Sweet: ⟦/⟧⟦r11⟧fruit and signature chocolates⟦/⟧"
+"p1": "⟦r21⟧Drinks: ⟦/⟧⟦r10⟧champagne, wine, tequila, organic sodas and coffee⟦/⟧",
+"p2": "⟦r21⟧Savoury: ⟦/⟧⟦r10⟧Spanish olives, mini Parmesan cannelés and savoury madeleines⟦/⟧",
+"p3": "⟦r21⟧Sweet: ⟦/⟧⟦r10⟧fruit and signature chocolates⟦/⟧"
 }
 },
 "s62": {
 "e1": {
 "p0": "GUEST JOURNEY",
-"p1": "⟦r44⟧At the welcome desk⟦/⟧⟦r45⟧, the team confirms their identity and coordinates their experience according to the availability of the brand representatives and the private lounge.⟦/⟧",
+"p1": "⟦r23⟧At the welcome desk⟦/⟧⟦r24⟧, the team confirms their identity and coordinates their experience according to the availability of the brand representatives and the private lounge.⟦/⟧",
 "p2": "Depending on their profile, guests are personally hosted by either the Sales Team and the CEO, or the Communications Director and the CEO."
 }
 },
@@ -449,11 +443,11 @@
 "p1": "If the private lounge and the dedicated team are available, guests are immediately taken through the following journey."
 },
 "e3": {
-"p0": "⟦r37⟧Welcome drink — ⟦/⟧⟦r13⟧Guests are offered a beverage upon arrival.⟦/⟧",
-"p1": "⟦r37⟧Guided exhibition tour — ⟦/⟧⟦r13⟧The brand representatives/CEO introduce the brand, the collections and share insights into the pieces on display.⟦/⟧",
-"p2": "⟦r37⟧Marbling experience — ⟦/⟧⟦r13⟧Guests are introduced to the marbling activation. Their personalised gift is then created while they attend their private appointment.⟦/⟧",
-"p3": "⟦r37⟧Private appointment — ⟦/⟧⟦r13⟧Guests are invited into the private lounge for a product try-on session and/or an interview, depending on their profile.⟦/⟧",
-"p4": "⟦r37⟧Gifting & farewell — ⟦/⟧⟦r13⟧Before leaving, guests receive their personalised marbling gift along with the relevant brand documentation.⟦/⟧"
+"p0": "⟦r21⟧Welcome drink — ⟦/⟧⟦r10⟧Guests are offered a beverage upon arrival.⟦/⟧",
+"p1": "⟦r21⟧Guided exhibition tour — ⟦/⟧⟦r10⟧The brand representatives/CEO introduce the brand, the collections and share insights into the pieces on display.⟦/⟧",
+"p2": "⟦r21⟧Marbling experience — ⟦/⟧⟦r10⟧Guests are introduced to the marbling activation. Their personalised gift is then created while they attend their private appointment.⟦/⟧",
+"p3": "⟦r21⟧Private appointment — ⟦/⟧⟦r10⟧Guests are invited into the private lounge for a product try-on session and/or an interview, depending on their profile.⟦/⟧",
+"p4": "⟦r21⟧Gifting & farewell — ⟦/⟧⟦r10⟧Before leaving, guests receive their personalised marbling gift along with the relevant brand documentation.⟦/⟧"
 }
 },
 "s64": {
@@ -465,11 +459,29 @@
 "p1": "If the private lounge or the dedicated team is already occupied, guests are invited downstairs to enjoy a hospitality experience while waiting for their appointment."
 },
 "e3": {
-"p0": "⟦r37⟧Personalised drink — ⟦/⟧⟦r13⟧Guests are welcomed at the bar and offered a personalised beverage.⟦/⟧",
-"p1": "⟦r37⟧Private hospitality lounge — ⟦/⟧⟦r13⟧Guests are invited to relax in a dedicated lounge area.⟦/⟧",
-"p2": "⟦r37⟧Personal escort — ⟦/⟧⟦r13⟧As soon as the brand representatives and the private lounge become available, a member of the team escorts guests back upstairs.⟦/⟧",
-"p3": "⟦r37⟧Private experience — ⟦/⟧⟦r13⟧Guests follow the same journey as outlined in Option 1: guided exhibition tour, marbling experience, private appointment, gifting and farewell.⟦/⟧"
+"p0": "⟦r21⟧Personalised drink — ⟦/⟧⟦r10⟧Guests are welcomed at the bar and offered a personalised beverage.⟦/⟧",
+"p1": "⟦r21⟧Private hospitality lounge — ⟦/⟧⟦r10⟧Guests are invited to relax in a dedicated lounge area.⟦/⟧",
+"p2": "⟦r21⟧Personal escort — ⟦/⟧⟦r10⟧As soon as the brand representatives and the private lounge become available, a member of the team escorts guests back upstairs.⟦/⟧",
+"p3": "⟦r21⟧Private experience — ⟦/⟧⟦r10⟧Guests follow the same journey as outlined in Option 1: guided exhibition tour, marbling experience, private appointment, gifting and farewell.⟦/⟧"
 }
+},
+"foot": {
+"houseofwunde": "HOUSE OF WUNDER x W&W 2027"
+},
+"chap": {
+"c01": "01 CONCEPT",
+"c02": "02 ULTRA VIOLET CLUB",
+"c03": "03 ULTRA VIOLET LOUNGE",
+"objectives": "OBJECTIVES",
+"invitation": "INVITATION",
+"sceno": "SCENOGRAPHY",
+"food": "FOOD & DRINKS",
+"expo": "EXHIBITION",
+"styling": "STYLING",
+"gifting": "GIFTING",
+"programme": "PROGRAMME",
+"marbling": "MARBLING",
+"journey": "GUEST JOURNEY"
 },
 "lbl": {
 "s01": "PRESS AND RETAILERS EVENT 2027",

@@ -7,12 +7,6 @@
 "p0": "BLACK FLOWER AGENCY"
 }
 },
-"foot": {
-"houseofwunde": "HOUSE OF WUNDER x W&W 2027",
-"02": "02",
-"01": "01",
-"03": "03"
-},
 "s2": {
 "e2": {
 "p0": "ULTRA VIOLET"
@@ -340,12 +334,12 @@
 "e2": {
 "p0": "FAIRE DU BUSINESS",
 "p1": "Présenter la collection, prendre des commandes, signer de nouveaux retailers et développer les relations presse.",
-"p2": "⟦r35⟧Indicateur de succès : ⟦/⟧⟦r36⟧10 rendez-vous par jour.⟦/⟧"
+"p2": "⟦r21⟧Indicateur de succès : ⟦/⟧⟦r10⟧10 rendez-vous par jour.⟦/⟧"
 },
 "e3": {
-"p0": "⟦r37⟧Détaillants : ⟦/⟧⟦r13⟧leur donner envie de commencer une nouvelle aventure avec House of Wunder.⟦/⟧",
-"p1": "⟦r37⟧Journalistes : ⟦/⟧⟦r13⟧leur offrir une histoire forte à raconter, susciter des retombées organiques et inscrire durablement la marque dans leur esprit.⟦/⟧",
-"p2": "⟦r37⟧Collectionneurs : ⟦/⟧⟦r13⟧leur permettre de découvrir et d'essayer les montres dans des conditions privilégiées.⟦/⟧"
+"p0": "⟦r21⟧Détaillants : ⟦/⟧⟦r10⟧leur donner envie de commencer une nouvelle aventure avec House of Wunder.⟦/⟧",
+"p1": "⟦r21⟧Journalistes : ⟦/⟧⟦r10⟧leur offrir une histoire forte à raconter, susciter des retombées organiques et inscrire durablement la marque dans leur esprit.⟦/⟧",
+"p2": "⟦r21⟧Collectionneurs : ⟦/⟧⟦r10⟧leur permettre de découvrir et d'essayer les montres dans des conditions privilégiées.⟦/⟧"
 }
 },
 "s43": {
@@ -428,15 +422,15 @@
 "s60": {
 "e2": {
 "p0": "FOOD & DRINKS",
-"p1": "⟦r43⟧Boissons : ⟦/⟧⟦r11⟧champagne, vin, tequila, sodas bio et café⟦/⟧",
-"p2": "⟦r43⟧Salées : ⟦/⟧⟦r11⟧olives d’Espagne, mini cannelés au parmesan et madeleines salées⟦/⟧",
-"p3": "⟦r43⟧Sucré : ⟦/⟧⟦r11⟧fruits et chocolats signature⟦/⟧"
+"p1": "⟦r21⟧Boissons : ⟦/⟧⟦r10⟧champagne, vin, tequila, sodas bio et café⟦/⟧",
+"p2": "⟦r21⟧Salées : ⟦/⟧⟦r10⟧olives d’Espagne, mini cannelés au parmesan et madeleines salées⟦/⟧",
+"p3": "⟦r21⟧Sucré : ⟦/⟧⟦r10⟧fruits et chocolats signature⟦/⟧"
 }
 },
 "s62": {
 "e1": {
 "p0": "PARCOURS INVITÉ",
-"p1": "⟦r44⟧À l’accueil⟦/⟧⟦r45⟧, l’équipe confirme leur identité et organise leur expérience selon la disponibilité des représentants de la marque et du salon privé.⟦/⟧",
+"p1": "⟦r23⟧À l’accueil⟦/⟧⟦r24⟧, l’équipe confirme leur identité et organise leur expérience selon la disponibilité des représentants de la marque et du salon privé.⟦/⟧",
 "p2": "Selon leur profil, les invités sont reçus personnellement soit par l’équipe commerciale et le CEO, soit par la direction de la communication et le CEO."
 }
 },
@@ -449,11 +443,11 @@
 "p1": "Si le salon privé et l’équipe dédiée sont disponibles, les invités suivent immédiatement le parcours suivant."
 },
 "e3": {
-"p0": "⟦r37⟧Boisson d’accueil : ⟦/⟧⟦r13⟧une boisson est offerte aux invités dès leur arrivée.⟦/⟧",
-"p1": "⟦r37⟧Visite guidée de l’exposition : ⟦/⟧⟦r13⟧les représentants de la marque ou le CEO présentent la marque et les collections, et partagent leur regard sur les pièces exposées.⟦/⟧",
-"p2": "⟦r37⟧Expérience marbling : ⟦/⟧⟦r13⟧les invités découvrent l’activation marbling. Leur cadeau personnalisé est réalisé pendant leur rendez-vous privé.⟦/⟧",
-"p3": "⟦r37⟧Rendez-vous privé : ⟦/⟧⟦r13⟧les invités entrent dans le salon privé pour un essayage des produits et/ou une interview, selon leur profil.⟦/⟧",
-"p4": "⟦r37⟧Cadeau et départ : ⟦/⟧⟦r13⟧avant de partir, les invités reçoivent leur cadeau marbling personnalisé et la documentation de la marque qui les concerne.⟦/⟧"
+"p0": "⟦r21⟧Boisson d’accueil : ⟦/⟧⟦r10⟧une boisson est offerte aux invités dès leur arrivée.⟦/⟧",
+"p1": "⟦r21⟧Visite guidée de l’exposition : ⟦/⟧⟦r10⟧les représentants de la marque ou le CEO présentent la marque et les collections, et partagent leur regard sur les pièces exposées.⟦/⟧",
+"p2": "⟦r21⟧Expérience marbling : ⟦/⟧⟦r10⟧les invités découvrent l’activation marbling. Leur cadeau personnalisé est réalisé pendant leur rendez-vous privé.⟦/⟧",
+"p3": "⟦r21⟧Rendez-vous privé : ⟦/⟧⟦r10⟧les invités entrent dans le salon privé pour un essayage des produits et/ou une interview, selon leur profil.⟦/⟧",
+"p4": "⟦r21⟧Cadeau et départ : ⟦/⟧⟦r10⟧avant de partir, les invités reçoivent leur cadeau marbling personnalisé et la documentation de la marque qui les concerne.⟦/⟧"
 }
 },
 "s64": {
@@ -465,11 +459,29 @@
 "p1": "Si le salon privé ou l’équipe dédiée est déjà occupé, les invités sont conviés au sous-sol pour profiter d’un moment d’hospitalité en attendant leur rendez-vous."
 },
 "e3": {
-"p0": "⟦r37⟧Boisson personnalisée : ⟦/⟧⟦r13⟧les invités sont accueillis au bar et se voient offrir une boisson personnalisée.⟦/⟧",
-"p1": "⟦r37⟧Salon d’hospitalité privé : ⟦/⟧⟦r13⟧les invités sont conviés à se détendre dans un espace lounge dédié.⟦/⟧",
-"p2": "⟦r37⟧Accompagnement personnel : ⟦/⟧⟦r13⟧dès que les représentants de la marque et le salon privé sont disponibles, un membre de l’équipe raccompagne les invités à l’étage.⟦/⟧",
-"p3": "⟦r37⟧Expérience privée : ⟦/⟧⟦r13⟧les invités suivent le même parcours que dans l’option 1 : visite guidée de l’exposition, expérience marbling, rendez-vous privé, cadeau et départ.⟦/⟧"
+"p0": "⟦r21⟧Boisson personnalisée : ⟦/⟧⟦r10⟧les invités sont accueillis au bar et se voient offrir une boisson personnalisée.⟦/⟧",
+"p1": "⟦r21⟧Salon d’hospitalité privé : ⟦/⟧⟦r10⟧les invités sont conviés à se détendre dans un espace lounge dédié.⟦/⟧",
+"p2": "⟦r21⟧Accompagnement personnel : ⟦/⟧⟦r10⟧dès que les représentants de la marque et le salon privé sont disponibles, un membre de l’équipe raccompagne les invités à l’étage.⟦/⟧",
+"p3": "⟦r21⟧Expérience privée : ⟦/⟧⟦r10⟧les invités suivent le même parcours que dans l’option 1 : visite guidée de l’exposition, expérience marbling, rendez-vous privé, cadeau et départ.⟦/⟧"
 }
+},
+"foot": {
+"houseofwunde": "HOUSE OF WUNDER x W&W 2027"
+},
+"chap": {
+"c01": "01 CONCEPT",
+"c02": "02 ULTRA VIOLET CLUB",
+"c03": "03 ULTRA VIOLET LOUNGE",
+"objectives": "OBJECTIFS",
+"invitation": "INVITATION",
+"sceno": "SCÉNOGRAPHIE",
+"food": "FOOD & DRINKS",
+"expo": "EXPOSITION",
+"styling": "STYLISME",
+"gifting": "CADEAUX",
+"programme": "PROGRAMME",
+"marbling": "MARBLING",
+"journey": "PARCOURS INVITÉ"
 },
 "lbl": {
 "s01": "PRESS AND RETAILERS EVENT 2027",
