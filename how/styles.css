@@ -376,6 +376,11 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 .journey .jstep:not(:last-child)::after { content: ""; position: absolute; left: 22px; top: 44px; bottom: 0; width: 1px; background: rgba(194, 160, 122, 0.6); }
 
 /* Termina Test keeps to the characters it really draws: everything else comes from Archivo */
+.slide .im.hl { pointer-events: auto; }
+.slide .im.hl { background: #8a55ee; }
+.slide .im.hl img { transition: filter 420ms ease; }
+.slide .im.hl:hover img { mix-blend-mode: multiply; filter: grayscale(0.35) contrast(1.05); }
+
 .slide .mul { font-family: "Archivo", sans-serif; font-weight: 400; font-stretch: 100%; font-size: 0.86em; }
 
 /* plans extracted from the SVG base plan, for validation */
