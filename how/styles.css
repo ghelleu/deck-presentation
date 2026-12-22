@@ -329,7 +329,8 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 .ros .ros-h { margin-top: 34px !important; margin-bottom: 18px !important; padding-top: 22px !important; border-top: 1px solid rgba(194, 160, 122, 0.6); }
 .ros .ros-h:first-child, .ros .ros-brk { margin-top: 0 !important; }
 .ros .ros-brk { break-before: column; }
-.ros .ros-l { margin-bottom: 12px !important; line-height: 1.45 !important; }
+.ros .ros-l { position: relative; padding-left: 38px !important; margin-bottom: 16px !important; line-height: 1.42 !important; }
+.ros .ros-l::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 18px; height: 1.5px; background: #c2a07a; }
 .ros .ros-gap { display: none !important; }
 .part.dark .ptitle .p, .part.dark .ptitle .p span { color: #f5f4f0 !important; }
 .part.dark::after { top: 700px; }
