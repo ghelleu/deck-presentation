@@ -336,7 +336,7 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 .part.dark::after { top: 700px; }
 .veil-tb { z-index: 3 !important; background: linear-gradient(180deg, rgba(24, 16, 34, 0.55) 0, rgba(24, 16, 34, 0) 300px, rgba(24, 16, 34, 0) 820px, rgba(24, 16, 34, 0.5) 100%); pointer-events: none; }
 .veil-strong { background: linear-gradient(180deg, rgba(24, 16, 34, 0.78) 0, rgba(24, 16, 34, 0.35) 260px, rgba(24, 16, 34, 0) 420px, rgba(24, 16, 34, 0) 800px, rgba(24, 16, 34, 0.6) 100%) !important; }
-#s31 .tx, #s31 .ftr, #s44 .tx, #s44 .ftr { z-index: 5 !important; }
+#s32 .tx, #s32 .ftr, #s45 .tx, #s45 .ftr { z-index: 5 !important; }
 /* 08 objectives, centred */
 .obj8b .p:first-child, .obj8b .p:first-child span { font-family: var(--display) !important; font-weight: 400 !important; font-size: 54px !important; line-height: 1.15 !important; letter-spacing: 2px !important; margin-bottom: 34px !important; }
 .obj8b .p:not(:first-child), .obj8b .p:not(:first-child) span { font-size: 27px !important; line-height: 1.6 !important; }
