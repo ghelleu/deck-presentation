@@ -40,10 +40,10 @@
 "p2": "Showroom à la Galerie Calamart, du 6 au 9 avril."
 },
 "e7": {
-"p0": "un nightclub immersif et mystérieux "
+"p0": "Un nightclub immersif et mystérieux "
 },
 "e8": {
-"p0": "un lounge de jour plus intime et sophistiqué."
+"p0": "Un lounge de jour plus intime et sophistiqué."
 }
 },
 "s5": {
@@ -78,34 +78,24 @@
 }
 },
 "s9": {
-"e1": {
-"p0": "IDÉE D’INVITATION",
-"p1": "UN SIMPLE IMPRIMÉ À EFFET UV"
+"e4": {
+"p0": "INSPIRATIONS POUR L’INVITATION"
+},
+"e5": {
+"p0": "Nous avons exploré plusieurs formats d’invitation, de la simple carte imprimée à des objets plus tactiles et interactifs en acrylique fluorescent, jusqu’à un véritable coffret d’invitation. Chaque option propose un niveau d’expérience différent, pensé pour éveiller la curiosité et faire monter l’attente avant l’événement."
 }
 },
 "s10": {
 "e1": {
-"p0": "IDÉE D’INVITATION",
-"p1": "UN CARRÉ D’ACRYLIQUE VIOLET"
-}
-},
-"s11": {
-"e1": {
-"p0": "IDÉE D’INVITATION",
-"p1": "COFFRET AVEC LAMPE UV"
-}
-},
-"s12": {
-"e1": {
 "p0": "ENTRÉE"
 }
 },
-"s13": {
+"s11": {
 "e2": {
 "p0": "ACCUEIL"
 }
 },
-"s14": {
+"s12": {
 "e0": {
 "p0": "INSPIRATION POUR LES TENUES DU PERSONNEL"
 },
@@ -113,12 +103,12 @@
 "p0": "Inspirées de la mode et de la culture club des années 1970, les tenues du personnel associent des coupes tailleur nettes et des accessoires affirmés. Les looks sont élégants et sexy, avec une attitude singulière qui rend le personnel immédiatement reconnaissable tout en se fondant dans l’atmosphère du club."
 }
 },
-"s15": {
+"s13": {
 "e1": {
 "p0": "MEZZANINE"
 }
 },
-"s16": {
+"s14": {
 "e0": {
 "p0": "PLAN"
 },
@@ -126,32 +116,37 @@
 "p0": "NIVEAU INFÉRIEUR / CLUB"
 }
 },
-"s17": {
+"s15": {
 "e1": {
 "p0": "PHOTOCALL, option 1"
 }
 },
-"s18": {
+"s16": {
 "e1": {
 "p0": "PHOTOCALL, option 2"
 }
 },
-"s19": {
+"s17": {
 "e3": {
 "p0": "LOUNGE ET CABINE DJ"
 }
 },
-"s20": {
+"s18": {
 "e5": {
 "p0": "DÉTAILS DU CLUB"
 }
 },
-"s21": {
+"s19": {
 "e1": {
 "p0": "CARTE DES COCKTAILS"
 }
 },
-"s22": {
+"s20": {
+"e1": {
+"p0": "CARTE DES COCKTAILS"
+}
+},
+"s21": {
 "e5": {
 "p0": "COCKTAILS SIGNATURE"
 },
@@ -168,7 +163,7 @@
 "p1": "Gin · Génépi · Concombre et cresson · Citron vert · Une pointe d’absinthe"
 }
 },
-"s23": {
+"s22": {
 "e1": {
 "p0": "CONCEPT CULINAIRE"
 },
@@ -176,7 +171,7 @@
 "p0": "UNE SÉLECTION DE BOUCHÉES ENTRE MAJORQUE ET GENÈVE"
 }
 },
-"s24": {
+"s23": {
 "e0": {
 "p0": "EXEMPLES"
 },
@@ -193,7 +188,7 @@
 "p11": "Gató d’ametlla et chocolat suisse : gâteau aux amandes de Majorque, ganache au chocolat suisse, zeste d’orange de Sóller, feuille d’or."
 }
 },
-"s25": {
+"s24": {
 "e3": {
 "p0": "CABINE DJ AVEC ÉCRAN"
 },
@@ -208,12 +203,12 @@
 "p0": "ÉCRAN AVEC CONTENU DE MARQUE"
 }
 },
-"s26": {
+"s25": {
 "e1": {
 "p0": "ESPACE D’EXPOSITION, option 1"
 }
 },
-"s27": {
+"s26": {
 "e6": {
 "p0": "TYPES DE PRÉSENTOIRS"
 },
@@ -227,242 +222,250 @@
 "p0": "PRÉSENTOIR VIOLET SIGNATURE HOUSE OF WUNDER"
 }
 },
-"s28": {
-"e1": {
-"p0": "ESPACE D’EXPOSITION, option 2"
-}
-},
-"s29": {
+"s27": {
 "e10": {
 "p0": "STYLISME DES MANNEQUINS"
 }
 },
-"s30": {
+"s28": {
 "e4": {
 "p0": "CADEAU, OPTION 1"
 }
 },
-"s31": {
+"s29": {
 "e3": {
 "p0": "CADEAU, OPTION 2"
 }
 },
-"s32": {
+"s30": {
+"e3": {
+"p0": "CADEAU, OPTION 3"
+}
+},
+"s31": {
 "e1": {
-"p0": "OPTIONS DE SAC CADEAU"
+"p0": "SAC CADEAU, OPTION PREMIUM"
+}
+},
+"s32": {
+"e0": {
+"p0": "SAC CADEAU, OPTION TOTE BAG"
 }
 },
 "s33": {
-"e0": {
-"p0": "OPTIONS DE SAC CADEAU"
+"e1": {
+"p0": "DÉROULÉ DE LA SOIRÉE"
+},
+"e4": {
+"p0": "21 h · Arrivée et lounge",
+"p1": "Les invités sont accueillis au comptoir d’accueil aux couleurs de la marque ",
+"p2": "Le premier DJ joue un set lounge : profond, chaleureux, propice à la conversation.",
+"p3": "Les mixologues ouvrent le bar avec les trois cocktails signature",
+"p4": "Les plateaux de bouchées Genève × Majorque commencent à circuler.",
+"p5": "L’espace d’exposition reste fermé derrière son rideau, ce qui fait monter l’attente.",
+"p7": "21 h 30 · Le dévoilement",
+"p8": "La musique s’arrête et les lumières s’éteignent. Pendant quelques secondes, une seule pulsation, comme un battement de cœur, résonne dans le noir, et des messages UV cachés s’allument dans tout le lieu (en option).",
+"p9": "L’écran du plafond descend et le film de marque est projeté, dans une version adaptée à la soirée.",
+"p10": "Le CEO prononce un bref discours.",
+"p11": "Le rideau s’ouvre sur l’espace d’exposition, avec à proximité un comptoir House of Wunder tenu par l’équipe commerciale. Elle accueille les invités, raconte l’histoire de chaque pièce et les invite à réserver un rendez-vous privé au showroom pour essayer la collection. "
 }
 },
 "s34": {
 "e1": {
-"p0": "PROGRAMME"
+"p0": "DÉROULÉ DE LA SOIRÉE"
 },
-"e2": {
-"p1": "DJ SET LOUNGE",
-"p3": "BOUCHÉES DE LA CARTE GENÈVE × MAJORQUE",
-"p5": "FILM DE MARQUE SUIVI D’UN BREF DISCOURS DU CEO",
-"p7": "OUVERTURE DE L’ESPACE D’EXPOSITION",
-"p9": "DJ SET TÊTE D’AFFICHE, OUVERT PAR UN DÉFILÉ CHORÉGRAPHIÉ",
-"p11": "FÊTE"
+"e4": {
+"p0": "22 h · DJ set tête d’affiche",
+"p1": "Le set s’ouvre sur une déambulation chorégraphiée : des mannequins hommes et femmes portant les montres et les bijoux traversent la foule et font le tour de la scène, pour que les invités voient les pièces en mouvement, de près. Les mannequins restent ensuite parmi les invités toute la soirée, comme des vitrines vivantes.",
+"p2": "Le DJ tête d’affiche emmène la salle vers le sommet de la nuit. Bouchées et cocktails continuent de circuler, avec un passage sucré vers minuit.",
+"p4": "Après minuit · Prolongation (jusqu’à 2 h, si la soirée s’y prête)",
+"p5": "Le premier DJ revient pour porter l’énergie jusqu’à la fin.",
+"p7": "Cadeaux et départ",
+"p8": "Chaque invité repart avec le tote bag House of Wunder, conçu pour être porté pendant Watches & Wonders"
 }
 },
 "s35": {
 "e1": {
-"p0": "PREMIÈRE PARTIE"
-},
-"e2": {
-"p0": "GOURMET"
+"p0": "DJ",
+"p1": "GOURMET",
+"p2": "DJ Gourmet a fait ses premières armes dans la Latin House avant de tracer sa propre ligne vers l’Indie Dance et la Tech House, toujours avec une signature solaire. Le nom peut faire sourire, et c’est voulu : derrière, il y a un vrai sens du goût et un devoir presque personnel de dénicher ce qui est fin et rare, puis de le partager aussi simplement qu’un bon repas.",
+"p3": "Après une année 2024 passée à tourner dans les bars et les clubs suisses, 2025 marque le tournant : un premier booking au Montreux Jazz Festival, dont il devient l’artiste le plus programmé. En 2026, il y revient pour une deuxième édition sur plusieurs scènes et devient le seul DJ résident de Nespresso"
 }
 },
 "s36": {
-"e4": {
+"e3": {
 "p0": "DJ",
-"p1": "Elle puise son inspiration dans l’électro belge de Soulwax, la house et la French Touch de Stardust et la techno visionnaire de Kraftwerk. Son style singulier, né de cette fusion d’influences, fait d’elle une figure marquante de la scène électronique actuelle.",
-"p2": "Dans son rôle de DJ, elle a joué pour de nombreuses marques comme Dior, Louis Vuitton, Chanel, Louboutin et Givenchy pendant les fashion weeks de Paris, Londres, Milan ou New York.",
-"p3": "Elle a joué dans des clubs légendaires comme le Rex (Paris), le Bikini (Toulouse), le festival Electric Park (Paris), HÏ (Ibiza), Nitsa (Barcelone), l’Audio (Genève), le Château de Versailles (Versailles Electro)…",
-"p4": "Elle a joué en B2B avec des artistes qui ont façonné et porté ce genre qui lui est cher, parmi lesquels Busy P (Pedro Winter), Breakbot & Irfane, Étienne de Crécy, Bob Sinclar, DJ Falcon…",
-"p5": "youtube.com/watch?v=fkCWtEbRmRQ"
+"p1": "NATHALIE DUCHENE",
+"p2": "Elle puise son inspiration dans l’électro belge de Soulwax, la house et la French Touch de Stardust et la techno visionnaire de Kraftwerk. Son style singulier, né de cette fusion d’influences, fait d’elle une figure marquante de la scène électronique actuelle.",
+"p3": "Dans son rôle de DJ, elle a joué pour de nombreuses marques comme Dior, Louis Vuitton, Chanel, Louboutin et Givenchy pendant les fashion weeks de Paris, Londres, Milan ou New York.",
+"p4": "Elle a joué dans des clubs légendaires comme le Rex (Paris), le Bikini (Toulouse), le festival Electric Park (Paris), HÏ (Ibiza), Nitsa (Barcelone), l’Audio (Genève), le Château de Versailles (Versailles Electro)…",
+"p5": "Elle a joué en B2B avec des artistes qui ont façonné et porté ce genre qui lui est cher, parmi lesquels Busy P (Pedro Winter), Breakbot & Irfane, Étienne de Crécy, Bob Sinclar, DJ Falcon…",
+"p6": "youtube.com/watch?v=fkCWtEbRmRQ"
 }
 },
 "s37": {
-"e5": {
+"e4": {
 "p0": "DJ",
-"p1": "DEAN DE LA RICHARDIÈRE",
-"p2": "Née Amandine Martinon de La Richardière, elle a grandi à Paris mais a été fortement influencée dès l’enfance par les chansons et incantations vaudou de son entourage familial africain. Elle en garde un goût très prononcé pour les rythmiques ethniques et percussives, associées à un sens inné des mélodies inventives.",
-"p3": "Autrice, compositrice, interprète : la musique est pour elle une manière d’être au monde, de créer du beau, des rencontres et de l’émotion. Pour les marques, elle imagine des expériences inédites, racontées à travers de véritables tableaux musicaux où le décor, la lumière et la musique créent des ambiances extraordinaires.",
-"p4": "Elle a hissé la fête au rang d’art : the art of hosting. Sa signature : un mix d’ingrédients élégants et étonnants, une production précise et raffinée, une énergie solaire qui fédère invités prestigieux et artistes, stars internationales et talents émergents.",
-"p5": "Elle prête sa voix aux albums de Sébastien Tellier, dont Sexuality produit par Guy-Manuel de Homem-Christo, moitié des Daft Punk, ainsi qu’aux morceaux de Kavinsky, Dita von Teese…",
-"p6": "youtube.com/watch?v=p4Xw6gJPa2U"
+"p1": "DEAN DE LA RICHARDIERE",
+"p2": "Dean de La Richardière est une chanteuse, autrice-compositrice et curatrice musicale qui a grandi à Paris. Son son singulier mêle percussions hypnotiques, influences éclectiques et mélodies inventives. Après avoir collaboré avec des artistes comme Sébastien Tellier (son mari), Kavinsky et Dita Von Teese, elle apporte au monde de la nuit une sensibilité artistique raffinée. Sa signature tient dans l’art de recevoir : elle conçoit des expériences musicales immersives où le son, la lumière et l’atmosphère se rejoignent pour créer des moments inoubliables.",
+"p4": "youtube.com/watch?v=p4Xw6gJPa2U"
 }
 },
 "s38": {
 "e2": {
 "p0": "DJ",
 "p1": "FOLAMOUR"
+},
+"e5": {
+"p0": "Folamour est un DJ et producteur français salué dans le monde entier pour son mélange singulier de house, de disco, de soul et de funk. Connu pour son énergie contagieuse et l’éclectisme de ses sélections, il crée sur le dancefloor des moments euphoriques qui traversent les générations et les genres. Alliant raffinement musical et énergie brute de la culture club, Folamour est devenu l’une des figures les plus marquantes de la scène électronique internationale et se produit dans certains des clubs et festivals les plus mythiques au monde.",
+"p2": "https://www.youtube.com/watch?v=IMijKmhuA7E&list=RDIMijKmhuA7E&start_radio=1"
 }
 },
 "s39": {
-"e1": {
+"e3": {
 "p0": "DJ",
-"p1": "CERRONE"
+"p1": "CERRONE",
+"p2": "Un pionnier du disco. Une icône mondiale de la musique. Un performer électrisant.",
+"p3": "Cerrone est l’une des figures les plus influentes du disco, reconnu pour son son emblématique, son succès international et sa capacité à réunir les générations autour de la musique.",
+"p4": "Des Jeux olympiques de Paris 2024 au Montreux Jazz Festival, ses performances associent les grands classiques du disco à une énergie électronique contemporaine.",
+"p5": "Fort d’une carrière de plusieurs décennies et d’un nouvel album très attendu en 2026, Cerrone continue de réinventer l’expérience disco, avec des performances inoubliables qui mêlent héritage, glamour et sophistication moderne.",
+"p7": "https://www.youtube.com/watch?v=Utdu8wq4t6w&list=RDUtdu8wq4t6w&start_radio=1&t=510s"
 }
 },
 "s40": {
-"e1": {
-"p0": "DJ"
-},
-"e2": {
-"p0": "CHLOÉ CAILLET",
-"p1": "youtube.com/watch?v=uMvEaObWvgc"
-}
-},
-"s41": {
 "e1": {
 "p0": "CHAPITRE 2",
 "p1": "ULTRA VIOLET LOUNGE",
 "p2": "PAR HOUSE OF WUNDER"
 }
 },
-"s42": {
-"e1": {
+"s41": {
+"e0": {
 "p0": "OBJECTIFS"
 },
-"e2": {
-"p0": "FAIRE DU BUSINESS",
-"p1": "Présenter la collection, prendre des commandes, signer de nouveaux retailers et développer les relations presse.",
-"p2": "⟦r21⟧Indicateur de succès : ⟦/⟧⟦r10⟧10 rendez-vous par jour.⟦/⟧"
-},
 "e3": {
-"p0": "⟦r21⟧Détaillants : ⟦/⟧⟦r10⟧leur donner envie de commencer une nouvelle aventure avec House of Wunder.⟦/⟧",
-"p1": "⟦r21⟧Journalistes : ⟦/⟧⟦r10⟧leur offrir une histoire forte à raconter, susciter des retombées organiques et inscrire durablement la marque dans leur esprit.⟦/⟧",
-"p2": "⟦r21⟧Collectionneurs : ⟦/⟧⟦r10⟧leur permettre de découvrir et d'essayer les montres dans des conditions privilégiées.⟦/⟧"
+"p0": "FAIRE CROÎTRE L’ACTIVITÉ",
+"p2": "Présenter la collection, prendre des commandes, signer de nouveaux retailers et développer les relations presse. Indicateur de succès : 10 rendez-vous par jour.",
+"p3": "Détaillants : leur donner envie de commencer une nouvelle aventure avec House of Wunder.",
+"p4": "Journalistes : leur offrir une histoire forte à raconter, susciter des retombées organiques et inscrire durablement la marque dans leur esprit.",
+"p5": "Collectionneurs : leur offrir une occasion exclusive de découvrir, de vivre et d’essayer les montres dans un cadre intime et raffiné."
+}
+},
+"s42": {
+"e0": {
+"p0": "LA VITRINE",
+"p2": "Le monogramme W de la marque, en néon violet, est suspendu derrière le vitrage. Le soir, sa lumière déborde sur la Grand-Rue et fait de la vitrine un repère visuel saisissant."
 }
 },
 "s43": {
 "e1": {
-"p0": "LA VITRINE",
-"p1": "Le monogramme W de la marque, en néon violet, est suspendu derrière le vitrage. Le soir, sa lumière déborde sur la Grand-Rue et signale le lieu."
+"p0": "PLAN"
 }
 },
 "s44": {
-"e1": {
-"p0": "PLAN"
-},
-"e2": {
-"p0": "EXPOSITION DE MARQUE"
-},
 "e3": {
-"p0": "ACCUEIL"
-},
-"e4": {
-"p0": "SALON / INTERVIEWS"
-},
-"e5": {
-"p0": "F&B"
-},
-"e6": {
-"p0": "ESPACE D’ATTENTE PRIVÉ OU SALON 2"
-},
-"e7": {
-"p0": "BACK OFFICE"
+"p0": "ESPACE D’EXPOSITION"
 }
 },
 "s45": {
-"e2": {
-"p0": "LOUNGE",
-"p1": "ARRIVÉE ET ACCUEIL",
-"p2": "Les invités sont accueillis dans un élégant espace d’exposition qui présente les collections."
+"e3": {
+"p0": "Archives de la marque : son histoire, son héritage et la vision de son fondateur",
+"p1": "Photographie des produits",
+"p2": "Focus sur les pierres naturelles et les motifs singuliers : malachite, howlite, azurite-malachite, œil de faucon, météorite, références artistiques et motif Clous de Paris",
+"p3": "Inspirations Art déco",
+"p4": "Photographies de Palma et de l’atelier",
+"p5": "Socles d’exposition sculpturaux"
+},
+"e6": {
+"p0": "CONTENU DE L’EXPOSITION"
 }
 },
 "s46": {
-"e1": {
-"p0": "ULTRA VIOLET LOUNGE"
+"e2": {
+"p0": "LA STATUE (en option)"
+},
+"e3": {
+"p0": "Une pièce sculpturale au centre de l’exposition : une statue parée d’un collier ou d’une montre, qui brouille la frontière entre l’art, la joaillerie et l’horlogerie."
 }
 },
 "s48": {
-"e1": {
-"p0": "LOUNGE"
+"e3": {
+"p0": "ACCUEIL ET LOUNGE"
 },
-"e2": {
-"p0": "ATELIER MARBLING"
-}
-},
-"s49": {
-"e0": {
-"p0": "STATUES"
+"e4": {
+"p0": "À l’accueil, l’équipe confirme l’identité de l’invité et organise son expérience selon la disponibilité des représentants de la marque et du salon privé.",
+"p3": "Au fond de la salle, derrière un rideau de maille métallique tactile qui fait écho à la fluidité du Wunderflow, un salon privé accueille journalistes et collectionneurs dans un cadre lumineux, chaleureux et intime."
 }
 },
 "s50": {
+"e1": {
+"p0": "STYLISME DU LOUNGE"
+}
+},
+"s51": {
 "e4": {
-"p0": "LOUNGE",
-"p1": "EXPOSITION CONTENU DE MARQUE",
-"p2": "Archives de la marque",
-"p3": "Shooting",
-"p4": "Focus sur les pierres et les motifs",
-"p5": "Inspirations art déco",
-"p6": "Photo de Palma et de l’atelier",
-"p7": "Stèles : objets et bras avec montres, sous verre",
-"p8": "Malachite, howlite, azurite-malachite, œil de faucon, météorite, Art inspo et motif Clous de Paris."
+"p0": "SOUS-SOL"
 }
 },
 "s52": {
+"e3": {
+"p0": "BAR ET CUISINE"
+}
+},
+"s53": {
 "e1": {
-"p0": "ULTRA VIOLET LOUNGE"
+"p0": "FOOD & DRINKS",
+"p1": "Boissons : champagne, vin, tequila, sodas bio et café",
+"p3": "Bouchées salées : olives d’Espagne, mini cannelés au parmesan et madeleines salées",
+"p5": "Bouchées sucrées : fruits frais et chocolats signature"
+}
+},
+"s54": {
+"e3": {
+"p0": "ESPACE D’ATTENTE / SECOND LOUNGE"
 }
 },
 "s55": {
 "e0": {
-"p0": "DÉCO & ART FLORAL"
+"p0": "PARCOURS INVITÉ"
 }
 },
-"s60": {
-"e2": {
-"p0": "FOOD & DRINKS",
-"p1": "⟦r21⟧Boissons : ⟦/⟧⟦r10⟧champagne, vin, tequila, sodas bio et café⟦/⟧",
-"p2": "⟦r21⟧Salées : ⟦/⟧⟦r10⟧olives d’Espagne, mini cannelés au parmesan et madeleines salées⟦/⟧",
-"p3": "⟦r21⟧Sucré : ⟦/⟧⟦r10⟧fruits et chocolats signature⟦/⟧"
-}
-},
-"s62": {
-"e1": {
-"p0": "PARCOURS INVITÉ",
-"p1": "⟦r23⟧À l’accueil⟦/⟧⟦r24⟧, l’équipe confirme leur identité et organise leur expérience selon la disponibilité des représentants de la marque et du salon privé.⟦/⟧",
-"p2": "Selon leur profil, les invités sont reçus personnellement soit par l’équipe commerciale et le CEO, soit par la direction de la communication et le CEO."
-}
-},
-"s63": {
-"e1": {
+"s56": {
+"e0": {
 "p0": "PARCOURS INVITÉ"
 },
-"e2": {
+"e1": {
 "p0": "OPTION 1 : EXPÉRIENCE IMMÉDIATE",
 "p1": "Si le salon privé et l’équipe dédiée sont disponibles, les invités suivent immédiatement le parcours suivant."
 },
-"e3": {
-"p0": "⟦r21⟧Boisson d’accueil : ⟦/⟧⟦r10⟧une boisson est offerte aux invités dès leur arrivée.⟦/⟧",
-"p1": "⟦r21⟧Visite guidée de l’exposition : ⟦/⟧⟦r10⟧les représentants de la marque ou le CEO présentent la marque et les collections, et partagent leur regard sur les pièces exposées.⟦/⟧",
-"p2": "⟦r21⟧Expérience marbling : ⟦/⟧⟦r10⟧les invités découvrent l’activation marbling. Leur cadeau personnalisé est réalisé pendant leur rendez-vous privé.⟦/⟧",
-"p3": "⟦r21⟧Rendez-vous privé : ⟦/⟧⟦r10⟧les invités entrent dans le salon privé pour un essayage des produits et/ou une interview, selon leur profil.⟦/⟧",
-"p4": "⟦r21⟧Cadeau et départ : ⟦/⟧⟦r10⟧avant de partir, les invités reçoivent leur cadeau marbling personnalisé et la documentation de la marque qui les concerne.⟦/⟧"
+"e2": {
+"p0": "⟦r22⟧Boisson d’accueil : ⟦/⟧⟦r10⟧une boisson est offerte aux invités dès leur arrivée.⟦/⟧",
+"p1": "⟦r22⟧Visite guidée de l’exposition : ⟦/⟧⟦r10⟧les représentants de la marque ou le CEO présentent la marque et les collections, et partagent leur regard sur les pièces exposées.⟦/⟧",
+"p2": "⟦r22⟧Rendez-vous privé : ⟦/⟧⟦r10⟧les invités entrent dans le salon privé pour un essayage des produits et/ou une interview, selon leur profil.⟦/⟧",
+"p3": "⟦r22⟧Cadeau et départ : ⟦/⟧⟦r10⟧avant de partir, les invités reçoivent leur cadeau marbling personnalisé et la documentation de la marque qui les concerne.⟦/⟧"
 }
 },
-"s64": {
-"e1": {
+"s57": {
+"e0": {
 "p0": "PARCOURS INVITÉ"
 },
-"e2": {
+"e1": {
 "p0": "OPTION 2 : ATTENTE AVANT LE RENDEZ-VOUS PRIVÉ",
 "p1": "Si le salon privé ou l’équipe dédiée est déjà occupé, les invités sont conviés au sous-sol pour profiter d’un moment d’hospitalité en attendant leur rendez-vous."
 },
+"e2": {
+"p0": "⟦r22⟧Boisson personnalisée : ⟦/⟧⟦r10⟧les invités sont accueillis au bar et se voient offrir une boisson personnalisée.⟦/⟧",
+"p1": "⟦r22⟧Salon d’hospitalité privé : ⟦/⟧⟦r10⟧les invités sont conviés à se détendre dans un espace lounge dédié.⟦/⟧",
+"p2": "Dès que les représentants de la marque et le salon privé sont disponibles, un membre de l’équipe raccompagne les invités à l’étage.",
+"p3": "⟦r22⟧Expérience privée : ⟦/⟧⟦r10⟧les invités suivent le même parcours que dans l’option 1 : visite guidée de l’exposition, rendez-vous privé, cadeau et départ.⟦/⟧"
+}
+},
+"s58": {
+"e2": {
+"p0": "PARLONS-EN."
+},
 "e3": {
-"p0": "⟦r21⟧Boisson personnalisée : ⟦/⟧⟦r10⟧les invités sont accueillis au bar et se voient offrir une boisson personnalisée.⟦/⟧",
-"p1": "⟦r21⟧Salon d’hospitalité privé : ⟦/⟧⟦r10⟧les invités sont conviés à se détendre dans un espace lounge dédié.⟦/⟧",
-"p2": "⟦r21⟧Accompagnement personnel : ⟦/⟧⟦r10⟧dès que les représentants de la marque et le salon privé sont disponibles, un membre de l’équipe raccompagne les invités à l’étage.⟦/⟧",
-"p3": "⟦r21⟧Expérience privée : ⟦/⟧⟦r10⟧les invités suivent le même parcours que dans l’option 1 : visite guidée de l’exposition, expérience marbling, rendez-vous privé, cadeau et départ.⟦/⟧"
+"p0": "BLACK FLOWER AGENCY"
 }
 },
 "foot": {
@@ -479,8 +482,7 @@
 "expo": "EXPOSITION",
 "styling": "STYLISME",
 "gifting": "CADEAUX",
-"programme": "PROGRAMME",
-"marbling": "MARBLING",
+"programme": "DÉROULÉ",
 "journey": "PARCOURS INVITÉ"
 },
 "lbl": {
@@ -492,62 +494,56 @@
 "s06": "Ultraviolet : révéler l’invisible",
 "s07": "CHAPITRE 1 · ULTRA VIOLET CLUB",
 "s08": "OBJECTIFS",
-"s09": "IDÉE D’INVITATION · UN SIMPLE IMPRIMÉ À EFFET UV",
-"s10": "IDÉE D’INVITATION · UN CARRÉ D’ACRYLIQUE VIOLET",
-"s11": "IDÉE D’INVITATION · COFFRET AVEC LAMPE UV",
-"s12": "ENTRÉE",
-"s13": "ACCUEIL",
-"s14": "INSPIRATION POUR LES TENUES DU PERSONNEL",
-"s15": "MEZZANINE",
-"s16": "PLAN",
-"s17": "PHOTOCALL, option 1",
-"s18": "PHOTOCALL, option 2",
-"s19": "LOUNGE ET CABINE DJ",
-"s20": "DÉTAILS DU CLUB",
-"s21": "CARTE DES COCKTAILS",
-"s22": "COCKTAILS SIGNATURE",
-"s23": "CONCEPT CULINAIRE",
-"s24": "EXEMPLES",
-"s25": "CABINE DJ AVEC ÉCRAN",
-"s26": "ESPACE D’EXPOSITION, option 1",
-"s27": "TYPES DE PRÉSENTOIRS",
-"s28": "ESPACE D’EXPOSITION, option 2",
-"s29": "STYLISME DES MANNEQUINS",
-"s30": "CADEAU, OPTION 1",
-"s31": "CADEAU, OPTION 2",
-"s32": "OPTIONS DE SAC CADEAU",
-"s33": "OPTIONS DE SAC CADEAU",
-"s34": "PROGRAMME",
-"s35": "PREMIÈRE PARTIE",
-"s36": "DJ",
-"s37": "DJ · DEAN DE LA RICHARDIÈRE",
+"s09": "INSPIRATIONS POUR L’INVITATION",
+"s10": "ENTRÉE",
+"s11": "ACCUEIL",
+"s12": "INSPIRATION POUR LES TENUES DU PERSONNEL",
+"s13": "MEZZANINE",
+"s14": "PLAN",
+"s15": "PHOTOCALL, option 1",
+"s16": "PHOTOCALL, option 2",
+"s17": "LOUNGE ET CABINE DJ",
+"s18": "DÉTAILS DU CLUB",
+"s19": "CARTE DES COCKTAILS",
+"s20": "CARTE DES COCKTAILS",
+"s21": "COCKTAILS SIGNATURE",
+"s22": "CONCEPT CULINAIRE",
+"s23": "EXEMPLES",
+"s24": "CABINE DJ AVEC ÉCRAN",
+"s25": "ESPACE D’EXPOSITION, option 1",
+"s26": "TYPES DE PRÉSENTOIRS",
+"s27": "STYLISME DES MANNEQUINS",
+"s28": "CADEAU, OPTION 1",
+"s29": "CADEAU, OPTION 2",
+"s30": "CADEAU, OPTION 3",
+"s31": "SAC CADEAU, OPTION PREMIUM",
+"s32": "SAC CADEAU, OPTION TOTE BAG",
+"s33": "DÉROULÉ DE LA SOIRÉE",
+"s34": "DÉROULÉ DE LA SOIRÉE",
+"s35": "DJ · GOURMET",
+"s36": "DJ · NATHALIE DUCHENE",
+"s37": "DJ · DEAN DE LA RICHARDIERE",
 "s38": "DJ · FOLAMOUR",
 "s39": "DJ · CERRONE",
-"s40": "DJ",
-"s41": "CHAPITRE 2 · ULTRA VIOLET LOUNGE",
-"s42": "OBJECTIFS",
-"s43": "LA VITRINE",
-"s44": "PLAN",
-"s45": "LOUNGE · ARRIVÉE ET ACCUEIL",
-"s46": "ULTRA VIOLET LOUNGE",
-"s47": "ULTRA VIOLET LOUNGE",
-"s48": "LOUNGE",
-"s49": "STATUES",
-"s50": "LOUNGE · EXPOSITION CONTENU DE MARQUE",
-"s51": "LOUNGE · EXPOSITION CONTENU DE MARQUE",
-"s52": "ULTRA VIOLET LOUNGE",
-"s53": "ULTRA VIOLET LOUNGE",
-"s54": "ULTRA VIOLET LOUNGE",
-"s55": "DÉCO & ART FLORAL",
-"s56": "DÉCO & ART FLORAL",
-"s57": "DÉCO & ART FLORAL",
-"s58": "DÉCO & ART FLORAL",
-"s59": "DÉCO & ART FLORAL",
-"s60": "FOOD & DRINKS",
-"s61": "FOOD & DRINKS",
-"s62": "PARCOURS INVITÉ",
-"s63": "PARCOURS INVITÉ",
-"s64": "PARCOURS INVITÉ"
+"s40": "CHAPITRE 2 · ULTRA VIOLET LOUNGE",
+"s41": "OBJECTIFS",
+"s42": "LA VITRINE",
+"s43": "PLAN",
+"s44": "ESPACE D’EXPOSITION",
+"s45": "Archives de la marque : son histoire, son héritage et la…",
+"s46": "LA STATUE (en option)",
+"s47": "LA STATUE (en option)",
+"s48": "ACCUEIL ET LOUNGE",
+"s49": "ACCUEIL ET LOUNGE",
+"s50": "STYLISME DU LOUNGE",
+"s51": "SOUS-SOL",
+"s52": "BAR ET CUISINE",
+"s53": "FOOD & DRINKS",
+"s54": "ESPACE D’ATTENTE / SECOND LOUNGE",
+"s55": "PARCOURS INVITÉ",
+"s56": "PARCOURS INVITÉ",
+"s57": "PARCOURS INVITÉ",
+"s58": "PARLONS-EN."
 },
 "meta": {
 "title": "House of Wunder x W&W 2027 · Ultra Violet",

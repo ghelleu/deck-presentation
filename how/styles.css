@@ -191,12 +191,12 @@ html.gated .hud, html.gated .progress, html.gated .aura-cursor { display: none !
 .r16{font-family:var(--text);font-weight:400;font-size:21.00px;color:#ece8ef}
 .r17{font-family:var(--text);font-weight:700;font-size:56.00px;color:#f5f4f0}
 .r18{font-family:var(--text);font-weight:700;font-size:26.00px;color:#352a3a}
-.r19{font-family:var(--text);font-weight:700;font-size:22.00px;color:#352a3a;letter-spacing:1.20px}
-.r20{font-family:var(--text);font-weight:400;font-size:18.00px;color:#b08d66;letter-spacing:2.00px}
-.r21{font-family:var(--text);font-weight:700;font-size:25.00px;color:#352a3a}
-.r22{font-family:var(--text);font-weight:400;font-size:15.00px;color:#ffffff;letter-spacing:2.00px}
-.r23{font-family:var(--text);font-weight:700;font-size:44.00px;color:#f5f4f0}
-.r24{font-family:var(--text);font-weight:400;font-size:44.00px;color:#f5f4f0}
+.r19{font-family:var(--text);font-weight:700;font-size:22.00px;color:#c2a07a;letter-spacing:1.20px}
+.r20{font-family:var(--text);font-weight:400;font-size:25.00px;color:#ece8ef;letter-spacing:2.00px}
+.r21{font-family:var(--text);font-weight:400;font-size:18.00px;color:#b08d66;letter-spacing:2.00px}
+.r22{font-family:var(--text);font-weight:700;font-size:25.00px;color:#352a3a}
+.r23{font-family:var(--display);font-weight:300;font-size:88.00px}
+.r24{font-family:var(--text);font-weight:400;font-size:24.00px;color:#b8936a;letter-spacing:8.00px}
 
 /* ---- entrances (played each time a slide becomes current) */
 .slide.play .in-rise { animation: inRise 1100ms var(--out) both; }
@@ -239,7 +239,7 @@ html.gated .hud, html.gated .progress, html.gated .aura-cursor { display: none !
 .slide .el.tx.lbl.lbl.lbl { width: max-content !important; translate: -50% 0 !important; }
 .slide .lbl .p { white-space: nowrap; }
 
-html[lang="fr"] #s24 .fr-wide { width: 905px !important; }
+html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 
 /* ---- steps that open like a curtain */
 .slide [data-step].st-wipe-u, .slide [data-step].st-wipe-r { opacity: 1; transform: none; filter: none; }
@@ -322,6 +322,21 @@ html[lang="fr"] #s24 .fr-wide { width: 905px !important; }
 .part .ptitle .p, .part .ptitle .p span { font-family: var(--display) !important; font-weight: 400 !important; font-size: 112px !important; line-height: 1.1 !important;
   letter-spacing: 4px !important; color: #352a3a !important; }
 .part::after { content: ""; position: absolute; left: 50%; top: 735px; width: 140px; height: 1px; margin-left: -70px; background: #c2a07a; }
+
+/* 33 / 34 run of show: moments in two columns */
+.ros .ros-col { display: block !important; column-count: 2; column-gap: 96px; }
+.ros .ros-col .p { break-inside: avoid; }
+.ros .ros-h { margin-top: 34px !important; margin-bottom: 18px !important; padding-top: 22px !important; border-top: 1px solid rgba(194, 160, 122, 0.6); }
+.ros .ros-h:first-child, .ros .ros-brk { margin-top: 0 !important; }
+.ros .ros-brk { break-before: column; }
+.ros .ros-l { margin-bottom: 12px !important; line-height: 1.45 !important; }
+.ros .ros-gap { display: none !important; }
+.part.dark .ptitle .p, .part.dark .ptitle .p span { color: #f5f4f0 !important; }
+.part.dark::after { top: 700px; }
+.veil-tb { z-index: 3 !important; background: linear-gradient(180deg, rgba(24, 16, 34, 0.55) 0, rgba(24, 16, 34, 0) 300px, rgba(24, 16, 34, 0) 820px, rgba(24, 16, 34, 0.5) 100%); pointer-events: none; }
+#s31 .tx, #s31 .ftr { z-index: 5 !important; }
+/* 41 objectives */
+.objectifs .kpi-l { margin-bottom: 36px !important; }
 
 /* 40 like the other DJs */
 .dj-like .tx .p { text-align: left !important; }
