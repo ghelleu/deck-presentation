@@ -344,6 +344,8 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 .slide [data-step].dissolve { transform: none; filter: none; transition: opacity 1500ms var(--ease); z-index: 1; }
 .slide .over { z-index: 4; }
 .yt-gap { margin-top: 1.45em !important; }
+.ftr-narrow .ftr-ev { display: none; }
+.ftr span { white-space: nowrap; }
 /* 41 objectives */
 .objectifs .kpi-l { margin-bottom: 36px !important; }
 
