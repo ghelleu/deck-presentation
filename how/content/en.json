@@ -237,11 +237,6 @@
 "p0": "GIFTING OPTION 2"
 }
 },
-"s30": {
-"e3": {
-"p0": "GIFTING OPTION 3"
-}
-},
 "s31": {
 "e1": {
 "p0": "GIFT BAG OPTION - Premium"
@@ -535,35 +530,34 @@
 "s28": "MODEL STYLING",
 "s29": "GIFTING OPTION 1",
 "s30": "GIFTING OPTION 2",
-"s31": "GIFTING OPTION 3",
-"s32": "GIFT BAG OPTION - Premium",
-"s33": "GIFT BAG OPTION – Tote bag",
+"s31": "GIFT BAG OPTION - Premium",
+"s32": "GIFT BAG OPTION – Tote bag",
+"s33": "RUN OF SHOW",
 "s34": "RUN OF SHOW",
-"s35": "RUN OF SHOW",
-"s36": "DJ · GOURMET",
-"s37": "DJ · NATHALIE DUCHENE",
-"s38": "DJ · DEAN DE LA RICHARDIERE",
-"s39": "DJ · FOLAMOUR",
-"s40": "DJ · CERRONE",
-"s41": "CHAPTER 2 · ULTRA VIOLET LOUNGE",
-"s42": "OBJECTIVES",
-"s43": "THE STOREFRONT",
-"s44": "FLOORPLAN",
-"s45": "EXHIBITION SPACE",
-"s46": "Brand archives: the brand’s story, heritage and founder’s vision",
+"s35": "DJ · GOURMET",
+"s36": "DJ · NATHALIE DUCHENE",
+"s37": "DJ · DEAN DE LA RICHARDIERE",
+"s38": "DJ · FOLAMOUR",
+"s39": "DJ · CERRONE",
+"s40": "CHAPTER 2 · ULTRA VIOLET LOUNGE",
+"s41": "OBJECTIVES",
+"s42": "THE STOREFRONT",
+"s43": "FLOORPLAN",
+"s44": "EXHIBITION SPACE",
+"s45": "Brand archives: the brand’s story, heritage and founder’s vision",
+"s46": "THE STATUE (optional)",
 "s47": "THE STATUE (optional)",
-"s48": "THE STATUE (optional)",
+"s48": "WELCOME DESK AND LOUNGE",
 "s49": "WELCOME DESK AND LOUNGE",
-"s50": "WELCOME DESK AND LOUNGE",
-"s51": "LOUNGE STYLING",
-"s52": "LOWER GROUND FLOOR",
-"s53": "BAR AND KITCHEN",
-"s54": "FOOD & DRINKS",
-"s55": "WAITING AREA / SECOND LOUNGE",
+"s50": "LOUNGE STYLING",
+"s51": "LOWER GROUND FLOOR",
+"s52": "BAR AND KITCHEN",
+"s53": "FOOD & DRINKS",
+"s54": "WAITING AREA / SECOND LOUNGE",
+"s55": "GUEST JOURNEY",
 "s56": "GUEST JOURNEY",
 "s57": "GUEST JOURNEY",
-"s58": "GUEST JOURNEY",
-"s59": "LET’S TALK."
+"s58": "LET’S TALK."
 },
 "meta": {
 "title": "House of Wunder x W&W 2027 · Ultra Violet",
