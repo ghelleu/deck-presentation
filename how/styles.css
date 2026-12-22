@@ -276,7 +276,7 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
   font-size: 72px !important; line-height: 1.15 !important; font-weight: 400 !important; font-style: normal !important; color: #352a3a !important;
   letter-spacing: 0 !important; text-transform: none; }
 .concept .tx .facet span { font: inherit !important; color: inherit !important; letter-spacing: inherit !important; }
-.concept .tx .f1 { font-style: italic !important; color: #7a5c3d !important; }
+.concept .tx .f1 { font-style: italic !important; color: #352a3a !important; }
 .facet-count { position: absolute; left: 0; right: 0; top: 860px; height: 30px; text-align: center; font: 400 18px/1 var(--text);
   font-stretch: 125%; letter-spacing: 6px; color: #9e7e5e; }
 .facet-count span { position: absolute; left: 0; right: 0; top: 0; }
@@ -334,7 +334,14 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 .part.dark .ptitle .p, .part.dark .ptitle .p span { color: #f5f4f0 !important; }
 .part.dark::after { top: 700px; }
 .veil-tb { z-index: 3 !important; background: linear-gradient(180deg, rgba(24, 16, 34, 0.55) 0, rgba(24, 16, 34, 0) 300px, rgba(24, 16, 34, 0) 820px, rgba(24, 16, 34, 0.5) 100%); pointer-events: none; }
-#s31 .tx, #s31 .ftr { z-index: 5 !important; }
+.veil-strong { background: linear-gradient(180deg, rgba(24, 16, 34, 0.78) 0, rgba(24, 16, 34, 0.35) 260px, rgba(24, 16, 34, 0) 420px, rgba(24, 16, 34, 0) 800px, rgba(24, 16, 34, 0.6) 100%) !important; }
+#s31 .tx, #s31 .ftr, #s44 .tx, #s44 .ftr { z-index: 5 !important; }
+/* 08 objectives, centred */
+.obj8b .p:first-child, .obj8b .p:first-child span { font-family: var(--display) !important; font-weight: 400 !important; font-size: 54px !important; line-height: 1.15 !important; letter-spacing: 2px !important; margin-bottom: 34px !important; }
+.obj8b .p:not(:first-child), .obj8b .p:not(:first-child) span { font-size: 27px !important; line-height: 1.6 !important; }
+/* a full picture that dissolves in on the next click */
+.slide [data-step].dissolve { transform: none; filter: none; transition: opacity 1500ms var(--ease); z-index: 1; }
+.slide .over { z-index: 4; }
 /* 41 objectives */
 .objectifs .kpi-l { margin-bottom: 36px !important; }
 
@@ -366,4 +373,17 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 
 /* Termina Test keeps to the characters it really draws: everything else comes from Archivo */
 .slide .mul { font-family: "Archivo", sans-serif; font-weight: 400; font-stretch: 100%; font-size: 0.86em; }
+
+/* plans extracted from the SVG base plan, for validation */
+.planx { z-index: 1; overflow: visible; }
+.planx .pmk { position: absolute; translate: -50% -50%; display: flex; flex-direction: column; align-items: center; gap: 10px; white-space: nowrap; }
+.planx .pmk b { display: block; width: 44px; height: 44px; border-radius: 50%; background: #e3bf8c; color: #1b1424; font: 700 22px/44px var(--text); text-align: center; }
+.planx .pmk span { max-width: 230px; white-space: normal; font: 700 16px/1.3 var(--text); font-stretch: 125%; letter-spacing: 3px; color: #e3bf8c; text-transform: uppercase; text-align: center; text-shadow: 0 0 12px #0e0b17, 0 0 4px #0e0b17; }
+.planx .pnote { position: absolute; translate: -50% -50%; white-space: nowrap; font: italic 400 21px/1 Georgia, 'Times New Roman', serif; color: rgba(239, 231, 218, 0.78); }
+.planx .pscale { position: absolute; height: 26px; color: rgba(239, 231, 218, 0.75); font: 400 15px/1 var(--text); font-stretch: 125%; letter-spacing: 2px; }
+.planx .pscale i { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: currentColor; }
+.planx .pscale span { position: absolute; top: 10px; } .planx .pscale span:first-of-type { left: 0; translate: -50% 0; } .planx .pscale span:last-of-type { right: 0; translate: 50% 0; }
+.pcheck { position: absolute; right: 128px; top: 137px; font: 400 14px/1.4 var(--text); font-stretch: 125%; letter-spacing: 3px; color: #e3bf8c; text-transform: uppercase; text-align: right; z-index: 3; }
+
+.pkick { position: absolute; left: 128px; top: 137px; font: 400 22px/1 var(--text); font-stretch: 125%; letter-spacing: 8.8px; color: #c2a07a; z-index: 3; }
 

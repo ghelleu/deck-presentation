@@ -205,7 +205,7 @@
 },
 "s25": {
 "e1": {
-"p0": "EXHIBITION SPACE – Option 1"
+"p0": "EXHIBITION SPACE – Option 1 without curtain"
 }
 },
 "s26": {
@@ -485,6 +485,26 @@
 "programme": "RUN OF SHOW",
 "journey": "GUEST JOURNEY"
 },
+"opt2": {
+"title": "EXHIBITION SPACE – Option 2 with curtains"
+},
+"plan": {
+"rez1": "RECEPTION DESK",
+"rez2": "PIANO (to be placed)",
+"ent2": "CLOAKROOM",
+"ss3": "ARRIVAL INTO THE CLUB",
+"ss4": "BAR & MIXOLOGISTS",
+"ss5": "PHOTO CALL",
+"ss6": "DJ BOOTH",
+"ss7": "JEWELRY & WATCH EXHIBITION",
+"ss8": "DESK",
+"ssll": "Lower level",
+"ssbo": "kitchens, service and back office",
+"k10": "ENTRANCE",
+"k13": "MEZZANINE",
+"k14": "LOWER LEVEL / CLUB",
+"chk": "Plan extracted from the SVG base plan · to be validated"
+},
 "lbl": {
 "s01": "PRESS AND RETAILERS EVENT 2027",
 "s02": "ULTRA VIOLET",
@@ -496,10 +516,13 @@
 "s08": "OBJECTIVES",
 "s09": "INVITATION INSPIRATIONS",
 "s10": "ENTRANCE",
+"s10x": "ENTRANCE",
 "s11": "RECEPTION DESK",
 "s12": "STAFF STYLING INSPIRATION",
 "s13": "MEZZANINE",
+"s13x": "MEZZANINE",
 "s14": "FLOORPLAN",
+"s14x": "FLOORPLAN",
 "s15": "PHOTOCALL – option 1",
 "s16": "PHOTOCALL – option 2",
 "s17": "LOUNGE AND DJ BOOTH",
@@ -510,7 +533,8 @@
 "s22": "FOOD CONCEPT",
 "s23": "EXAMPLES",
 "s24": "DJ BOOTH WITH SCREEN",
-"s25": "EXHIBITION SPACE – Option 1",
+"s25": "EXHIBITION SPACE – Option 1 without curtain",
+"s25b": "EXHIBITION SPACE – Option 1 without curtain",
 "s26": "DISPLAY TYPES",
 "s27": "MODEL STYLING",
 "s28": "GIFTING OPTION 1",

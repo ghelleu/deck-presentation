@@ -205,7 +205,7 @@
 },
 "s25": {
 "e1": {
-"p0": "ESPACE D’EXPOSITION, option 1"
+"p0": "ESPACE D’EXPOSITION – Option 1 sans rideau"
 }
 },
 "s26": {
@@ -485,6 +485,26 @@
 "programme": "DÉROULÉ",
 "journey": "PARCOURS INVITÉ"
 },
+"opt2": {
+"title": "ESPACE D’EXPOSITION – Option 2 avec rideaux"
+},
+"plan": {
+"rez1": "ACCUEIL",
+"rez2": "PIANO (à placer)",
+"ent2": "VESTIAIRE",
+"ss3": "ARRIVÉE DANS LE CLUB",
+"ss4": "BAR ET MIXOLOGUES",
+"ss5": "PHOTOCALL",
+"ss6": "CABINE DJ",
+"ss7": "EXPOSITION BIJOUX ET MONTRES",
+"ss8": "COMPTOIR",
+"ssll": "Niveau inférieur",
+"ssbo": "cuisines, service et back office",
+"k10": "ENTRÉE",
+"k13": "MEZZANINE",
+"k14": "NIVEAU INFÉRIEUR / CLUB",
+"chk": "Plan extrait du fond de plan SVG · à valider"
+},
 "lbl": {
 "s01": "PRESS AND RETAILERS EVENT 2027",
 "s02": "ULTRA VIOLET",
@@ -496,10 +516,13 @@
 "s08": "OBJECTIFS",
 "s09": "INSPIRATIONS POUR L’INVITATION",
 "s10": "ENTRÉE",
+"s10x": "ENTRÉE",
 "s11": "ACCUEIL",
 "s12": "INSPIRATION POUR LES TENUES DU PERSONNEL",
 "s13": "MEZZANINE",
+"s13x": "MEZZANINE",
 "s14": "PLAN",
+"s14x": "PLAN",
 "s15": "PHOTOCALL, option 1",
 "s16": "PHOTOCALL, option 2",
 "s17": "LOUNGE ET CABINE DJ",
@@ -510,7 +533,8 @@
 "s22": "CONCEPT CULINAIRE",
 "s23": "EXEMPLES",
 "s24": "CABINE DJ AVEC ÉCRAN",
-"s25": "ESPACE D’EXPOSITION, option 1",
+"s25": "ESPACE D’EXPOSITION – Option 1 sans rideau",
+"s25b": "ESPACE D’EXPOSITION – Option 1 sans rideau",
 "s26": "TYPES DE PRÉSENTOIRS",
 "s27": "STYLISME DES MANNEQUINS",
 "s28": "CADEAU, OPTION 1",
