@@ -502,8 +502,7 @@
 "ssbo": "cuisines, service et back office",
 "k10": "ENTRÉE",
 "k13": "MEZZANINE",
-"k14": "NIVEAU INFÉRIEUR / CLUB",
-"chk": "Plan extrait du fond de plan SVG · à valider"
+"k14": "NIVEAU INFÉRIEUR / CLUB"
 },
 "lbl": {
 "s01": "PRESS AND RETAILERS EVENT 2027",
@@ -516,13 +515,10 @@
 "s08": "OBJECTIFS",
 "s09": "INSPIRATIONS POUR L’INVITATION",
 "s10": "ENTRÉE",
-"s10x": "ENTRÉE",
 "s11": "ACCUEIL",
 "s12": "INSPIRATION POUR LES TENUES DU PERSONNEL",
 "s13": "MEZZANINE",
-"s13x": "MEZZANINE",
 "s14": "PLAN",
-"s14x": "PLAN",
 "s15": "PHOTOCALL, option 1",
 "s16": "PHOTOCALL, option 2",
 "s17": "LOUNGE ET CABINE DJ",
