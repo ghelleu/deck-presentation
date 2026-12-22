@@ -378,7 +378,7 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 
 /* Termina Test keeps to the characters it really draws: everything else comes from Archivo */
 .slide .im.hl { pointer-events: auto; }
-.slide .im.hl { background: #8a55ee; }
+.slide .im.hl:hover { background: #8a55ee; }
 .slide .im.hl img { transition: filter 420ms ease; }
 .slide .im.hl:hover img { mix-blend-mode: multiply; filter: grayscale(0.35) contrast(1.05); }
 
