@@ -383,6 +383,9 @@ html[lang="fr"] #s23 .fr-wide { width: 905px !important; }
 .planx .pscale { position: absolute; height: 26px; color: rgba(239, 231, 218, 0.75); font: 400 15px/1 var(--text); font-stretch: 125%; letter-spacing: 2px; }
 .planx .pscale i { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: currentColor; }
 .planx .pscale span { position: absolute; top: 10px; } .planx .pscale span:first-of-type { left: 0; translate: -50% 0; } .planx .pscale span:last-of-type { right: 0; translate: 50% 0; }
+.planx-soussol .pmk { gap: 7px; } .planx-soussol .pmk b { width: 36px; height: 36px; font-size: 18px; line-height: 36px; }
+.planx-soussol .pmk span { font-size: 14px; letter-spacing: 2.5px; max-width: 200px; }
+.planx-soussol .pnote { font-size: 20px; }
 .pcheck { position: absolute; right: 128px; top: 137px; font: 400 14px/1.4 var(--text); font-stretch: 125%; letter-spacing: 3px; color: #e3bf8c; text-transform: uppercase; text-align: right; z-index: 3; }
 
 .pkick { position: absolute; left: 128px; top: 137px; font: 400 22px/1 var(--text); font-stretch: 125%; letter-spacing: 8.8px; color: #c2a07a; z-index: 3; }
