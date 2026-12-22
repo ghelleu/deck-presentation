@@ -1,473 +1,546 @@
 {
- "cover": {
-  "left": "PRESS AND RETAILERS EVENT 2027",
-  "right": "BLACK FLOWER AGENCY"
- },
- "foot": {
-  "event": "PRESS AND RETAILERS EVENT 2027",
-  "agency": "BLACK FLOWER AGENCY"
- },
- "agenda": {
-  "label": "AGENDA",
-  "i1": "I. Introduction",
-  "i2": "II. Creative territories",
-  "i3": "III. Wrap up",
-  "i4": "IV. Activation mechanics",
-  "i5": "V. Venues"
- },
- "div1": {
-  "num": "I",
-  "title": "INTRODUCTION"
- },
- "div2": {
-  "num": "II",
-  "title": "CREATIVE TERRITORIES"
- },
- "div3": {
-  "num": "III",
-  "title": "wrap up"
- },
- "div4": {
-  "num": "IV",
-  "title": "ACTIVATION MECHANICS"
- },
- "div5": {
-  "num": "V",
-  "title": "venues"
- },
- "reality": {
-  "a": "Watches and Wonders is **the most**\n**competitive week** in watchmaking.",
-  "label": "THE REALITY",
-  "b": "It’s also the **hardest** time of year\nto break away from industry conventions."
- },
- "why": {
-  "label": "WHY",
-  "k1": "HISTORIC BRANDS",
-  "t1": "LOCKED IN LEGACY",
-  "p1": "Big maisons are constrained by their own heritage. For a maison that has been here for 150 years, every bold move gets sanded down by committees, heritage managers and the sheer gravity of the codes they have spent a century building. The result: impeccable and polished.",
-  "k2": "SMALL BRANDS",
-  "t2": "LOST IN THE CROWD",
-  "p2": "At the other end, younger independent brands enter the Carre des Horlogers: the right crowd, the right context, but a format that flattens everyone into the same grid. No room to breathe, no narrative space."
- },
- "opp": {
-  "label": "THE OPPORTUNITY",
-  "a": "Between the giants locked in their legacy and the independents swallowed by the format, there is\n**a place to take.**",
-  "b": "AND IT IS **OUT**\nOF WATCHES AND WONDERS."
- },
- "chal": {
-  "label": "THE CHALLENGE",
-  "a": "But getting out of WW is not enough. You need **a reason that pulls people across the city**.",
-  "b": "We are here to help you create\nthe **“worth it” factor**."
- },
- "lab": {
-  "concept1": "CONCEPT 1",
-  "concept2": "CONCEPT 2",
-  "concept3": "CONCEPT 3",
-  "concept4": "CONCEPT 4",
-  "promise": "THE PROMISE",
-  "narrative": "THE NARRATIVE",
-  "scen": "SCENOGRAPHIC INTENTION",
-  "idea": "IDEA",
-  "ideas": "IDEAS"
- },
- "c1": {
-  "title": "MYSTICAL\nMALLORCA",
-  "promise": "House of Wunder brings a sense of sophisticated wildness and spirituality into the the highly codified world of watchmaking.",
-  "narr": [
-   "**Experience the free spirit of Mallorca in Geneva.**",
-   "Escape the rush and grey skies of Geneva. Feel the wind in your hair, the sun on your skin. Step into a world where nature’s raw energy meets effortless sophistication, and laid-back days under the sun turn into glamorous evenings that seem to last forever."
-  ],
-  "scen": "Each island presents a product, accompanied by either a stone or a local art or craft object that inspires the brand. The island becomes a transportable unit, which can be deployed in another event.",
-  "m1": "RAW NATURE",
-  "m2": "REFLECTIVE SURFACE AND WATER ILLUSION",
-  "m3": "POWER OF STONES",
-  "m4": "LOCAL CRAFTMANSHIP",
-  "m5": "CONNECTION AND SHARED RITUAL",
-  "m6": "RELAXED SOPHISTICATION"
- },
- "c2": {
-  "title": "THE FLOW",
-  "promise": "House of Wunder reimagines the traditional showroom experience, creating a unique sensory journey that challenges conventions.",
-  "narr": [
-   "**A sensorial experience to bring the Wunderflow to life.**",
-   "Every House of Wunder bracelet features a unique Wunderflow sensation: a harmonious fusion of motion and fluidity that embraces the skin with a sensual feeling. We invite guests to discover the brand’s most distinctive signature, the Wunderflow, through an immersive art installation that transforms a unique tactile sensation into an artistic experience."
-  ],
-  "scen": "Guests move through a series of tactile materials (from soft velvet and delicate mesh to curtains of metallic links) experiencing the fluidity, movement and sensuality of Wunderflow against their skin.",
-  "m1": "FLOW",
-  "m2": "DRAPPING AND FLUIDITY",
-  "m3": "SKIN COLORS",
-  "m4": "BOUNCY TEXTURES",
-  "m5": "ENVELOPPEMENT ET IMMERSION"
- },
- "c3": {
-  "title": "BORN \nTO BE ART",
-  "promise": "House of Wunder invites guests to experience watches and jewellery as works of art.",
-  "narr": [
-   "**For one night, House of Wunder opens an imaginary museum.**",
-   "Part art gallery, part temple, this extraordinary space celebrates watches and jewellery as works of art. Rather than being displayed behind glass, the creations come to life on sculptures: a wrist adorned with a watch, a bust draped in a necklace, a sculptural silhouette revealing a precious detail. Each creation becomes a modern relic, dramatically lit and elevated to the status of a masterpiece."
-  ],
-  "scen": "A field of figures, endlessly repeated. Inside a black hall, a field of plinths, statues, headless mannequins and dark monoliths, each standing alone in its own beam of light",
-  "m1": "DRAMATIC LIGHTING, CHIAROSCURO",
-  "m2": "MODERN RELICS",
-  "m3": "LIVING SCULPTURES AND PAINTINGS",
-  "m4": "SURREAL TWISTS"
- },
- "c4": {
-  "title": "THE \nULTRAVIOLET \nCLUB",
-  "promise": "For one night, House of Wunder disrupts Geneva’s conventions, transforming the city’s understated elegance into something strange, sensual, and slightly unsettling.",
-  "narr": [
-   "**An after dark social club.**",
-   "Somewhere in Geneva, an unmarked door opens onto a world unlike anything the city has seen before. Strange, sensual and slightly unsettling, this Lynchian universe invites guests to leave conventions behind. Inside, a succession of themed rooms unfolds, each revealing a new facet of House of Wunder’s universe. The final destination: an all-purple nightclub."
-  ],
-  "scen": "The space unfolds as a series of interconnected rooms, each revealing a different secret of House of Wunder. Guests journey through the brand’s universe, discovering its wonders one by one, before reaching the final surprise: an entirely purple nightclub.",
-  "m1": "70S AUDIOPHILE CLUB INSPO",
-  "m2": "CURATED MAXLMALISM",
-  "m3": "SURREAL CURIOSITIES",
-  "m4": "ULTRAVIOLET CLUB REVELATION"
- },
- "sand": {
-  "t": "**THE SAND**",
-  "p": [
-   "• Guests step onto a beach of fine Mallorcan sand. Scenographic elements are hidden beneath the surface",
-   "• Guests dig with their hands",
-   "• They leave with a vial of the sand: a fragment of the wild, refined."
-  ]
- },
- "aura": {
-  "t": "**THE AURA READER**",
-  "p": [
-   "In a glowing booth, an aura reader, part mystic, part artist, captures each guest’s energy and translates it into colour, material or a matching stone."
-  ]
- },
- "marb": {
-  "t": "**WATER MARBLING**",
-  "p": [
-   "Inspired by the traditional art of Ebru, guests explore water marbling to recreate the intricate patterns, flowing lines and vibrant colours of the House’s signature stones.",
-   "From the hypnotic green swirls of malachite to the deep blue and turquoise patterns of azurmalachite, each guest recieves a unique composition on water before transferring it onto a personalised object to take home."
-  ]
- },
- "tastem": {
-  "t": "**A TASTE OF MALLORCA**",
-  "p": [
-   "A Balearic cocktail dinner signed by a chef from the island: olive oil, sobrasada, seafood, almonds and wild herbs, served on stone and ceramics by local artisans."
-  ]
- },
- "walk": {
-  "t": "**WALK THROUGH THE WUNDERFLOW**",
-  "p": [
-   "A structure inspired by the bracelet’s links.",
-   "Light, sound and texture ripple as you move."
-  ]
- },
- "dinner": {
-  "t": "**THE WUNDERFLOW DINNER**",
-  "p": [
-   "An immersive dinner inside a soft, enveloping set: walls that breathe, textures you want to touch, light that moves like skin.",
-   "Each course is choreographed with projection on the walls and the pieces appear on waiter’s hands."
-  ]
- },
- "table": {
-  "t": "**THE WUNDERFLOW TABLE**"
- },
- "cocktail": {
-  "t": "**THE WUNDERFLOW COCKTAIL**",
-  "p": [
-   "An immersive dinner inside a soft, enveloping set: walls that breathe, textures you want to touch, light that moves like skin.",
-   "Each course is choreographed with projection on fabrics and the pieces appear on waiter’s hands."
-  ]
- },
- "runway": {
-  "t": "**LA HEAD RUNWAY**",
-  "p": [
-   "With HEAD – Geneve, fashion students design a capsule around the Wunderflow: fabrics that drape and move like the bracelets.",
-   "Revealed in a performance-runway, bodies in motion wearing the pieces."
-  ]
- },
- "silk": {
-  "t": "**WUNDERFLOW SILK**",
-  "p": [
-   "A delicate silk ribbon printed with House of Wunder’s iconic watches and bracelets, translating the Wunderflow into a tactile gift.",
-   "Soft, fluid and effortless against the skin, the silk echoes the way Wunder creations glide over the body, becoming one with the wearer."
-  ]
- },
- "photo": {
-  "t": "**PHOTOCALL**",
-  "p": [
-   "House of Wunder turns the traditional photocall into a living portrait gallery.",
-   "Set against a classical painting in an ornate golden frame, guests become part of the artwork, blurring the line between art and watchmaking."
-  ]
- },
- "museo": {
-  "t": "**MUSEOGRAPHY**",
-  "p": [
-   "House of Wunder creates a dialogue between art and fine watchmaking and jewellery. Set against a monumental artwork or an immersive projection, the Maison’s creations are displayed like precious relics, becoming part of the artistic composition."
-  ]
- },
- "master": {
-  "t": "**DIALOGUE BETWEEN MASTERPIECES**",
-  "p": [
-   "House of Wunder invites guests to discover three expressions of exceptional craftsmanship. Through a dialogue between masterpieces, precious creations and exceptional wines, guests explore how time, artistry and savoir-faire transform the extraordinary into something truly unforgettable."
-  ]
- },
- "reveal": {
-  "t": "**REVEAL THE UNSEEN**",
-  "p": [
-   "Throughout the night, ultraviolet light reveals a hidden layer of the experience: Invisible messages, secret menus and unexpected details on walls, objects, outfits. What was hidden suddenly becomes visible, inviting guests to look closer and uncover the secrets of the Ultraviolet Club."
-  ]
- },
- "uniform": {
-  "t": "**PURPLE UNIFORM**",
-  "p": [
-   "The staff become part of the experience, dressed in matching deep-purple jumpsuits and elegant gloves, creating a mysterious, almost surreal presence throughout the club. Each uniform is accessorised with House of Wunder watches and jewellery, turning every interaction into a subtle opportunity to showcase the collections."
-  ]
- },
- "tasteuv": {
-  "t": "**A TASTE OF ULTRAVIOLET**",
-  "p": [
-   "Throughout the night, the Ultraviolet Club’s identity extends to the food and drinks. Creative purple-hued cocktails and unexpected bite-sized creations play with colours, textures and flavours. A signature Ultraviolet cocktail becomes the star of the menu."
-  ]
- },
- "add": {
-  "l1": "Mallorca themed universe",
-  "l2": "Wunderflow experience",
-  "l3": "Art, cabinet de curiosite",
-  "l4": "Ultraviolet club",
-  "label": "ADDITIONAL THOUGHT",
-  "p": "This concept also offers a flexible creative framework, allowing all the other proposed themes to come to life within its different rooms."
- },
- "wrap": {
-  "t": "**WRAP UP**",
-  "n1": "MYSTICAL MALLORCA",
-  "n2": "THE FLOW",
-  "n3": "BORN TO BE ART",
-  "n4": "THE ULTRAVIOLET CLUB"
- },
- "act": {
-  "intro": "These activation and communication mechanics build excitement around the event and create the “worth it” factor: a reason for journalists and retailers to choose this evening over every other invitation during Watches & Wonders. They also give the brand a strong presence across the city.",
-  "signal": "SIGNAL IN THE CITY",
-  "signalp": [
-   "Signals in the city. Mysterious visual elements appear in public space: a projection on a façade, light beams, traces on the ground, hidden QR codes. They come back at a set time or in specific places, with no explanation beyond the brand’s logo or colour. Passers-by notice them, wonder what they are and photograph them. Scanning a QR code unlocks exclusive content, such as a clue, a video or an invitation, which pulls people into the story."
-  ],
-  "roaming": "ROAMING CHARACTERS",
-  "roamingp": [
-   "A small group of performers in recognisable outfits (purple hooded capes, logo on the back) moves through the city along a planned route. They don’t speak and don’t sell anything. They stand out through their presence, their slow pace and their ritual gestures. Now and then they interact with someone, for example by handing over an invitation or an object."
-  ],
-  "mobile": "MOBILE EXPERIENCE",
-  "mobilep": [
-   "A temporary physical space that changes location every day. It doesn’t replace the showroom or the launch evening; it sits alongside as a more intimate touchpoint. It allows closer, more personal encounters, for instance meeting the CEO in a small group or one-to-one. Access is limited: by invitation, at certain hours, or after following the clues."
-  ],
-  "ooh": "FAKE OOH",
-  "oohp": [
-   "Short CGI videos are set realistically in real, recognisable places such as the Jet d’eau, the harbour or a Geneva facade. They show impossible scenes like a famous statue that comes to life wearing House of Wunder pieces."
-  ]
- },
- "ven": {
-  "dunia": "DUNIA",
-  "duniap": [
-   "Former furniture showroom with a contemporary and industrial style, with modern and clean lines. The place benefits from a lot of natural light and high ceilings.",
-   "4 bright and modular rooms. Professional equipped kitchen.",
-   "**Capacity: 590m2**",
-   "**Budget: 3k per day**"
-  ],
-  "duniaa": "**12, chemin Frank-Thomas, 1208 Geneva**",
-  "maxime": "LE MAXIME",
-  "maximep": [
-   "A place in the heart of Geneva, with an elegant, hushed and contemporary atmosphere, with a chic and intimate club spirit.",
-   "Versatile and modular spaces, including a track and a bar.",
-   "**Capacity: 350M2, 400pax**",
-   "**Budget: 25k/week**"
-  ],
-  "maximea": "**Rue Sigismond-Thalberg 2, 1201 Geneva**",
-  "vollandes": "CAVE DES VOLLANDES",
-  "vollandesp": [
-   "Seventeenth-century cellars with a historic character, with vaulted rooms and stone walls. Authentic, warm and atypical setting, 400m².",
-   "**Capacity: 400m2, 150 pax**",
-   "**Budget: 140k (F&B and dj included)​ for 5 days**"
-  ],
-  "vollandesa": "**Rue des Vollandes 73, 1207 Geneva**",
-  "appart": "L’APPARTEMENT",
-  "appartp": [
-   "Art gallery located in Les Eaux-Vives, designed as an intimate and warm space, in the spirit of an apartment rather than a traditional gallery.",
-   "**Capacity: 150m2**",
-   "**Budget: 60k**"
-  ],
-  "apparta": "**5, rue Pierre-Fatio, 1204 Geneva.**",
-  "hamlet": "THE HAMLET",
-  "hamletp": [
-   "Contemporary and elegant space located in the heart of Geneva’s Old Town. The venue combines historic character with contemporary design, featuring natural materials and carefully selected furnishings.",
-   "**Capacity: 120m2**",
-   "**Budget: 28k per day**"
-  ],
-  "hamleta": "**Rue Etienne-Dumont 12-14, 1204 Genève**",
-  "arno": "ARNO",
-  "arnop": [
-   "Seventeenth-century cellars with a historic character, with vaulted rooms and stone walls. Authentic, warm and atypical setting, 400m².",
-   "**Capacity: TBC**",
-   "**Budget: 6k per day, F&B included​**"
-  ],
-  "arnoa": "**Grand-Rue 26, 1204 Geneva**",
-  "calamart": "CALAMART",
-  "calamartp": [
-   "Calamart is an urban and contemporary art gallery in Geneva. It shows a constantly changing selection of artists with very different styles, all sharing the same attention to aesthetics.",
-   "**Capacity: 125m2**",
-   "**Budget: 10k/week**"
-  ],
-  "calamarta": "**Grand-Rue 13, 1204 Geneva**",
-  "tbc": "TO BE CONFIRMED",
-  "tbcl": [
-   "Fonderie Kugler",
-   "Le Scandale",
-   "Ultima Rooftop",
-   "Galerie Calamart",
-   "Circus",
-   "Alhambar"
-  ],
-  "na": "NOT AVAILABLE",
-  "nal": [
-   "Ice Bergues",
-   "Galerie Polo Marco",
-   "Swiss luxury appartement"
-  ]
- },
- "end": {
-  "t": "LET’S TALK.",
-  "agency": "BLACK FLOWER AGENCY"
- },
- "meta": {
-  "lang": "en",
-  "title": "House of Wunder x W&W 2027",
-  "notesTitle": "Notes · House of Wunder x W&W 2027",
-  "notesStep": "Step {n} of {total}",
-  "notesNext": "Next · {label}",
-  "notesEnd": "End of presentation",
-  "notesPrev": "Back",
-  "notesNextBtn": "Next",
-  "help": [
-   [
-    "→ space click",
-    "forward"
-   ],
-   [
-    "←",
-    "back"
-   ],
-   [
-    "R",
-    "back to the beginning"
-   ],
-   [
-    "O",
-    "all slides"
-   ],
-   [
-    "H",
-    "hide or show (in O)"
-   ],
-   [
-    "1 2 3 4",
-    "go to a concept"
-   ],
-   [
-    "C",
-    "the four concepts"
-   ],
-   [
-    "N",
-    "presenter notes"
-   ],
-   [
-    "F",
-    "fullscreen"
-   ],
-   [
-    "B",
-    "black screen"
-   ],
-   [
-    "?",
-    "help"
-   ]
-  ],
-  "notesBlocked": "Notes window blocked: allow pop-ups for this address, then press n again.",
-  "hud": {
-   "bar": "Presentation controls",
-   "restart": "Back to the beginning (R)",
-   "overview": "All slides (O)",
-   "concepts": "The four concepts (C)",
-   "pdf": "Download as PDF",
-   "notes": "Presenter notes (N)",
-   "help": "Keyboard shortcuts (?)",
-   "fullscreen": "Fullscreen (F)",
-   "otherLang": "FR",
-   "langAria": "Passer en français",
-   "pdfFile": "House of Wunder x W&W 2027.pdf",
-   "step": "step {n}/{total}"
-  },
-  "picks": {
-   "title": "Slides to present",
-   "count": "<b>{on}</b> of {all} shown · click a slide to open it, its tick hides or shows it",
-   "all": "Show all",
-   "hidden": "Hidden",
-   "tick": "Show in the presentation"
-  }
- },
- "lbl": {
-  "cover": "House of Wunder",
-  "agenda": "Agenda",
-  "intro": "I · INTRODUCTION",
-  "reality": "The reality",
-  "why": "Why",
-  "opportunity": "The opportunity",
-  "challenge": "The challenge",
-  "territories": "II · CREATIVE TERRITORIES",
-  "c1": "CONCEPT 1 · Mystical Mallorca",
-  "c1-promise": "Mystical Mallorca · Promise, narrative",
-  "c1-scen": "Mystical Mallorca · Scenographic intention",
-  "c1-moods": "Mystical Mallorca · Moodboards",
-  "sand": "The Sand",
-  "aura": "The Aura Reader",
-  "marb": "Water Marbling",
-  "tastem": "A Taste Of Mallorca",
-  "c2": "CONCEPT 2 · The Flow",
-  "c2-promise": "The Flow · Promise, narrative",
-  "c2-scen": "The Flow · Scenographic intention",
-  "c2-moods": "The Flow · Moodboards",
-  "walk": "Walk Through The Wunderflow",
-  "dinner": "The Wunderflow dinner, table, cocktail",
-  "runway": "La Head Runway",
-  "silk": "Wunderflow Silk",
-  "c3": "CONCEPT 3 · Born To Be Art",
-  "c3-promise": "Born To Be Art · Promise, narrative",
-  "c3-scen": "Born To Be Art · Scenographic intention",
-  "c3-moods": "Born To Be Art · Moodboards",
-  "photo": "Photocall",
-  "museo": "Museography",
-  "master": "Dialogue Between Masterpieces",
-  "c4": "CONCEPT 4 · The Ultraviolet Club",
-  "c4-promise": "The Ultraviolet Club · Promise, narrative",
-  "c4-scen": "The Ultraviolet Club · Scenographic intention",
-  "c4-moods": "The Ultraviolet Club · Moodboards",
-  "reveal": "Reveal The Unseen",
-  "uniform": "Purple Uniform",
-  "tasteuv": "A Taste Of Ultraviolet",
-  "additional": "Additional thought",
-  "wrapup": "III · WRAP UP",
-  "wrap": "Wrap up",
-  "activation": "IV · ACTIVATION MECHANICS",
-  "act-intro": "Activation mechanics",
-  "act-signal": "Signal In The City",
-  "act-roaming": "Roaming Characters",
-  "act-mobile": "Mobile Experience",
-  "act-ooh": "Fake OOH",
-  "venues": "V · VENUES",
-  "ven-dunia": "Dunia",
-  "ven-maxime": "Le Maxime",
-  "ven-vollandes": "Cave des Vollandes",
-  "ven-appart": "L’appartement",
-  "ven-hamlet": "The Hamlet",
-  "ven-arno": "Arno",
-  "ven-calamart": "Calamart",
-  "ven-more": "Other venues",
-  "end": "Let’s talk."
- }
+"s1": {
+"e2": {
+"p0": "PRESS AND RETAILERS EVENT 2027"
+},
+"e3": {
+"p0": "BLACK FLOWER AGENCY"
+}
+},
+"foot": {
+"houseofwunde": "HOUSE OF WUNDER x W&W 2027",
+"02": "02",
+"01": "01",
+"03": "03"
+},
+"s2": {
+"e2": {
+"p0": "ULTRA VIOLET"
+}
+},
+"s3": {
+"e0": {
+"p0": "CONCEPT"
+},
+"e1": {
+"p2": "Somewhere in Geneva, an unmarked door opens onto a world of its own. Strange, sensual and subtly unsettling, this Lynchian-inspired universe invites guests to leave conventions behind. Inside, a violet-hued nightclub shrouded in mystery, where every interaction reveals a different facet of the brand.",
+"p4": "“Refine Your Wild” ",
+"p5": "The Wunderflow",
+"p6": "The uniqueness of its natural stone dials",
+"p7": " The craftsmanship behind its finishes",
+"p8": "Tts artistic and architectural influences"
+}
+},
+"s4": {
+"e0": {
+"p0": "TWO PLACES, TWO INTERPRETATIONS OF ULTRA VIOLET"
+},
+"e1": {
+"p0": "ULTRA VIOLET CLUB",
+"p1": "BY HOUSE OF WUNDER",
+"p2": "Party at Maxim’s, April 5."
+},
+"e2": {
+"p0": "ULTRA VIOLET LOUNGE",
+"p1": "BY HOUSE OF WUNDER",
+"p2": "Showroom at Galerie Calamart, April 6-9."
+},
+"e7": {
+"p0": "an immersive, mysterious nightclub "
+},
+"e8": {
+"p0": "more intimate, sophisticated daytime lounge."
+}
+},
+"s5": {
+"e0": {
+"p0": "ART DIRECTION"
+},
+"e1": {
+"p0": "An aesthetic at the intersection of a contemporary art gallery, a nightclub and an intimate lounge. A sophisticated, artistic world with a slightly surreal and subversive edge.",
+"p2": "Purple serves as the unifying colour throughout, explored in its various shades and juxtaposed with contrasting colours, materials and textures: green accents, natural stone, silver and gold finishes, and the fluidity of draped fabrics."
+}
+},
+"s6": {
+"e0": {
+"p1": "Ultraviolet: revealing the unseen",
+"p2": "UV light brings a hidden layer of the experience to life, uncovering secret messages, hidden menus and unexpected details woven into the decor, objects and outfits."
+}
+},
+"s7": {
+"e1": {
+"p0": "CHAPTER 1",
+"p1": "ULTRA VIOLET CLUB",
+"p2": "BY HOUSE OF WUNDER"
+}
+},
+"s8": {
+"e0": {
+"p0": "OBJECTIVES"
+},
+"e1": {
+"p0": "CAPTIVATE AND DRIVE DESIRE",
+"p1": "Build intrigue and desirability among press, retailers, collectors and VIPs, encouraging them to book a private showroom appointment to experience the timepieces firsthand. The key challenge is to sustain engagement throughout the evening. Rather than a conventional brand reception, the event should unfold with unexpected moments and a carefully orchestrated evolution of the atmosphere.."
+}
+},
+"s9": {
+"e1": {
+"p0": "INVITATION IDEA",
+"p1": "SIMPLE PRINT WITH UV EFFECT"
+}
+},
+"s10": {
+"e1": {
+"p0": "INVITATION IDEA",
+"p1": "A PURPLE ACRYLIC SQUARE"
+}
+},
+"s11": {
+"e1": {
+"p0": "INVITATION IDEA",
+"p1": "BOX WITH UV LAMP"
+}
+},
+"s12": {
+"e1": {
+"p0": "ENTRANCE"
+}
+},
+"s13": {
+"e2": {
+"p0": "RECEPTION DESK"
+}
+},
+"s14": {
+"e0": {
+"p0": "STAFF STYLING INSPIRATION"
+},
+"e5": {
+"p0": "Inspired by 1970s fashion and club culture, the staff styling combines sharp tailoring and bold accessories. The looks are elegant yet sexy, with a distinctive attitude that makes the staff instantly recognisable while seamlessly blending into the club atmosphere."
+}
+},
+"s15": {
+"e1": {
+"p0": "MEZZANINE"
+}
+},
+"s16": {
+"e0": {
+"p0": "FLOORPLAN"
+},
+"e3": {
+"p0": "LOWER LEVEL / CLUB"
+}
+},
+"s17": {
+"e1": {
+"p0": "PHOTOCALL – option 1"
+}
+},
+"s18": {
+"e1": {
+"p0": "PHOTOCALL- option 2"
+}
+},
+"s19": {
+"e3": {
+"p0": "LOUNGE AND DJ BOOTH"
+}
+},
+"s20": {
+"e5": {
+"p0": "CLUB DETAILS"
+}
+},
+"s21": {
+"e1": {
+"p0": "COCKTAIL MENU"
+}
+},
+"s22": {
+"e5": {
+"p0": "SIGNATURE COCKTAILS"
+},
+"e7": {
+"p0": "HORA DAURADA",
+"p1": "Amber rum · Hierbas de Mallorca · Orange · Honey & saffron "
+},
+"e8": {
+"p0": "ULTRAVIOLET SIGNATURE",
+"p1": "Butterfly pea flower-infused gin · Violet liqueur · Lemon · Tonic water · A touch of shimmer"
+},
+"e9": {
+"p0": "LE LEMAN",
+"p1": "Gin · Genepi · Cucumber & watercress · Lime · A hint of absinthe"
+}
+},
+"s23": {
+"e1": {
+"p0": "FOOD CONCEPT"
+},
+"e2": {
+"p0": "A SELECTION OF BITES BRIDGING MALLORCA AND GENEVA"
+}
+},
+"s24": {
+"e0": {
+"p0": "EXAMPLES"
+},
+"e1": {
+"p0": "Savoury",
+"p2": "Rosti × Sobrassada: crispy mini rosti, melted Mallorcan sobrassada, a drop of Mallorcan honey.",
+"p3": "Lake Geneva Perch, Soller Aioli: perch tempura, Sóller orange aioli, Es Trenc sea salt.",
+"p4": "Grisons Pa amb Oli: tomato-rubbed crouton, Mallorcan olive oil, Grisons air-dried beef, caper.",
+"p5": "Coca and Tete de Moine: mini Mallorcan trempo flatbread topped with a Tete de Moine rosette.",
+"p6": "Wild Garlic Tumbet: mini Mallorcan ratatouille tartlet with Swiss wild garlic pesto. Vegetarian.",
+"p7": "Gruyere and Almond Gougere: Gruyere AOP choux, filled with rosemary almond cream.",
+"p9": "Sweet",
+"p10": "Double Cream Ensaimada: mini Palma spiral brioche, Gruyere double cream, icing sugar.",
+"p11": "Gate d'Ametlla and Swiss Chocolate: Mallorcan almond cake, Swiss chocolate ganache, Soller orange zest, gold leaf."
+}
+},
+"s25": {
+"e3": {
+"p0": "DJ BOOTH WITH SCREEN"
+},
+"e6": {
+"p0": "RETRACTED SCREEN"
+},
+"e7": {
+"p0": "SCREEN WITH ATMOSPHERIC",
+"p1": " VJ VISUALS"
+},
+"e8": {
+"p0": "SCREEN WITH BRAND CONTENT"
+}
+},
+"s26": {
+"e1": {
+"p0": "EXHIBITION SPACE – Option1"
+}
+},
+"s27": {
+"e6": {
+"p0": "DISPLAY TYPES"
+},
+"e7": {
+"p0": "ARTISANAL AND COLLECTED OBJECTS"
+},
+"e8": {
+"p0": "SCULPTURAL HANDS"
+},
+"e9": {
+"p0": "SIGNATURE HOUSE OF WUNDER PURPLE DISPLAY"
+}
+},
+"s28": {
+"e1": {
+"p0": "EXHIBITION SPACE – Option 2"
+}
+},
+"s29": {
+"e10": {
+"p0": "MODEL STYLING"
+}
+},
+"s30": {
+"e4": {
+"p0": "GIFTING OPTION 1"
+}
+},
+"s31": {
+"e3": {
+"p0": "GIFTING OPTION 2"
+}
+},
+"s32": {
+"e1": {
+"p0": "GIFT BAG OPTIONS"
+}
+},
+"s33": {
+"e0": {
+"p0": "GIFT BAG OPTIONS"
+}
+},
+"s34": {
+"e1": {
+"p0": "PROGRAMME"
+},
+"e2": {
+"p1": "LOUNGE DJ SET",
+"p3": "BITES FROM THE GENEVA × MALLORCA MENU",
+"p5": "BRAND FILM FOLLOWED BY THE CEO’S SHORT SPEECH",
+"p7": "OPENING OF THE EXHIBITION SPACE",
+"p9": "HEADLINE DJ SET, OPENING WITH A CHOREOGRAPHED MODEL WALK",
+"p11": "PARTY"
+}
+},
+"s35": {
+"e1": {
+"p0": "PART ONE"
+},
+"e2": {
+"p0": "GOURMET"
+}
+},
+"s36": {
+"e4": {
+"p0": "DJ",
+"p1": "She draws her inspiration from Belgian electro by Soulwax, the House/French Touch of Stardust, and the visionary techno of Kraftwerk. Her unique style, born from this fusion of influences, makes her a prominent figure in today’s electronic scene.",
+"p2": "Embracing her DJ role, she has played for numerous brands like Dior, Louis Vuitton, Chanel, Louboutin and Givenchy during fashion weeks in Paris, London, Milan or NYC.",
+"p3": "She has played for legendary clubs such as the Rex (Paros), Bikini (Toulouse), Electric Park festival (Paris), HÏ (Ibiza), Nitsa (Barcelona), Audio (Geneva), Château de Versailles (Versailles Electro)…",
+"p4": "She has played B2B with artists who shaped and championed this cherished genre. Guests included Busy P (Pedro Winter), Breakbot & Irfane, Étienne de Crécy, Bob Sinclar, DJ Falcon…",
+"p5": "youtube.com/watch?v=fkCWtEbRmRQ"
+}
+},
+"s37": {
+"e5": {
+"p0": "DJ",
+"p1": "DEAN DE LA RICHARDIÈRE",
+"p2": "Born Amandine Martinon de La Richardière, she grew up in Paris but was strongly influenced from childhood by the voodoo songs and incantations of her African family circle. She kept from it a strong taste for ethnic and percussive rhythms, combined with an innate sense of inventive melody.",
+"p3": "Author, composer and performer: for her, music is a way of being in the world, of creating beauty, encounters and emotion. For brands, she imagines unprecedented experiences, told through true musical tableaux where set design, light and music create extraordinary atmospheres.",
+"p4": "She has raised partying to an art form: the art of hosting. Her signature: a mix of elegant and surprising ingredients, a precise and refined production, and a radiant energy that brings together prestigious guests and artists, international stars and emerging talents.",
+"p5": "She lends her voice to Sébastien Tellier’s albums, including Sexuality, produced by Guy-Manuel de Homem-Christo, one half of Daft Punk, as well as to tracks by Kavinsky, Dita von Teese…",
+"p6": "youtube.com/watch?v=p4Xw6gJPa2U"
+}
+},
+"s38": {
+"e2": {
+"p0": "DJ",
+"p1": "FOLAMOUR"
+}
+},
+"s39": {
+"e1": {
+"p0": "DJ",
+"p1": "CERRONE"
+}
+},
+"s40": {
+"e1": {
+"p0": "DJ"
+},
+"e2": {
+"p0": "CHLOÉ CAILLET",
+"p1": "youtube.com/watch?v=uMvEaObWvgc"
+}
+},
+"s41": {
+"e1": {
+"p0": "CHAPTER 2",
+"p1": "ULTRA VIOLET LOUNGE",
+"p2": "BY HOUSE OF WUNDER"
+}
+},
+"s42": {
+"e1": {
+"p0": "OBJECTIVES"
+},
+"e2": {
+"p0": "DOING BUSINESS",
+"p1": "Present the collection, take orders, sign new retailers and develop press relations.",
+"p2": "⟦r35⟧Measure of success: ⟦/⟧⟦r36⟧10 appointments a day.⟦/⟧"
+},
+"e3": {
+"p0": "⟦r37⟧Retailers: ⟦/⟧⟦r13⟧make them want to start a new adventure with House of Wunder.⟦/⟧",
+"p1": "⟦r37⟧Journalists: ⟦/⟧⟦r13⟧give them a strong story to tell, generate organic coverage and make the brand stay in their minds.⟦/⟧",
+"p2": "⟦r37⟧Collectors: ⟦/⟧⟦r13⟧let them discover and try on the watches in privileged conditions.⟦/⟧"
+}
+},
+"s43": {
+"e1": {
+"p0": "THE SHOP WINDOW",
+"p1": "The brand’s W monogram, in violet neon, hangs behind the glass. In the evening, its light spills onto the Grand-Rue and marks the place."
+}
+},
+"s44": {
+"e1": {
+"p0": "FLOORPLAN"
+},
+"e2": {
+"p0": "BRAND EXHIBITION"
+},
+"e3": {
+"p0": "WELCOME DESK"
+},
+"e4": {
+"p0": "SALON / INTERVIEWS"
+},
+"e5": {
+"p0": "F&B"
+},
+"e6": {
+"p0": "PRIVATE WAITING SPACE OR SALON 2"
+},
+"e7": {
+"p0": "BACK OFFICE"
+}
+},
+"s45": {
+"e2": {
+"p0": "LOUNGE",
+"p1": "ARRIVAL & WELCOME",
+"p2": "Guests are welcomed into an elegant exhibition space showcasing the collections."
+}
+},
+"s46": {
+"e1": {
+"p0": "ULTRA VIOLET LOUNGE"
+}
+},
+"s48": {
+"e1": {
+"p0": "LOUNGE"
+},
+"e2": {
+"p0": "MARBLING WORKSHOP"
+}
+},
+"s49": {
+"e0": {
+"p0": "STATUES"
+}
+},
+"s50": {
+"e4": {
+"p0": "LOUNGE",
+"p1": "BRAND CONTENT EXHIBITION",
+"p2": "Brand archives",
+"p3": "Shooting",
+"p4": "Focus on the stones and patterns",
+"p5": "Art deco inspirations",
+"p6": "Photo of Palma and of the workshop",
+"p7": "Steles: objects and arms with watches, under glass",
+"p8": "Malachite, howlite, azurite-malachite, hawk’s eye, meteorite, art inspiration and Clous de Paris pattern."
+}
+},
+"s52": {
+"e1": {
+"p0": "ULTRA VIOLET LOUNGE"
+}
+},
+"s55": {
+"e0": {
+"p0": "DECOR & FLORAL ART"
+}
+},
+"s60": {
+"e2": {
+"p0": "FOOD & DRINKS",
+"p1": "⟦r43⟧Drinks: ⟦/⟧⟦r11⟧champagne, wine, tequila, organic sodas and coffee⟦/⟧",
+"p2": "⟦r43⟧Savoury: ⟦/⟧⟦r11⟧Spanish olives, mini Parmesan cannelés and savoury madeleines⟦/⟧",
+"p3": "⟦r43⟧Sweet: ⟦/⟧⟦r11⟧fruit and signature chocolates⟦/⟧"
+}
+},
+"s62": {
+"e1": {
+"p0": "GUEST JOURNEY",
+"p1": "⟦r44⟧At the welcome desk⟦/⟧⟦r45⟧, the team confirms their identity and coordinates their experience according to the availability of the brand representatives and the private lounge.⟦/⟧",
+"p2": "Depending on their profile, guests are personally hosted by either the Sales Team and the CEO, or the Communications Director and the CEO."
+}
+},
+"s63": {
+"e1": {
+"p0": "GUEST JOURNEY"
+},
+"e2": {
+"p0": "OPTION 1 — IMMEDIATE EXPERIENCE",
+"p1": "If the private lounge and the dedicated team are available, guests are immediately taken through the following journey."
+},
+"e3": {
+"p0": "⟦r37⟧Welcome drink — ⟦/⟧⟦r13⟧Guests are offered a beverage upon arrival.⟦/⟧",
+"p1": "⟦r37⟧Guided exhibition tour — ⟦/⟧⟦r13⟧The brand representatives/CEO introduce the brand, the collections and share insights into the pieces on display.⟦/⟧",
+"p2": "⟦r37⟧Marbling experience — ⟦/⟧⟦r13⟧Guests are introduced to the marbling activation. Their personalised gift is then created while they attend their private appointment.⟦/⟧",
+"p3": "⟦r37⟧Private appointment — ⟦/⟧⟦r13⟧Guests are invited into the private lounge for a product try-on session and/or an interview, depending on their profile.⟦/⟧",
+"p4": "⟦r37⟧Gifting & farewell — ⟦/⟧⟦r13⟧Before leaving, guests receive their personalised marbling gift along with the relevant brand documentation.⟦/⟧"
+}
+},
+"s64": {
+"e1": {
+"p0": "GUEST JOURNEY"
+},
+"e2": {
+"p0": "OPTION 2 — WAITING TIME BEFORE THE PRIVATE APPOINTMENT",
+"p1": "If the private lounge or the dedicated team is already occupied, guests are invited downstairs to enjoy a hospitality experience while waiting for their appointment."
+},
+"e3": {
+"p0": "⟦r37⟧Personalised drink — ⟦/⟧⟦r13⟧Guests are welcomed at the bar and offered a personalised beverage.⟦/⟧",
+"p1": "⟦r37⟧Private hospitality lounge — ⟦/⟧⟦r13⟧Guests are invited to relax in a dedicated lounge area.⟦/⟧",
+"p2": "⟦r37⟧Personal escort — ⟦/⟧⟦r13⟧As soon as the brand representatives and the private lounge become available, a member of the team escorts guests back upstairs.⟦/⟧",
+"p3": "⟦r37⟧Private experience — ⟦/⟧⟦r13⟧Guests follow the same journey as outlined in Option 1: guided exhibition tour, marbling experience, private appointment, gifting and farewell.⟦/⟧"
+}
+},
+"lbl": {
+"s01": "PRESS AND RETAILERS EVENT 2027",
+"s02": "ULTRA VIOLET",
+"s03": "CONCEPT",
+"s04": "TWO PLACES, TWO INTERPRETATIONS OF ULTRA VIOLET",
+"s05": "ART DIRECTION",
+"s06": "Ultraviolet: revealing the unseen",
+"s07": "CHAPTER 1 · ULTRA VIOLET CLUB",
+"s08": "OBJECTIVES",
+"s09": "INVITATION IDEA · SIMPLE PRINT WITH UV EFFECT",
+"s10": "INVITATION IDEA · A PURPLE ACRYLIC SQUARE",
+"s11": "INVITATION IDEA · BOX WITH UV LAMP",
+"s12": "ENTRANCE",
+"s13": "RECEPTION DESK",
+"s14": "STAFF STYLING INSPIRATION",
+"s15": "MEZZANINE",
+"s16": "FLOORPLAN",
+"s17": "PHOTOCALL – option 1",
+"s18": "PHOTOCALL- option 2",
+"s19": "LOUNGE AND DJ BOOTH",
+"s20": "CLUB DETAILS",
+"s21": "COCKTAIL MENU",
+"s22": "SIGNATURE COCKTAILS",
+"s23": "FOOD CONCEPT",
+"s24": "EXAMPLES",
+"s25": "DJ BOOTH WITH SCREEN",
+"s26": "EXHIBITION SPACE – Option1",
+"s27": "DISPLAY TYPES",
+"s28": "EXHIBITION SPACE – Option 2",
+"s29": "MODEL STYLING",
+"s30": "GIFTING OPTION 1",
+"s31": "GIFTING OPTION 2",
+"s32": "GIFT BAG OPTIONS",
+"s33": "GIFT BAG OPTIONS",
+"s34": "PROGRAMME",
+"s35": "PART ONE",
+"s36": "DJ",
+"s37": "DJ · DEAN DE LA RICHARDIÈRE",
+"s38": "DJ · FOLAMOUR",
+"s39": "DJ · CERRONE",
+"s40": "DJ",
+"s41": "CHAPTER 2 · ULTRA VIOLET LOUNGE",
+"s42": "OBJECTIVES",
+"s43": "THE SHOP WINDOW",
+"s44": "FLOORPLAN",
+"s45": "LOUNGE · ARRIVAL & WELCOME",
+"s46": "ULTRA VIOLET LOUNGE",
+"s47": "ULTRA VIOLET LOUNGE",
+"s48": "LOUNGE",
+"s49": "STATUES",
+"s50": "LOUNGE · BRAND CONTENT EXHIBITION",
+"s51": "LOUNGE · BRAND CONTENT EXHIBITION",
+"s52": "ULTRA VIOLET LOUNGE",
+"s53": "ULTRA VIOLET LOUNGE",
+"s54": "ULTRA VIOLET LOUNGE",
+"s55": "DECOR & FLORAL ART",
+"s56": "DECOR & FLORAL ART",
+"s57": "DECOR & FLORAL ART",
+"s58": "DECOR & FLORAL ART",
+"s59": "DECOR & FLORAL ART",
+"s60": "FOOD & DRINKS",
+"s61": "FOOD & DRINKS",
+"s62": "GUEST JOURNEY",
+"s63": "GUEST JOURNEY",
+"s64": "GUEST JOURNEY"
+},
+"meta": {
+"title": "House of Wunder x W&W 2027 · Ultra Violet",
+"hud": {
+"pdfFile": "House of Wunder x W&W 2027 - Ultra Violet.pdf"
+}
+}
 }

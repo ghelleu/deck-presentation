@@ -1,88 +1,42 @@
 /* =========================================================================
-   House of Wunder x W&W 2027 · Black Flower Agency
-   Stage is 1920 × 1080. Colours and typefaces are the deck's own:
-   night, plum, velvet, ivory, gold; Aviano for display, Termina for text.
+   House of Wunder x W&W 2027 · Ultra Violet · Black Flower Agency
+   Stage 1920 × 1080. Layout, colours and type come from the PowerPoint
+   (Termina Test for text, Aviano for display); motion is the deck's own.
    ========================================================================= */
 
-@property --aura {
-  syntax: "<percentage>";
-  inherits: false;
-  initial-value: 140%;
-}
-@property --drape {
-  syntax: "<percentage>";
-  inherits: false;
-  initial-value: 130%;
-}
+@property --aura { syntax: "<percentage>"; inherits: false; initial-value: 140%; }
+@property --drape { syntax: "<percentage>"; inherits: false; initial-value: 130%; }
 
 :root {
-  --night: #1c1726;
+  --night: #1b1726;
   --plum: #5b3b66;
-  --aubergine: #3b2848;
-  --velvet: #2b1e35;
-  --ivory: #f6f4f1;
-  --gold: #b8936a;
-  --bronze: #8c6a45;
-  --champagne: #e3c99d;
-  --mist: #8e929a;
-  --ink: #3b2848;
-  --ink-2: #4a4255;
-  --silver: #c7cad1;
-
-  --display: "Aviano", "Aviano Serif", Georgia, serif;
-  /* Termina Test has no accents nor & ( ) : ? – ’ “ ”: Archivo, wide cut, stands in for those */
+  --ivory: #f5f4f0;
+  --gold: #c2a07a;
+  --violet: #7030a0;
+  --mist: #9e99a8;
+  --display: "Aviano", Georgia, serif;
   --text: "Termina", "Archivo", "Helvetica Neue", Arial, sans-serif;
-
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
   --soft: cubic-bezier(0.65, 0, 0.35, 1);
-  --x: 128px; /* side margin */
-  --frame: #0d0b12; /* letterbox around the 16:9 stage */
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+  --frame: #0d0b12;
 }
 
-* {
-  box-sizing: border-box;
-}
-html,
-body {
-  margin: 0;
-  height: 100%;
-  overflow: hidden;
-  background: var(--frame);
-}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--frame); }
 body {
   font-family: var(--text);
   font-stretch: 125%;
-  color: var(--ivory);
+  color: #fff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-kerning: normal;
 }
-body.idle,
-body.idle * {
-  cursor: none !important;
-}
-img,
-video {
-  display: block;
-}
-h1,
-h2,
-h3,
-p,
-figure,
-ol {
-  margin: 0;
-}
-strong {
-  font-weight: 700;
-}
-button {
-  font-family: inherit;
-  font-stretch: inherit;
-}
+img { display: block; }
+p, figure { margin: 0; }
+a { color: inherit; }
 
 /* ------------------------------------------------------------- Stage */
-
 .stage {
   position: absolute;
   left: 50%;
@@ -94,43 +48,10 @@ button {
   overflow: hidden;
   background: var(--night);
 }
-.slide {
-  position: absolute;
-  inset: 0;
-  visibility: hidden;
-  overflow: hidden;
-  background: var(--night);
-  color: var(--ivory);
-}
-.slide[data-tone="plum"] {
-  background: radial-gradient(60% 75% at 50% 42%, rgba(98, 77, 90, 0.55), transparent 70%),
-    linear-gradient(180deg, #573963 0%, #3b2848 46%, #1e1b2d 100%);
-}
-.slide[data-tone="velvet"] {
-  background: var(--velvet);
-}
-.slide[data-tone="ivory"] {
-  background: var(--ivory);
-  color: var(--ink);
-}
-.slide.is-active,
-.slide.is-leaving {
-  visibility: visible;
-}
-.slide.is-leaving {
-  z-index: 1;
-}
-.slide.is-active {
-  z-index: 2;
-}
-.slide .notes {
-  display: none;
-}
-body.is-black .stage {
-  visibility: hidden;
-}
-
-/* halo and drape masks, driven by engine.js */
+.slide { position: absolute; inset: 0; visibility: hidden; overflow: hidden; }
+.slide.is-active, .slide.is-leaving { visibility: visible; }
+.slide.is-leaving { z-index: 1; }
+.slide.is-active { z-index: 2; }
 .slide.aura-in {
   -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 calc(var(--aura) - 38%), transparent var(--aura));
   mask-image: radial-gradient(circle at 50% 50%, #000 calc(var(--aura) - 38%), transparent var(--aura));
@@ -140,1408 +61,33 @@ body.is-black .stage {
   mask-image: linear-gradient(100deg, #000 calc(var(--drape) - 24%), transparent var(--drape));
 }
 
-/* ------------------------------------------------------------- Type */
-
-.label {
-  font: 400 16px/1.4 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.34em;
-  text-transform: uppercase;
-}
-.gold {
-  color: var(--gold);
-}
-.bronze {
-  color: var(--bronze);
-}
-.champagne {
-  color: var(--champagne);
-}
-.mist {
-  color: var(--mist);
-}
-.kicker {
-  position: absolute;
-  left: var(--x);
-  top: 118px;
-  z-index: 5;
-}
-.foot {
-  position: absolute;
-  left: var(--x);
-  bottom: 70px;
-  z-index: 5;
-  font: 400 13px/1 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.32em;
-  color: var(--mist);
-}
-.foot-r {
-  bottom: 96px; /* the agency, just above the event: the pictures on the right stay clear */
-}
-.statement {
-  font: 400 44px/1.5 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.005em;
-}
-.statement.ink {
-  color: var(--ink);
-}
-.statement.caps {
-  font-size: 50px;
-  letter-spacing: 0.04em;
-}
-.center {
-  position: absolute;
-  inset: 0;
-  z-index: 4;
-  display: grid;
-  place-items: center;
-  padding: 0 220px;
-  text-align: center;
-}
-.center > * {
-  grid-area: 1 / 1;
-}
-.body,
-.ideap p {
-  font: 300 19px/1.85 var(--text);
-  font-stretch: 125%;
-  color: var(--ink-2);
-}
-.lead {
-  font: 300 25px/1.75 var(--text);
-  font-stretch: 125%;
-  color: var(--ink);
-}
+/* ------------------------------------------------------------- Elements, placed as in the PowerPoint */
+.el { position: absolute; }
+.im { overflow: hidden; }
+.im img { width: 100%; height: 100%; object-fit: fill; }
+.tx { display: flex; flex-direction: column; overflow: visible; }
+.tx .p, .tx .pe { white-space: pre-wrap; overflow-wrap: break-word; }
+.tx .pe { min-height: 1em; }
+.tx .bu { text-indent: calc(var(--bi) * -1); }
+.tx .bu::before { content: "•"; display: inline-block; width: var(--bi); text-indent: 0; }
+.tx a { text-decoration: none; }
+.tx a:hover { text-decoration: underline; }
 
 /* ------------------------------------------------------------- Steps
    [data-step="n"] shown from step n (.on) · .at at step n · .past after n
-   [data-only="n"] shown at step n only (.on)                              */
-
-.slide [data-step],
-.slide [data-only] {
+   [data-only="n"] shown at step n only                                    */
+.slide [data-step], .slide [data-only] {
   opacity: 0;
-  transform: translateY(16px);
+  transform: translateY(18px);
   filter: blur(6px);
-  transition:
-    opacity 900ms var(--ease),
-    transform 1200ms var(--ease),
-    filter 1100ms var(--ease);
+  transition: opacity 900ms var(--ease), transform 1200ms var(--ease), filter 1100ms var(--ease), clip-path 1300ms var(--soft), translate 1300ms var(--out), scale 1300ms var(--out);
+  transition-delay: calc(var(--sd, 0) * 1ms);
 }
-.slide [data-step].on,
-.slide [data-only].on {
-  opacity: 1;
-  transform: none;
-  filter: none;
-}
-.slide.snap,
-.slide.snap * {
-  transition: none !important;
-}
-.slide .recede.past {
-  opacity: 0.3;
-}
+.slide [data-step].on, .slide [data-only].on { opacity: 1; transform: none; filter: none; }
+.slide.snap, .slide.snap * { transition: none !important; }
+.slide .dim.past { opacity: 0.28; filter: saturate(0.6); }
 
-/* Entry: text rises out of a blur once its slide arrives */
-.slide .in,
-.slide .kicker,
-.slide .idea-txt > *,
-.slide .sc-txt > *,
-.slide .why-txt > * {
-  animation: none;
-}
-.slide.is-active .kicker:not([data-step]),
-.slide.is-active .idea-txt > :not([data-only]):not([data-step]),
-.slide.is-active .sc-txt > *,
-.slide.is-active .pn-labels,
-.slide.is-active .wrap-t,
-.slide.is-active .foot {
-  animation: rise 1300ms var(--ease) both;
-  animation-delay: calc(var(--d, 0) * 1ms + 350ms);
-}
-.slide.is-active .idea-txt > :nth-child(2),
-.slide.is-active .sc-txt > :nth-child(2) {
-  --d: 150;
-}
-.slide.is-active .idea-txt > :nth-child(3) {
-  --d: 300;
-}
-.slide.is-active .foot {
-  --d: 600;
-}
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-    filter: blur(8px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-    filter: none;
-  }
-}
-
-/* Pictures develop: out of an overexposed blur, one after the other */
-.fig {
-  position: absolute;
-  overflow: hidden;
-}
-.fig-in {
-  position: absolute;
-}
-.fig img,
-.fig video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.fig video {
-  position: absolute;
-  inset: 0;
-}
-.slide.is-active .fig:not(.mf),
-.slide.is-active .dev {
-  animation: develop 1600ms var(--ease) both;
-  animation-delay: calc(var(--i, 0) * 140ms + 260ms);
-}
-@keyframes develop {
-  from {
-    opacity: 0;
-    filter: blur(16px) brightness(1.9) saturate(0.35);
-    transform: translateY(22px) scale(1.025);
-  }
-  60% {
-    opacity: 1;
-  }
-  to {
-    opacity: 1;
-    filter: none;
-    transform: none;
-  }
-}
-
-/* full-bleed picture behind a page */
-.bg-media {
-  position: absolute;
-  inset: 0;
-}
-.bg-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.bg-veil {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(70% 70% at 50% 50%, rgba(28, 23, 38, 0.35), rgba(28, 23, 38, 0.78));
-}
-.bg-veil.soft {
-  background: linear-gradient(180deg, rgba(28, 23, 38, 0.45), rgba(28, 23, 38, 0.15) 40%, rgba(28, 23, 38, 0.55));
-}
-.slide .bg-media[data-step],
-.slide .bg-veil[data-step] {
-  transform: scale(1.04);
-  filter: blur(20px) brightness(1.6);
-  transition:
-    opacity 1400ms var(--ease),
-    transform 2400ms var(--ease),
-    filter 1600ms var(--ease);
-}
-.slide .bg-media[data-step].on,
-.slide .bg-veil[data-step].on {
-  transform: none;
-  filter: none;
-}
-.kb img {
-  animation: kb 22s ease-in-out infinite alternate;
-}
-@keyframes kb {
-  to {
-    transform: scale(1.07) translate(-1%, -1%);
-  }
-}
-
-/* ------------------------------------------------------------- Cover */
-
-.cover .cv-bg {
-  position: absolute;
-  inset: 0;
-}
-.cover .cv-bg img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.cover .cv-veil {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(55% 60% at 50% 48%, rgba(28, 23, 38, 0.1), rgba(28, 23, 38, 0.72));
-}
-.cover .cv-halo {
-  position: absolute;
-  left: 50%;
-  top: 46%;
-  width: 900px;
-  height: 900px;
-  margin: -450px 0 0 -450px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(227, 201, 157, 0.2), rgba(91, 59, 102, 0.12) 40%, transparent 68%);
-  animation: breathe 7s ease-in-out infinite alternate;
-}
-.cover .cv-logo {
-  position: absolute;
-  left: 672px;
-  top: 356px;
-  width: 576px;
-  height: auto;
-  filter: drop-shadow(0 0 40px rgba(184, 147, 106, 0.35));
-}
-.slide.cover.is-active .cv-logo {
-  animation: logo 2600ms var(--ease) both 300ms;
-}
-@keyframes logo {
-  from {
-    opacity: 0;
-    filter: blur(18px) brightness(2.2) drop-shadow(0 0 0 rgba(184, 147, 106, 0));
-    transform: scale(0.96);
-  }
-  to {
-    opacity: 1;
-    filter: blur(0) brightness(1) drop-shadow(0 0 40px rgba(184, 147, 106, 0.35));
-    transform: none;
-  }
-}
-.cover .cv-l,
-.cover .cv-r {
-  position: absolute;
-  bottom: 120px;
-  font-size: 15px;
-}
-.cover .cv-l {
-  left: 94px;
-  color: var(--silver);
-}
-.cover .cv-r {
-  right: 94px;
-}
-.slide.cover.is-active .cv-l,
-.slide.cover.is-active .cv-r {
-  animation: rise 1600ms var(--ease) both 1400ms;
-}
-@keyframes breathe {
-  from {
-    transform: scale(0.94);
-    opacity: 0.75;
-  }
-  to {
-    transform: scale(1.06);
-    opacity: 1;
-  }
-}
-
-/* ------------------------------------------------------------- Chapters (I to V) */
-
-.dv-glow {
-  position: absolute;
-  left: 50%;
-  top: 45%;
-  width: 1100px;
-  height: 1100px;
-  margin: -550px 0 0 -550px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(196, 160, 132, 0.34), rgba(140, 106, 120, 0.12) 38%, transparent 66%);
-  animation: breathe 8s ease-in-out infinite alternate;
-}
-@keyframes spin {
-  to {
-    transform: rotate(270deg);
-  }
-}
-.gold-fx,
-.dv-num,
-.dv-title,
-.end-t {
-  background: linear-gradient(100deg, #8c6a45 0%, #e3c99d 45%, #f4e6c8 55%, #a9825a 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-}
-/* the gold runs across the words themselves, as in the PowerPoint (not across the whole page) */
-.dv-num,
-.dv-title {
-  width: fit-content;
-  margin-left: auto;
-  margin-right: auto;
-}
-/* the glow sits on a wrapper: it also keeps the gold lettering clean in the PDF */
-.dv-txt,
-.fx-w {
-  filter: drop-shadow(0 0 40px rgba(227, 201, 157, 0.28));
-}
-.fx-w {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-.dv-txt {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 45%;
-  transform: translateY(-50%);
-  text-align: center;
-}
-.dv-num {
-  font: 400 150px/1 var(--display);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-.dv-title {
-  margin-top: 26px;
-  font: 400 58px/1.1 var(--display);
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
-}
-.slide.is-active .dv-num {
-  animation: glowin 1800ms var(--ease) both 250ms;
-}
-.slide.is-active .dv-title {
-  animation: track 2000ms var(--ease) both 600ms;
-}
-@keyframes glowin {
-  from {
-    opacity: 0;
-    filter: blur(20px);
-    transform: scale(1.12);
-  }
-  to {
-    opacity: 1;
-    filter: none;
-    transform: none;
-  }
-}
-@keyframes track {
-  from {
-    opacity: 0;
-    letter-spacing: 0.6em;
-    filter: blur(10px);
-  }
-  to {
-    opacity: 1;
-    letter-spacing: 0.16em;
-    filter: none;
-  }
-}
-/* the five chapters, a way in to each */
-.rail {
-  position: absolute;
-  left: var(--x);
-  right: var(--x);
-  bottom: 72px;
-  display: flex;
-  justify-content: center;
-  gap: 64px;
-}
-.rl-i {
-  appearance: none;
-  border: 0;
-  background: none;
-  padding: 10px 0;
-  display: flex;
-  align-items: baseline;
-  gap: 14px;
-  color: rgba(246, 244, 241, 0.38);
-  cursor: pointer;
-  transition: color 0.4s var(--ease);
-}
-.rl-i:hover {
-  color: var(--ivory);
-}
-.rl-i.cur {
-  color: var(--champagne);
-}
-.rl-n {
-  font: 400 22px/1 var(--display);
-  text-transform: uppercase;
-}
-.rl-t {
-  font: 400 12px/1 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-}
-.slide.is-active .rail {
-  animation: rise 1400ms var(--ease) both 1200ms;
-}
-
-/* ------------------------------------------------------------- The reality */
-
-.reality .statement {
-  max-width: 1300px;
-}
-
-/* ------------------------------------------------------------- Why */
-
-.why-grid {
-  position: absolute;
-  left: var(--x);
-  right: var(--x);
-  top: 220px;
-  bottom: 170px;
-  display: grid;
-  grid-template-columns: 1fr 1px 1fr;
-  gap: 72px;
-}
-.why-col {
-  display: grid;
-  grid-template-columns: 330px 1fr;
-  gap: 44px;
-  align-items: start;
-}
-.why-img {
-  height: 620px;
-  overflow: hidden;
-}
-.why-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.why-txt {
-  display: grid;
-  gap: 18px;
-  padding-top: 4px;
-}
-.why-t {
-  font: 400 34px/1.2 var(--text);
-  font-stretch: 125%;
-  color: var(--ink);
-  text-transform: uppercase;
-  margin-bottom: 22px;
-}
-.why-rule {
-  background: linear-gradient(180deg, transparent, var(--gold), transparent);
-}
-.slide .why-rule[data-step] {
-  transform: scaleY(0);
-  filter: none;
-  transition: transform 1600ms var(--ease), opacity 800ms;
-}
-.slide .why-rule[data-step].on {
-  transform: none;
-}
-
-/* ------------------------------------------------------------- The opportunity, the challenge */
-
-.opp-a,
-.chal-a {
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 1130px;
-  z-index: 3;
-}
-.opp-a .statement,
-.chal-a .statement {
-  position: absolute;
-  left: var(--x);
-  right: 90px;
-  top: 50%;
-  transform: translateY(-50%);
-}
-.opp-a .statement {
-  font-size: 42px;
-}
-.chal-a .statement {
-  font-size: 46px;
-}
-.opp-fig {
-  position: absolute;
-  left: 1133px;
-  top: 0;
-  width: 787px;
-  height: 1080px;
-  overflow: hidden;
-}
-.opp-fig img,
-.chal-fig img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.slide .opp-b[data-step] {
-  position: absolute;
-  inset: 0;
-  z-index: 4;
-  transform: none;
-  filter: none;
-  opacity: 0;
-  transition: opacity 1400ms var(--ease);
-}
-.slide .opp-b[data-step].on {
-  opacity: 1;
-}
-.opp-b {
-  color: var(--ivory);
-}
-.opp-b .foot {
-  color: rgba(246, 244, 241, 0.55);
-}
-.chal-fig {
-  position: absolute;
-  left: 1286px;
-  right: 0;
-  top: 0;
-  bottom: 0;
-  overflow: hidden;
-  transition: left 1600ms var(--soft);
-}
-.chal-veil {
-  position: absolute;
-  inset: 0;
-  background: rgba(28, 23, 38, 0.72);
-  opacity: 0;
-  transition: opacity 1400ms var(--ease);
-}
-.chal.s1 .chal-fig {
-  left: 0;
-}
-.chal.s1 .chal-veil {
-  opacity: 1;
-}
-.chal-b {
-  color: var(--ivory);
-}
-.slide .chal-b .statement[data-step] {
-  transition-delay: 600ms;
-}
-
-/* ------------------------------------------------------------- Concept openers: each concept has its aura */
-
-.co-aura {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 1000px;
-  height: 1000px;
-  margin: -500px 0 0 -500px;
-  border-radius: 50%;
-  overflow: hidden;
-  filter: blur(90px) saturate(1.5);
-  opacity: 0.8;
-  animation: orb 14s ease-in-out infinite alternate;
-}
-.co-aura img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-@keyframes orb {
-  from {
-    transform: scale(0.9) rotate(0deg);
-  }
-  to {
-    transform: scale(1.12) rotate(40deg);
-  }
-}
-.co-grain {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(60% 60% at 50% 50%, transparent 30%, rgba(28, 23, 38, 0.85) 75%);
-}
-.co-ring {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 760px;
-  height: 760px;
-  margin: -380px 0 0 -380px;
-  fill: none;
-  stroke: var(--champagne);
-  stroke-width: 1;
-  stroke-dasharray: 1 10;
-  opacity: 0.45;
-  animation: spin 90s linear infinite;
-}
-.co-txt {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: 34px;
-  text-align: center;
-}
-.co-title {
-  font: 400 118px/1.04 var(--display);
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: var(--ivory);
-  text-shadow: 0 0 80px rgba(227, 201, 157, 0.45);
-}
-.slide.is-active .co-txt .label {
-  animation: rise 1400ms var(--ease) both 300ms;
-}
-.slide.is-active .co-title {
-  animation: track2 2200ms var(--ease) both 500ms;
-}
-@keyframes track2 {
-  from {
-    opacity: 0;
-    letter-spacing: 0.42em;
-    filter: blur(14px);
-  }
-  to {
-    opacity: 1;
-    letter-spacing: 0.07em;
-    filter: none;
-  }
-}
-
-/* the four concepts, always a click away */
-.compass {
-  position: absolute;
-  right: 72px;
-  bottom: 56px;
-  z-index: 20;
-  display: flex;
-  gap: 4px;
-  padding: 6px;
-  border-radius: 40px;
-  background: rgba(28, 23, 38, 0.32);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-}
-.slide[data-tone="ivory"] .compass {
-  background: rgba(246, 244, 241, 0.6);
-}
-.cp-i {
-  appearance: none;
-  border: 0;
-  background: none;
-  height: 36px;
-  padding: 0 12px;
-  border-radius: 30px;
-  display: flex;
-  align-items: center;
-  gap: 0;
-  color: rgba(246, 244, 241, 0.55);
-  cursor: pointer;
-  transition: color 0.4s var(--ease), background 0.4s var(--ease), gap 0.4s var(--ease);
-}
-.slide[data-tone="ivory"] .cp-i {
-  color: rgba(59, 40, 72, 0.45);
-}
-.cp-n {
-  font: 400 12px/1 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.2em;
-}
-.cp-t {
-  max-width: 0;
-  overflow: hidden;
-  white-space: nowrap;
-  font: 400 11px/1 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.24em;
-  transition: max-width 0.6s var(--ease);
-}
-.cp-i.cur,
-.cp-i:hover {
-  gap: 12px;
-}
-.cp-i.cur {
-  color: var(--night);
-  background: var(--champagne);
-}
-.cp-i.cur .cp-t,
-.cp-i:hover .cp-t {
-  max-width: 320px;
-}
-.slide[data-tone="ivory"] .cp-i.cur {
-  color: var(--ivory);
-  background: var(--aubergine);
-}
-.slide.is-active .compass {
-  animation: rise 1200ms var(--ease) both 900ms;
-}
-
-/* ------------------------------------------------------------- Promise and narrative */
-
-.pn-col {
-  position: absolute;
-  left: var(--x);
-  top: 0;
-  bottom: 0;
-  width: 720px;
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 44px;
-}
-.pn-labels {
-  display: grid;
-}
-.pn-labels > * {
-  grid-area: 1 / 1;
-}
-.promise-t {
-  font: 400 32px/1.55 var(--text);
-  font-stretch: 125%;
-  color: var(--ink);
-}
-.narr p {
-  font: 300 19px/1.85 var(--text);
-  font-stretch: 125%;
-  color: var(--ink-2);
-}
-.narr p + p {
-  margin-top: 22px;
-}
-.narr p:first-child {
-  font-size: 21px;
-  color: var(--ink);
-}
-
-/* ------------------------------------------------------------- Scenographic intention */
-
-.sc-txt {
-  position: absolute;
-  left: var(--x);
-  top: 0;
-  bottom: 0;
-  width: 680px;
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 40px;
-}
-.sc-txt .kicker {
-  position: static;
-}
-.sc-fig {
-  position: absolute;
-  right: 110px;
-  top: 120px;
-  width: 900px;
-  height: 840px;
-}
-.sc-fig img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  mix-blend-mode: multiply;
-}
-.sc-axo img {
-  mix-blend-mode: normal;
-}
-.slide.is-active .sc-fig img {
-  animation: float 9s ease-in-out infinite alternate;
-}
-@keyframes float {
-  from {
-    transform: translateY(-10px);
-  }
-  to {
-    transform: translateY(12px);
-  }
-}
-
-/* ------------------------------------------------------------- Scenographic schemas (line art, tools/redraw-schemas.py)
-   As in the ALS drawings: every line is a stroke that draws itself (pathLength 1, delay --dd, length --dl).
-   First the base (the slab, its dotted edges and floor grid) and its faces, then what stands on it, from the back;
-   then the surfaces settle under the lines, the violet route is walked, violet objects appear one by one.
-   Default state is the finished drawing (print, overview). */
-
-.sc-svg svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-}
-.slide.is-active .sc-svg svg {
-  animation: float 9s ease-in-out 6.5s infinite alternate;
-}
-.rd .rd-s {
-  fill: none;
-  stroke: var(--night);
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-dasharray: 1 0;
-}
-.rd .rd-g {
-  stroke: #cdc6bd;
-  stroke-width: 1.2;
-}
-.slide.is-active .rd .rd-s {
-  animation: rd-draw calc(var(--dl) * 1ms) var(--ease) calc(var(--dd) * 1ms + 250ms) both;
-}
-.slide.is-active .rd .rd-base {
-  animation: rd-fade 900ms ease 550ms both;
-}
-.slide.is-active .rd .rd-white,
-.slide.is-active .rd .rd-light,
-.slide.is-active .rd .rd-side,
-.slide.is-active .rd .rd-cool,
-.slide.is-active .rd .rd-warm {
-  animation: rd-fade 1100ms ease 2600ms both;
-}
-.rd .rd-walk {
-  stroke-dasharray: 1 0;
-}
-.slide.is-active .rd .rd-walk {
-  animation: rd-draw 3000ms cubic-bezier(0.45, 0, 0.3, 1) 3200ms both;
-}
-.rd .rd-objects path {
-  stroke: var(--night);
-  stroke-width: 2;
-  stroke-linejoin: round;
-  transform-box: fill-box;
-  transform-origin: 50% 100%;
-}
-.slide.is-active .rd .rd-objects path {
-  animation:
-    rd-pop 900ms cubic-bezier(0.2, 0.9, 0.3, 1.2) calc(3200ms + var(--i) * 170ms) both,
-    rd-breathe 3.2s ease-in-out calc(4700ms + var(--i) * 300ms) infinite alternate;
-}
-@keyframes rd-draw {
-  /* hidden until it starts: a round cap would otherwise show a dot */
-  from {
-    stroke-dasharray: 0 1;
-    opacity: 0;
-  }
-  1% {
-    opacity: 1;
-  }
-  to {
-    stroke-dasharray: 1 0;
-  }
-}
-@keyframes rd-fade {
-  from {
-    opacity: 0;
-  }
-}
-@keyframes rd-pop {
-  from {
-    opacity: 0;
-    transform: scale(0.3);
-  }
-}
-@keyframes rd-breathe {
-  to {
-    opacity: 0.75;
-  }
-}
-
-/* ------------------------------------------------------------- Mood chambers */
-
-.mood-index {
-  position: absolute;
-  left: var(--x);
-  top: 50%;
-  transform: translateY(-50%);
-  width: 380px;
-  padding: 0;
-  list-style: none;
-  z-index: 3;
-}
-.slide .mood-index .mi {
-  position: relative;
-  opacity: 1;
-  filter: none;
-  transform: none;
-  padding: 16px 0 16px 0;
-  border-top: 1px solid rgba(246, 244, 241, 0.12);
-  font: 400 14px/1.5 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: rgba(246, 244, 241, 0.34);
-  transition: color 0.8s var(--ease), padding 0.8s var(--ease);
-}
-.slide .mood-index .mi:last-child {
-  border-bottom: 1px solid rgba(246, 244, 241, 0.12);
-}
-.slide .mood-index .mi.at {
-  color: var(--champagne);
-  padding-left: 34px;
-}
-.mood-index .mi::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 50%;
-  width: 0;
-  height: 1px;
-  background: var(--gold);
-  transition: width 0.8s var(--ease);
-}
-.mood-index .mi.at::before {
-  width: 20px;
-}
-.mood-count {
-  position: absolute;
-  left: var(--x);
-  top: 104px;
-  display: flex;
-  align-items: baseline;
-  gap: 14px;
-}
-.mc-cur {
-  font: 400 64px/1 var(--display);
-  color: var(--champagne);
-}
-.mc-of {
-  font: 400 14px/1 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.24em;
-  color: var(--mist);
-}
-.slide.is-active .mood-index,
-.slide.is-active .mood-count {
-  animation: rise 1300ms var(--ease) both 300ms;
-}
-.mood-sets {
-  position: absolute;
-  inset: 0;
-}
-.slide .mood-set[data-only] {
-  position: absolute;
-  inset: 0;
-  opacity: 1;
-  transform: none;
-  filter: none;
-  pointer-events: none;
-}
-.mood-set .fig {
-  opacity: 0;
-  filter: blur(18px) brightness(1.7) saturate(0.4);
-  scale: 1.035;
-  transition:
-    opacity 900ms var(--ease),
-    filter 1200ms var(--ease),
-    scale 1400ms var(--ease);
-  transition-delay: calc(var(--i) * 90ms);
-}
-.mood-set.on .fig {
-  opacity: 1;
-  filter: none;
-  scale: 1;
-  transition-delay: calc(var(--i) * 120ms + 250ms);
-}
-
-/* ------------------------------------------------------------- Ideas */
-
-.idea-txt {
-  position: absolute;
-  left: var(--x);
-  top: 0;
-  bottom: 0;
-  width: 600px;
-  z-index: 4;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 28px;
-}
-.idea-txt .kicker {
-  position: static;
-}
-.idea-t {
-  font: 700 30px/1.3 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-.ideap p + p {
-  margin-top: 18px;
-}
-.ideap .bullet {
-  position: relative;
-  padding-left: 30px;
-}
-.ideap .bullet::before {
-  content: "";
-  position: absolute;
-  left: 2px;
-  top: 0.85em;
-  width: 7px;
-  height: 7px;
-  transform: rotate(45deg);
-  background: var(--gold);
-}
-.full .idea-t {
-  color: var(--ivory);
-}
-.full .ideap p {
-  color: rgba(246, 244, 241, 0.82);
-}
-.full-veil {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(28, 23, 38, 0.92) 0%, rgba(28, 23, 38, 0.66) 34%, rgba(28, 23, 38, 0) 66%);
-}
-.full .foot {
-  color: rgba(246, 244, 241, 0.55);
-}
-
-/* the dinner, the table, the cocktail */
-.dinner .idea-txt {
-  display: grid;
-  align-content: center;
-  grid-template-areas: "k" "t" "p";
-}
-.dinner .idea-txt > .kicker {
-  grid-area: k;
-}
-.dinner .swap {
-  grid-area: t;
-  display: grid;
-}
-.dinner .swap > * {
-  grid-area: 1 / 1;
-}
-.dinner .idea-txt > .ideap {
-  grid-area: p;
-}
-.dn-fig {
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  overflow: hidden;
-}
-.dn-fig img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.dn-a {
-  left: 1037px;
-}
-.dn-c {
-  left: 1190px;
-}
-.slide .dn-table[data-only] {
-  position: absolute;
-  inset: 0;
-  z-index: 6;
-  transform: none;
-  filter: none;
-  transition: opacity 1200ms var(--ease);
-}
-.dn-table .idea-txt {
-  display: flex;
-}
-.dn-table .idea-t {
-  color: var(--ivory);
-}
-
-/* additional thought: the rooms, labelled one by one */
-.ad-fig {
-  position: absolute;
-}
-.ad-fig img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  mix-blend-mode: normal;
-}
-.ad-g {
-  position: absolute;
-  inset: 0;
-}
-.ad-line {
-  position: absolute;
-  width: 1px;
-  background: var(--ink);
-}
-.ad-l {
-  position: absolute;
-  padding: 7px 4px 0;
-  text-align: center;
-  font: 300 15px/1.25 var(--text);
-  font-stretch: 125%;
-  color: var(--ink);
-}
-.slide .ad-g[data-step] {
-  transform: none;
-  filter: none;
-}
-
-/* activation mechanics: an introduction, then each mechanic (title, text, pictures) */
-.act-intro .center {
-  padding: 0 260px;
-}
-.act-intro .statement {
-  font-size: 36px;
-  line-height: 1.6;
-  color: var(--ivory);
-}
-.act-txt,
-.vn-txt {
-  position: absolute;
-  left: var(--x);
-  top: 0;
-  bottom: 0;
-  width: 600px;
-  z-index: 4;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.act .ideap p {
-  color: rgba(246, 244, 241, 0.8);
-}
-.slide.is-active .act-txt,
-.slide.is-active .vn-txt,
-.slide.is-active .vn-head {
-  animation: rise 1300ms var(--ease) both;
-  animation-delay: 500ms;
-}
-.slide.is-active .vn-head {
-  animation-delay: 350ms;
-}
-
-/* venues: name and address, description, pictures; then the venue's photographs */
-.vn-head {
-  position: absolute;
-  left: var(--x);
-  top: 118px;
-  width: 640px;
-  z-index: 4;
-}
-.vn-name {
-  font: 700 30px/1.3 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-.vn-addr {
-  margin-top: 14px;
-  font: 400 15px/1.6 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.08em;
-  color: var(--bronze);
-}
-.vn-txt .ideap p + p {
-  margin-top: 14px;
-}
-.slide .vn-photo[data-only] {
-  position: absolute;
-  inset: 0;
-  z-index: 6;
-  transform: none;
-  filter: none;
-  transition: opacity 1200ms var(--ease);
-}
-.vn-veil {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(28, 23, 38, 0.6) 0%, rgba(28, 23, 38, 0) 32%);
-}
-.venues-more .vm-col {
-  position: absolute;
-  left: 223px;
-  top: 330px;
-  width: 700px;
-}
-.venues-more .vm-r {
-  left: 973px;
-}
-.vm-list {
-  margin-top: 34px;
-}
-.vm-list p {
-  font: 300 25px/1.9 var(--text);
-  font-stretch: 125%;
-  color: var(--ink);
-}
-.slide.is-active .vm-col {
-  animation: rise 1300ms var(--ease) both 350ms;
-}
-.slide.is-active .vm-r {
-  animation-delay: 550ms;
-}
-
-/* agenda: the PowerPoint layout, a way in to each chapter */
-.ag-label {
-  position: absolute;
-  left: 71px;
-  top: 86px;
-  font: 400 48px/1.1 var(--display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-.ag-list {
-  position: absolute;
-  left: 372px;
-  top: 418px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-.ag-i {
-  appearance: none;
-  border: 0;
-  background: none;
-  padding: 0;
-  cursor: pointer;
-  font: 400 36px/1.5 var(--text);
-  font-stretch: 125%;
-  color: var(--ivory);
-  text-align: left;
-  transition: color 0.4s var(--ease);
-}
-.ag-i:hover {
-  color: var(--champagne);
-}
-.slide.is-active .ag-label {
-  animation: rise 1300ms var(--ease) both 250ms;
-}
-.slide.is-active .ag-i {
-  animation: rise 1300ms var(--ease) both;
-  animation-delay: calc(var(--i) * 120ms + 400ms);
-}
-
-/* ------------------------------------------------------------- Wrap up */
-
-.wrap-t {
-  position: absolute;
-  left: var(--x);
-  top: 118px;
-  font: 700 64px/1 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.02em;
-  color: var(--ink);
-}
-.wr-row {
-  position: absolute;
-  left: var(--x);
-  right: var(--x);
-  top: 300px;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 36px;
-}
-.wr-card {
-  appearance: none;
-  border: 0;
-  padding: 0;
-  background: none;
-  text-align: left;
-  cursor: pointer;
-  display: grid;
-  gap: 26px;
-}
-.wr-img {
-  display: block;
-  height: 520px;
-  overflow: hidden;
-  transition: box-shadow 0.6s var(--ease);
-}
-.wr-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 1.2s var(--ease), filter 1.2s var(--ease);
-}
-.wr-card:hover .wr-img {
-  box-shadow: 0 30px 80px -20px rgba(91, 59, 102, 0.55);
-}
-.wr-card:hover .wr-img img {
-  transform: scale(1.05);
-  filter: brightness(1.08) saturate(1.1);
-}
-.wr-n {
-  font-size: 14px;
-}
-
-/* ------------------------------------------------------------- Closing */
-
-.end-auras .ea {
-  position: absolute;
-  left: 50%;
-  top: 46%;
-  width: 520px;
-  height: 520px;
-  margin: -260px 0 0 -260px;
-  border-radius: 50%;
-  overflow: hidden;
-  filter: blur(70px) saturate(1.3);
-  opacity: 0.55;
-  animation: orbit 36s linear infinite;
-}
-.end-auras img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.end-auras .ea2 {
-  animation-delay: -9s;
-}
-.end-auras .ea3 {
-  animation-delay: -18s;
-}
-.end-auras .ea4 {
-  animation-delay: -27s;
-}
-@keyframes orbit {
-  from {
-    transform: rotate(0deg) translateX(330px) rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg) translateX(330px) rotate(-360deg);
-  }
-}
-.end-t {
-  position: absolute;
-  left: 50%;
-  top: 46%;
-  white-space: nowrap;
-  transform: translate(-50%, -50%);
-  text-align: center;
-  font: 400 86px/1.1 var(--display);
-  letter-spacing: 0.09em;
-}
-.end-a {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 96px;
-  text-align: center;
-}
-.slide.is-active .end-t {
-  animation: track3 2400ms var(--ease) both 400ms;
-}
-.slide.is-active .end-a {
-  animation: rise 1400ms var(--ease) both 1600ms;
-}
-@keyframes track3 {
-  from {
-    opacity: 0;
-    letter-spacing: 0.4em;
-    filter: blur(14px);
-  }
-  to {
-    opacity: 1;
-    letter-spacing: 0.09em;
-    filter: none;
-  }
-}
-
-/* ------------------------------------------------------------- Halo following the pointer, velvet grain */
-
+/* ------------------------------------------------------------- Halo following the pointer */
 .aura-cursor {
   position: fixed;
   left: 0;
@@ -1552,160 +98,61 @@ body.is-black .stage {
   margin: -380px 0 0 -380px;
   border-radius: 50%;
   pointer-events: none;
-  background: radial-gradient(circle, rgba(227, 201, 157, 0.13), rgba(140, 106, 160, 0.08) 34%, transparent 64%);
+  background: radial-gradient(circle, rgba(194, 160, 122, 0.12), rgba(140, 106, 160, 0.08) 34%, transparent 64%);
   mix-blend-mode: screen;
   opacity: 0;
   transition: opacity 0.8s var(--ease);
 }
-html:is([data-tone="dark"],
-[data-tone="plum"],
-[data-tone="velvet"]) body.show-hud .aura-cursor {
-  opacity: 1;
-}
-.grain {
-  position: fixed;
-  inset: 0;
-  z-index: 49;
-  pointer-events: none;
-  opacity: 0.07;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
+html[data-tone="dark"] body.show-hud .aura-cursor { opacity: 1; }
 
-/* ------------------------------------------------------------- Toolbar: the platform's (../shared/controls.css), tinted */
+/* ------------------------------------------------------------- Toolbar (../shared/controls.css), tinted */
 :root {
-  --hud-ink: #f6f4f1;
-  --hud-accent: #e3c99d;
+  --hud-ink: #f5f4f0;
+  --hud-accent: #c2a07a;
   --hud-shade: rgba(13, 11, 18, 0.88);
-  --vw-ground: #0d0b12;  /* the overview's ground (../shared/viewer.css) */
+  --vw-ground: #0d0b12;
   --vw-page: #0d0b12;
 }
-/* while the overview is open, no halo and no grain over it */
-html.vw-open .aura-cursor,
-html.vw-open .grain {
-  display: none;
-}
+html.vw-open .aura-cursor { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* ------------------------------------------------------------- Help (key ?) */
-
-.help {
-  position: fixed;
-  right: 24px;
-  bottom: 64px;
-  z-index: 102;
-  padding: 22px 26px;
-  background: var(--night);
-  color: var(--ivory);
-  border: 1px solid rgba(227, 201, 157, 0.3);
-  font: 400 12px/1.95 var(--text);
-  font-stretch: 125%;
-  letter-spacing: 0.04em;
-  display: none;
-}
-.help.open {
-  display: block;
-}
-.help kbd {
-  display: inline-block;
-  min-width: 130px;
-  color: var(--champagne);
-  font: inherit;
-}
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-}
-
-/* ------------------------------------------------------------- Overview (key o) */
-
-.vw-page [data-step],
-.vw-page [data-only],
-.vw-page .fig,
-.vw-page .dev,
-.vw-page * {
-  animation: none !important;
-}
-.vw-page [data-step],
-.vw-page [data-only].on {
+/* ------------------------------------------------------------- Overview: every slide at rest, every step shown */
+.vw-page *, .vw-page *::before, .vw-page *::after { animation: none !important; transition: none !important; }
+.vw-page [data-step], .vw-page [data-only].on, .vw-page .el {
   opacity: 1 !important;
   transform: none !important;
   filter: none !important;
-}
-.vw-page [data-only]:not(.on) {
-  opacity: 0 !important;
-}
-.vw-page .opp-b.on {
   clip-path: none !important;
+  translate: none !important;
+  scale: none !important;
 }
+.vw-page [data-only]:not(.on) { opacity: 0 !important; }
 
-/* ------------------------------------------------------------- Access screen (structure in ../shared/gate.css): HOW look */
-
+/* ------------------------------------------------------------- Access screen (../shared/gate.css), tinted */
 .gate {
-  --gate-bg: radial-gradient(50% 50% at 50% 50%, #2b1e35, #0d0b12);
+  --gate-bg: radial-gradient(50% 50% at 50% 50%, #2c1e37, #0d0b12);
   --gate-label-font: 400 12px/1 var(--text);
   --gate-label-spacing: 0.34em;
-  --gate-label-color: var(--champagne);
+  --gate-label-color: var(--gold);
   --gate-code-font: 400 26px/1 ui-monospace, Menlo, monospace;
   --gate-code-color: var(--ivory);
-  --gate-line: rgba(227, 201, 157, 0.55);
-  --gate-caret: var(--champagne);
+  --gate-line: rgba(194, 160, 122, 0.55);
+  --gate-caret: var(--gold);
 }
-.gate-label {
-  font-stretch: 125%;
-}
-html.gated .hud,
-html.gated .progress,
-html.gated .aura-cursor {
-  display: none !important;
-}
+.gate-label { font-stretch: 125%; }
+html.gated .hud, html.gated .progress, html.gated .aura-cursor { display: none !important; }
 
 /* ------------------------------------------------------------- Reduced motion: fades only */
-
 @media (prefers-reduced-motion: reduce) {
-  .slide [data-step],
-.slide [data-only],
-.mood-set .fig {
-    transform: none !important;
-    filter: none !important;
-    scale: none !important;
-  }
-  .slide *,
-.slide.is-active * {
-    animation-duration: 1ms !important;
-    animation-iteration-count: 1 !important;
-  }
+  .slide [data-step], .slide [data-only] { transform: none !important; filter: none !important; translate: none !important; scale: none !important; }
+  .slide *, .slide.is-active * { animation-duration: 1ms !important; animation-iteration-count: 1 !important; }
 }
 
-/* ------------------------------------------------------------- Print: one 16:9 page per slide (per step where marked)
-   engine.js puts every slide at its last step before printing (beforeprint, or ?print for a headless export). */
-
-@page {
-  size: 1920px 1080px;
-  margin: 0;
-}
+/* ------------------------------------------------------------- Print: one 16:9 page per slide (per step where marked) */
+@page { size: 1920px 1080px; margin: 0; }
 @media print {
-  html,
-body {
-    height: auto;
-    overflow: visible;
-    background: var(--night);
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
-  .stage,
-body.is-black .stage {
-    position: static;
-    margin: 0;
-    width: 1920px;
-    height: auto;
-    overflow: visible;
-    transform: none;
-    visibility: visible;
-  }
+  html, body { height: auto; overflow: visible; background: var(--night); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .stage { position: static; margin: 0; width: 1920px; height: auto; overflow: visible; transform: none; visibility: visible; }
   .slide {
     position: relative;
     width: 1920px;
@@ -1717,28 +164,115 @@ body.is-black .stage {
     break-after: page;
     page-break-after: always;
   }
-  .slide:last-child {
-    break-after: auto;
-    page-break-after: auto;
-  }
-  *,
-*::before,
-*::after {
-    animation: none !important;
-    transition: none !important;
-  }
-  .slide .recede.past {
-    opacity: 1 !important;
-  }
-  .notes,
-.help,
-#live,
-.hud,
-.progress,
-.aura-cursor,
-.grain,
-.compass,
-.rail {
-    display: none !important;
-  }
+  .slide:last-child { break-after: auto; page-break-after: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .slide .el:not([data-step]):not([data-only]) { opacity: 1 !important; filter: none !important; clip-path: none !important; translate: none !important; scale: none !important; }
+  .slide .dim.past { opacity: 1 !important; filter: none !important; }
+  .help, #live, .hud, .progress, .aura-cursor { display: none !important; }
 }
+
+/* ---- run styles from the PowerPoint ---- */
+.r0{font-family:var(--text);font-weight:400;font-size:19.00px;color:#9e99a8;letter-spacing:6.00px}
+.r1{font-family:var(--display);font-weight:400;font-size:108.00px;color:#000000}
+.r2{font-family:var(--text);font-weight:400;font-size:24.00px;color:#8e929a;letter-spacing:4.00px}
+.r3{font-family:var(--text);font-weight:400;font-size:22.00px;color:#9e7e5e;letter-spacing:8.00px}
+.r4{font-family:var(--text);font-weight:400;font-size:27.00px;color:#002060}
+.r5{font-family:var(--text);font-weight:700;font-size:27.00px;color:#9e7e5e;font-style:italic}
+.r6{font-family:var(--text);font-weight:700;font-size:20.00px;color:#9e7e5e}
+.r7{font-family:var(--text);font-weight:700;font-size:27.00px;color:#002060}
+.r8{font-family:var(--text);font-weight:400;font-size:19.00px;color:#8c8790;letter-spacing:6.00px}
+.r9{font-family:var(--text);font-weight:700;font-size:30.00px;color:#352a3a}
+.r10{font-family:var(--text);font-weight:400;font-size:18.00px;color:#9e7e5e;letter-spacing:6.00px}
+.r11{font-family:var(--text);font-weight:400;font-size:26.00px;color:#46404e}
+.r12{font-family:var(--text);font-weight:400;font-size:25.00px;color:#46404e}
+.r13{font-family:var(--text);font-weight:400;font-size:24.00px;color:#46404e}
+.r14{font-family:var(--text);font-weight:400;font-size:26.00px;color:#ffffff}
+.r15{font-family:var(--text);font-weight:700;font-size:26.00px;color:#ffffff}
+.r16{font-family:var(--text);font-weight:400;font-size:22.00px;color:#c2a07a;letter-spacing:8.00px}
+.r17{font-family:var(--display);font-weight:400;font-size:92.00px;color:#dcd9e0;letter-spacing:6.00px}
+.r18{font-family:var(--text);font-weight:400;font-size:20.00px;color:#9e99a8;letter-spacing:8.00px}
+.r19{font-family:var(--text);font-weight:700;font-size:34.00px;color:#002060}
+.r20{font-family:var(--text);font-weight:700;font-size:30.00px;color:#ffffff}
+.r21{font-family:var(--text);font-weight:400;font-size:22.00px;color:#ffffff;letter-spacing:8.00px}
+.r22{font-family:var(--text);font-weight:400;font-size:24.00px;color:#ece8ef}
+.r23{font-family:var(--text);font-weight:700;font-size:56.00px;color:#352a3a}
+.r24{font-family:var(--text);font-weight:300;font-size:27.00px;color:#002060}
+.r25{font-family:var(--text);font-weight:300;font-size:21.00px;color:#ffffff}
+.r26{font-family:var(--text);font-weight:400;font-size:22.00px;color:#ffffff}
+.r27{font-family:var(--text);font-weight:400;font-size:22.00px;color:#002060;letter-spacing:8.00px}
+.r28{font-family:var(--text);font-weight:700;font-size:22.00px;color:#7030a0;letter-spacing:2.00px}
+.r29{font-family:var(--text);font-weight:700;font-size:40.00px;color:#352a3a}
+.r30{font-family:var(--text);font-weight:400;font-size:21.00px;color:#46404e}
+.r31{font-family:var(--text);font-weight:400;font-size:18.00px;color:#9e7e5e}
+.r32{font-family:var(--text);font-weight:700;font-size:28.00px;color:#352a3a}
+.r33{font-family:var(--text);font-weight:400;font-size:19.00px;color:#46404e}
+.r34{font-family:var(--text);font-weight:400;font-size:20.00px;color:#9e7e5e}
+.r35{font-family:var(--text);font-weight:700;font-size:26.00px;color:#352a3a}
+.r36{font-family:var(--text);font-weight:400;font-size:26.00px;color:#352a3a}
+.r37{font-family:var(--text);font-weight:700;font-size:24.00px;color:#46404e}
+.r38{font-family:var(--text);font-weight:700;font-size:36.00px;color:#ffffff}
+.r39{font-family:var(--text);font-weight:400;font-size:26.00px;color:#ece8ef}
+.r40{font-family:var(--text);font-weight:400;font-size:15.00px;color:#ffffff;letter-spacing:2.00px}
+.r41{font-family:var(--text);font-weight:400;font-size:19.00px;color:#dcd9e0;letter-spacing:6.00px}
+.r42{font-family:var(--text);font-weight:400;font-size:22.00px;color:#9e7e5e}
+.r43{font-family:var(--text);font-weight:700;font-size:26.00px;color:#46404e}
+.r44{font-family:var(--text);font-weight:700;font-size:44.00px;color:#ffffff}
+.r45{font-family:var(--text);font-weight:400;font-size:44.00px;color:#ffffff}
+
+/* ---- entrances (played each time a slide becomes current) */
+.slide.play .in-rise { animation: inRise 1100ms var(--out) both; }
+.slide.play .in-fade { animation: inFade 1400ms var(--ease) both; }
+.slide.play .in-focus { animation: inFocus 2000ms var(--out) both; }
+.slide.play .in-settle { animation: inFade 600ms linear both; }
+.slide.play .in-pop { animation: inPop 800ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.slide.play .in-iris { animation: inIris 1600ms var(--soft) both; }
+.slide.play .in-wipe-l { animation: wipeL 1300ms var(--soft) both; }
+.slide.play .in-wipe-r { animation: wipeR 1300ms var(--soft) both; }
+.slide.play .in-wipe-u { animation: wipeU 1300ms var(--soft) both; }
+.slide.play .in-wipe-d { animation: wipeD 1300ms var(--soft) both; }
+.slide.play .in-fly { animation: inFly 1500ms cubic-bezier(0.2, 1.1, 0.3, 1) both; }
+.slide.play [class*="in-"] { animation-delay: calc(var(--d, 0) * 1s); }
+.slide.play .in-wipe-l img, .slide.play .in-wipe-r img, .slide.play .in-wipe-u img, .slide.play .in-wipe-d img, .slide.play .in-iris img {
+  animation: imgSettle 1900ms var(--out) both; animation-delay: calc(var(--d, 0) * 1s);
+}
+.slide.play .kb img { animation: kb 16s linear both; }
+.slide.play .kb.in-fade img { animation: kb 16s linear both; }
+.in-fly { box-shadow: 0 30px 60px rgba(0, 0, 0, 0); }
+
+@keyframes inRise { from { opacity: 0; transform: translateY(34px); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes inFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes inFocus { from { opacity: 0; filter: blur(22px); transform: scale(1.06); } 60% { opacity: 1; } to { opacity: 1; filter: none; transform: none; } }
+@keyframes inPop { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+@keyframes inIris { from { clip-path: circle(0% at 50% 50%); } to { clip-path: circle(75% at 50% 50%); } }
+@keyframes wipeL { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes wipeR { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+@keyframes wipeU { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes wipeD { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes imgSettle { from { transform: scale(1.14); } to { transform: none; } }
+@keyframes kb { from { transform: scale(1); } to { transform: scale(1.06); } }
+@keyframes inFly {
+  0% { opacity: 0; transform: translate(var(--fx), var(--fy)) rotate(var(--fr)) scale(var(--fs)); }
+  25% { opacity: 1; }
+  100% { opacity: 1; transform: none; }
+}
+
+/* ---- floorplan labels: one line, centred on the PowerPoint box */
+.slide .el.tx.lbl.lbl.lbl { width: max-content !important; translate: -50% 0 !important; }
+.slide .lbl .p { white-space: nowrap; }
+
+html[lang="fr"] #s24 .fr-wide { width: 905px !important; }
+
+/* ---- steps that open like a curtain */
+.slide [data-step].st-wipe-u, .slide [data-step].st-wipe-r { opacity: 1; transform: none; filter: none; }
+.slide [data-step].st-wipe-u { clip-path: inset(100% 0 0 0); }
+.slide [data-step].st-wipe-r { clip-path: inset(0 0 0 100%); }
+.slide [data-step].st-wipe-u.on, .slide [data-step].st-wipe-r.on { clip-path: inset(0 0 0 0); }
+.slide [data-step].st-wipe-u img, .slide [data-step].st-wipe-r img { transform: scale(1.12); transition: transform 1900ms var(--out); }
+.slide [data-step].st-wipe-u.on img, .slide [data-step].st-wipe-r.on img { transform: none; }
+.vw-page [data-step].st-wipe-u, .vw-page [data-step].st-wipe-r { clip-path: none !important; }
+.vw-page [data-step] img { transform: none !important; }
+@media print {
+  .slide [data-step].st-wipe-u, .slide [data-step].st-wipe-r { clip-path: none !important; }
+  .slide [data-step] img { transform: none !important; }
+}
+
